@@ -12,6 +12,8 @@ export function visitorGuide(slug: GuideSlug, locale: NearbyLocale) {
     return {
       c, group: p.group, address: p.address, entrance: p.address, authority: p.authority, localName: p.copy.es.title,
       image: p.image, photoSource: p.photoSource, sources: p.sources,
+      rating: 'rating' in p ? p.rating : undefined,
+      sourceDate: 'sourceDate' in p ? p.sourceDate : undefined,
       map: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.address),
       related: p.related.map(k => ({ slug:k, title:portPlaces[k as PortSlug].copy[locale].title, image:'' })),
       introductions: [c.scene], advice: [c.advice], features: [c.feature], notices: [c.notice],
@@ -36,6 +38,7 @@ export function visitorGuide(slug: GuideSlug, locale: NearbyLocale) {
   return {
     c, group, address:p.location, entrance:visit.entrance, authority:visit.manager, localName:p.text.es.title,
     image:p.image, photoSource:p.photoSource, map:p.mapsUrl, related,
+    rating: undefined, sourceDate: undefined,
     sources:[...new Set([...coastalVisits[slug].sources,p.source])],
     introductions:[visit.scene,original.introduction], advice:isPrimary ? d.visitTips : [visit.duration, visit.conditions],
     features:[original.highlights], notices:isPrimary ? d.notes : [visit.conditions, original.transport],

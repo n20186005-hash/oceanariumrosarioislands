@@ -1079,5 +1079,381 @@
     "sources": [
       "https://convocatorias.ipcc.gov.co/TemporadaTam2026"
     ]
+  },
+  "plaza-de-los-coches": {
+    "address": "Plaza de los Coches, Carrera 7, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "plaza",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:PLAZA_DE_LA_COCHES%2C_CARTAGENA%2C_COLOMBIA.jpg",
+    "image": "/port/plaza-de-los-coches.webp",
+    "related": [
+      "boca-del-puente",
+      "plaza-de-la-aduana",
+      "catedral-santa-catalina"
+    ],
+    "authority": "Distrito de Cartagena de Indias",
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf",
+      "https://colombia.travel/es/cartagena"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.5,
+      "count": 653,
+      "url": "https://wanderlog.com/place/details/141730/plaza-de-los-coches",
+      "checked": "2026-12-11",
+      "provider": "Google Maps · wanderlog.com"
+    },
+    "copy": {
+      "es": {
+        "title": "Plaza de los Coches",
+        "subtitle": "Soportales de dulces y balcones junto a la Torre del Reloj",
+        "scene": "Tras cruzar la puerta del Reloj, la calle se abre en una plaza triangular. Los puestos de dulces se alinean bajo los arcos de uno de sus lados.",
+        "advice": "Dedica la primera parada a ver la forma de la plaza y la segunda a escoger un dulce en el portal.",
+        "feature": "La estatua de Pedro de Heredia sirve de referencia para cambiar de perspectiva sin perder la salida por la torre.",
+        "about": "Esta plaza pública marca la entrada al Centro Histórico desde el sector del Camellón de los Mártires.",
+        "manager": "El Distrito de Cartagena de Indias tiene a cargo el espacio público de la plaza.",
+        "duration": "Reserva entre 20 y 30 minutos para el exterior y los soportales.",
+        "conditions": "Hay pavimento de piedra y cambios de nivel en el borde de los soportales.",
+        "hours": "La plaza se recorre al aire libre. Cada puesto tiene su propio horario.",
+        "fees": "El acceso a la plaza es gratuito. Los dulces se compran en los puestos.",
+        "transport": "Desde el Muelle de La Bodeguita, camina hacia la Torre del Reloj y cruza el arco hasta la plaza.",
+        "history": "Conocida antiguamente como Plaza de la Yerba, fue también un lugar de comercio de personas esclavizadas en la Cartagena colonial.",
+        "architecture": "Mira los balcones encima de las arcadas y cómo la alineación del portal define un costado del triángulo.",
+        "culture": "En el Portal de los Dulces, pregunta qué se prepara con coco o frutas locales y compara porciones antes de elegir.",
+        "experience": "Acércate por el arco y vuelve a mirar hacia la torre desde el extremo más ancho de la plaza.",
+        "notice": "Mantén libre el paso bajo el arco y acuerda un punto de reunión fuera del flujo peatonal.",
+        "caption": "Vista de la Plaza de los Coches en el Centro Histórico de Cartagena.",
+        "route": [
+          "Cruza la puerta del Reloj desde la explanada.",
+          "Rodea el monumento y recorre el Portal de los Dulces.",
+          "Continúa a pie hacia la Plaza de la Aduana."
+        ],
+        "photo": [
+          "Fotografía la torre desde el borde opuesto para incluir el pavimento.",
+          "Desde una esquina, encuadra la sucesión de arcos sin detener el paso."
+        ],
+        "stay": [
+          "Elige el Centro Histórico para volver a pie desde la plaza. Si prefieres una calle con menos tránsito, busca alojamiento alejado de la puerta del Reloj."
+        ],
+        "faq": [
+          [
+            "¿Hay que pagar por cruzar la plaza?",
+            "El espacio público es de acceso gratuito."
+          ],
+          [
+            "¿Dónde están los vendedores de dulces?",
+            "Bajo las arcadas del Portal de los Dulces."
+          ],
+          [
+            "¿Es la misma parada que la Torre del Reloj?",
+            "La torre es la puerta. La plaza triangular se abre al cruzarla hacia el centro."
+          ],
+          [
+            "¿Qué queda de camino hacia el muelle?",
+            "Puedes seguir por la Plaza de la Aduana hacia el frente marítimo."
+          ],
+          [
+            "¿Cómo caminar con coche infantil?",
+            "Usa el tramo más llano de la plaza y reduce el paso al cruzar bordillos."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Plaza de los Coches",
+        "subtitle": "Sweet stalls and balconies inside Cartagena’s Clock Tower gate",
+        "scene": "Walk through the Clock Tower gate and the street opens into a triangular square. Sweet stalls line the arcade on one side.",
+        "advice": "Spend your first stop taking in the shape of the square and your second choosing a sweet under the arches.",
+        "feature": "The Pedro de Heredia statue is a useful landmark as you change viewpoints and find your way back to the gate.",
+        "about": "This public square marks the entrance to the historic center from the Camellón de los Mártires.",
+        "manager": "The District of Cartagena de Indias oversees the square’s public space.",
+        "duration": "Allow 20 to 30 minutes for the square and arcade.",
+        "conditions": "The stone paving and arcade edges include changes in level.",
+        "hours": "The square is outdoors. Each stall sets its own hours.",
+        "fees": "The square is free to enter. Buy sweets directly from the stalls.",
+        "transport": "From La Bodeguita pier, walk toward the Clock Tower and cross through the arch to reach the square.",
+        "history": "Formerly known as Plaza de la Yerba, it was also a site where enslaved people were traded in colonial Cartagena.",
+        "architecture": "Look at the balconies above the arches and how the arcade forms one side of the triangle.",
+        "culture": "Ask the Portal de los Dulces vendors which sweets contain coconut or local fruit, and compare portions before choosing.",
+        "experience": "Enter beneath the arch and look back at the Clock Tower from the square’s widest end.",
+        "notice": "Keep the arch clear and agree on a meeting spot away from the pedestrian flow.",
+        "caption": "Plaza de los Coches in Cartagena’s historic center.",
+        "route": [
+          "Enter through the Clock Tower gate from the forecourt.",
+          "Walk around the monument and along the Portal de los Dulces.",
+          "Continue on foot to Plaza de la Aduana."
+        ],
+        "photo": [
+          "Frame the tower from the opposite edge to include the paving.",
+          "Shoot along the row of arches from a corner where you can keep the walkway clear."
+        ],
+        "stay": [
+          "Stay in the historic center for a short walk back. For a quieter street, look farther from the Clock Tower gate."
+        ],
+        "faq": [
+          [
+            "Is there a fee to cross the square?",
+            "Access to the public square is free."
+          ],
+          [
+            "Where are the sweet vendors?",
+            "Look under the Portal de los Dulces arches."
+          ],
+          [
+            "Is this the same stop as the Clock Tower?",
+            "The tower is the gate. The triangular square opens immediately beyond it on the historic center side."
+          ],
+          [
+            "Can I stop here on the way to the pier?",
+            "Yes. Continue via Plaza de la Aduana toward the waterfront."
+          ],
+          [
+            "How should I cross with a stroller?",
+            "Use the flattest stretch of the square and slow down at the curbs."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "马车广场",
+        "subtitle": "从钟楼门走进老城，看骑楼糖果摊和街边阳台",
+        "scene": "穿过钟楼门，街道豁然打开，形成一座三角形广场。一侧拱廊下排着卖甜点的小摊。",
+        "advice": "先站在广场边看清三角形布局，再到拱廊里挑一份甜点。",
+        "feature": "佩德罗·德·埃雷迪亚雕像很好辨认，绕广场换机位时也能借它找到通往钟楼门的出口。",
+        "about": "从烈士大道一侧进入历史中心，会先抵达这座公共广场。",
+        "manager": "广场公共空间由卡塔赫纳市政府管理。",
+        "duration": "广场和拱廊合计可留20至30分钟。",
+        "conditions": "铺地为石面，拱廊边缘有高差。",
+        "hours": "广场为露天空间，各摊营业时间不同。",
+        "fees": "进入广场免费，甜点在各摊另行购买。",
+        "transport": "从博德吉塔码头步行到钟楼，穿过门洞即到广场。",
+        "history": "这里过去称为草药广场，殖民时期也曾是被奴役者遭到买卖的场所。",
+        "architecture": "抬头看拱顶上方的阳台，再看成排拱廊怎样围出广场的一边。",
+        "culture": "在糖果拱廊问摊主哪些甜点用椰子或本地水果制作，看清分量再挑选。",
+        "experience": "从钟楼门进入，走到广场较宽的一端回望钟楼。",
+        "notice": "门洞内留出通行空间，和同行者约在行人主流线之外会合。",
+        "caption": "卡塔赫纳历史中心的马车广场。",
+        "route": [
+          "从门前空地穿过钟楼门。",
+          "绕过纪念雕像，沿糖果拱廊走一段。",
+          "继续步行前往海关广场。"
+        ],
+        "photo": [
+          "从广场对侧拍钟楼，把石铺地收入画面。",
+          "在角落沿拱廊取景，给行人留出通道。"
+        ],
+        "stay": [
+          "住历史中心，逛完可以步行回去。想避开人流，可选离钟楼门稍远的街道。"
+        ],
+        "faq": [
+          [
+            "过广场要买票吗？",
+            "公共广场免费通行。"
+          ],
+          [
+            "糖果摊在哪里？",
+            "在广场一侧的糖果拱廊下。"
+          ],
+          [
+            "和钟楼是同一处吗？",
+            "钟楼是城门，往老城方向穿过门洞就到三角形的马车广场。"
+          ],
+          [
+            "去码头可以顺路停留吗？",
+            "可以，从广场经海关广场继续往海边走。"
+          ],
+          [
+            "推婴儿车怎么走？",
+            "走广场中较平整的一段，经过路缘时放慢速度。"
+          ]
+        ]
+      }
+    }
+  },
+  "catedral-santa-catalina": {
+    "address": "Catedral de Santa Catalina de Alejandría, Plaza de la Proclamación, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "cathedral",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_Catalina_de_Alejandr%C3%ADa_-_Cartagena_de_Indias.jpg",
+    "image": "/port/catedral-santa-catalina.webp",
+    "related": [
+      "plaza-santo-domingo",
+      "plaza-de-la-aduana",
+      "palacio-inquisicion"
+    ],
+    "authority": "Arquidiócesis de Cartagena de Indias",
+    "sources": [
+      "https://arquicartagena.org/parroquias/iglesia-catedral-de-santa-catalina-de-alejandria/",
+      "https://colombia.travel/es/cartagena"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.8,
+      "count": 2587,
+      "url": "https://www.cartagenaguides.com/city/cartagena/catedral-de-santa-catalina-de-alejandria",
+      "checked": "2026-12-11",
+      "provider": "Google Maps · www.cartagenaguides.com"
+    },
+    "copy": {
+      "es": {
+        "title": "Catedral de Santa Catalina de Alejandría",
+        "subtitle": "La torre de la Catedral sobre la Plaza de la Proclamación",
+        "scene": "Desde la Plaza de la Proclamación se ve cómo la torre sobresale sobre las estrechas calles del Centro Histórico.",
+        "advice": "Empieza por el exterior y deja el interior para el horario indicado por la parroquia.",
+        "feature": "La altura de la torre se aprecia mejor cuando retrocedes desde la fachada hacia el espacio abierto.",
+        "about": "Es la Catedral de Cartagena y una iglesia activa del Centro Histórico.",
+        "manager": "La parroquia de la Catedral forma parte de la Arquidiócesis de Cartagena de Indias y atiende el culto y las consultas sobre acceso.",
+        "duration": "Deja de 15 a 25 minutos para ver la fachada y la torre. Añade tiempo si puedes recorrer el interior.",
+        "conditions": "El entorno es de calles estrechas con bordillos y pasos cortos entre plazas.",
+        "hours": "El exterior se ve desde el espacio público. Consulta el acceso interior y las celebraciones con la parroquia.",
+        "fees": "La vista desde la plaza es gratuita. Para visitas al interior, consulta las condiciones de acceso con la parroquia.",
+        "transport": "Desde la Torre del Reloj, pasa por la Plaza de la Aduana y sigue a pie hacia la Plaza de la Proclamación.",
+        "history": "La Catedral está dedicada a Santa Catalina de Alejandría. Su torre es una referencia del paisaje urbano del recinto amurallado.",
+        "architecture": "Mira cómo cambia la proporción entre el volumen de la iglesia y el campanario al acercarte desde Parque de Bolívar.",
+        "culture": "Durante las celebraciones, conserva el silencio y deja el pasillo libre para los fieles.",
+        "experience": "Compara la vista alta desde la plaza con la perspectiva de la torre enmarcada por las fachadas de las calles.",
+        "notice": "Pregunta antes de fotografiar dentro de la iglesia y cede el paso en la entrada.",
+        "caption": "La Catedral de Santa Catalina de Alejandría en el recinto amurallado de Cartagena.",
+        "route": [
+          "Acércate desde la Plaza de la Proclamación.",
+          "Retrocede hacia Parque de Bolívar para ver la torre completa.",
+          "Visita el interior si el acceso está habilitado y continúa al Palacio de la Inquisición."
+        ],
+        "photo": [
+          "Para una toma vertical, incluye las fachadas cercanas como marco.",
+          "Desde el frente de la plaza, deja espacio por encima de la torre."
+        ],
+        "stay": [
+          "Alójate en el Centro Histórico para ver la torre temprano. Si sales al Oceanario desde La Bodeguita, distingue el paseo de la Catedral del trayecto al muelle."
+        ],
+        "faq": [
+          [
+            "¿Dónde se ve mejor la torre completa?",
+            "Retrocede desde la fachada hacia el espacio abierto de la plaza."
+          ],
+          [
+            "¿Es la iglesia de San Pedro Claver?",
+            "Son templos distintos. La Catedral está en la Plaza de la Proclamación."
+          ],
+          [
+            "¿Puedo entrar en cualquier momento?",
+            "Consulta con la parroquia los horarios de acceso y de celebraciones."
+          ],
+          [
+            "¿Qué otra parada queda cerca a pie?",
+            "El Palacio de la Inquisición está al otro lado del entorno de Parque de Bolívar."
+          ],
+          [
+            "¿Se puede fotografiar el interior?",
+            "Pregunta al personal antes de hacerlo y guarda la cámara durante el culto si te lo indican."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Cathedral of Saint Catherine of Alexandria",
+        "subtitle": "Cartagena’s cathedral tower above Plaza de la Proclamación",
+        "scene": "From Plaza de la Proclamación, look up to see the tower rise above the narrow streets of the historic center.",
+        "advice": "See the exterior first and plan your time inside around the parish’s posted hours.",
+        "feature": "You get a better sense of the tower’s height when you step back from the façade into the open square.",
+        "about": "This is Cartagena’s cathedral and an active church in the historic center.",
+        "manager": "The cathedral parish belongs to the Archdiocese of Cartagena de Indias and handles worship and inquiries about access.",
+        "duration": "Allow 15 to 25 minutes for the façade and tower. Add time if the interior is open to visitors.",
+        "conditions": "The surrounding narrow streets have curbs and short crossings between squares.",
+        "hours": "See the exterior from public space. Ask the parish about interior access and services.",
+        "fees": "There is no charge for the view from the square. Ask the parish about conditions for visiting inside.",
+        "transport": "From the Clock Tower, cross Plaza de la Aduana and continue on foot to Plaza de la Proclamación.",
+        "history": "The cathedral is dedicated to Saint Catherine of Alexandria. Its tower is a landmark of the walled city skyline.",
+        "architecture": "See how the proportions of the church and bell tower change as you approach from Parque de Bolívar.",
+        "culture": "During services, keep quiet and leave the aisle clear for worshippers.",
+        "experience": "Compare the open view from the square with the view of the tower framed by the buildings on the narrow streets.",
+        "notice": "Ask before photographing inside and keep the entrance clear.",
+        "caption": "Cathedral of Saint Catherine of Alexandria in Cartagena’s walled city.",
+        "route": [
+          "Approach via Plaza de la Proclamación.",
+          "Step back toward Parque de Bolívar to see the entire tower.",
+          "Go inside if open for visitors, then continue to the Palace of the Inquisition."
+        ],
+        "photo": [
+          "Frame a vertical shot between the neighboring façades.",
+          "From across the square, leave some sky above the tower."
+        ],
+        "stay": [
+          "Stay in the historic center for an early look at the tower. If your Oceanarium boat leaves from La Bodeguita, allow separate time to walk to the pier."
+        ],
+        "faq": [
+          [
+            "Where can I see the full tower?",
+            "Step back from the façade into the open part of the square."
+          ],
+          [
+            "Is this San Pedro Claver Church?",
+            "They are separate churches. The cathedral stands at Plaza de la Proclamación."
+          ],
+          [
+            "Can I go inside at any time?",
+            "Ask the parish about visitor hours and services."
+          ],
+          [
+            "What other attraction is close on foot?",
+            "The Palace of the Inquisition is across the Parque de Bolívar area."
+          ],
+          [
+            "Can I take photos inside?",
+            "Ask staff first and put your camera away during worship if requested."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "亚历山大的圣加大利纳主教座堂",
+        "subtitle": "从宣言广场抬头看卡塔赫纳老城的钟楼",
+        "scene": "站在宣言广场抬头，能看到教堂钟楼高出历史中心的窄街和屋顶。",
+        "advice": "先看室外，进堂时间按堂区公告安排。",
+        "feature": "从立面往广场空地退几步，更容易看清塔楼的高度。",
+        "about": "这是卡塔赫纳的主教座堂，也是历史中心仍举行礼拜的教堂。",
+        "manager": "主教座堂堂区隶属卡塔赫纳总教区，负责礼拜及参观咨询。",
+        "duration": "看立面和钟楼留15至25分钟，室内开放时可多留些时间。",
+        "conditions": "附近街道较窄，广场之间要经过几处路缘和短路口。",
+        "hours": "在公共空间可观赏外观。室内开放和礼拜时间可向堂区查询。",
+        "fees": "在广场看外观免费，室内参观安排请向堂区查询。",
+        "transport": "从钟楼穿过海关广场，继续步行前往宣言广场。",
+        "history": "主教座堂奉圣加大利纳为主保，塔楼是城墙内老城区天际线上的地标。",
+        "architecture": "从玻利瓦尔公园走近时，留意教堂主体与钟楼的比例如何变化。",
+        "culture": "举行礼拜时保持安静，给来参加仪式的人留出过道。",
+        "experience": "在空旷广场看完钟楼，再走到窄街里，看两侧立面如何框住钟楼。",
+        "notice": "在教堂里拍照前先询问，出入口请让出通道。",
+        "caption": "卡塔赫纳城墙内的亚历山大的圣加大利纳主教座堂。",
+        "route": [
+          "从宣言广场走近教堂。",
+          "向玻利瓦尔公园一侧退开，观看完整塔楼。",
+          "室内开放时可进堂参观，随后继续前往宗教裁判所宫。"
+        ],
+        "photo": [
+          "竖拍钟楼，用近处两边的房屋立面作边框。",
+          "从广场对面取景，在塔楼上方留一些天空。"
+        ],
+        "stay": [
+          "住在历史中心，早上可先步行来看钟楼。若从博德吉塔码头坐船去海洋馆，另留去码头的步行时间。"
+        ],
+        "faq": [
+          [
+            "在哪里能看到整座钟楼？",
+            "从教堂立面往广场空地退几步。"
+          ],
+          [
+            "这是圣佩德罗·克拉韦尔教堂吗？",
+            "两座教堂各在一处，主教座堂在宣言广场边。"
+          ],
+          [
+            "随时都可以入内吗？",
+            "请向堂区查询参观与礼拜时间。"
+          ],
+          [
+            "附近还能顺路去哪？",
+            "宗教裁判所宫在玻利瓦尔公园一带的另一侧。"
+          ],
+          [
+            "室内可以拍照吗？",
+            "先询问工作人员，礼拜时如有要求请收起相机。"
+          ]
+        ]
+      }
+    }
   }
 }

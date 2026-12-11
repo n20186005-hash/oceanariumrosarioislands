@@ -9,12 +9,12 @@ const ratings: Partial<Record<GuideSlug, {score: number; count: number; url: str
   'plaza-santo-domingo': { score: 4.6, count: 10871, url: 'https://www.google.com/maps/search/?api=1&query=Plaza+de+Santo+Domingo%2C+Centro+Hist%C3%B3rico%2C+Cartagena+de+Indias%2C+Bol%C3%ADvar%2C+Colombia&query_place_id=ChIJK5gNOqAv9o4ROBqrL_clHwU', checked: '2026-12-11', provider: 'Google Maps' },
   'teatro-adolfo-mejia': { score: 4.4, count: 79, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d7212413-Reviews-Teatro_Adolfo_Mejia_Teatro_Heredia-Cartagena_Cartagena_District_Bolivar_Departmen.html', checked: '2026-12-11', provider: 'Tripadvisor' },
   'plaza-de-la-aduana': { score: 4.6, count: 3280, url: 'https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Aduana+Cartagena&query_place_id=ChIJsfwXWHUv9o4R-yrFJEjioNs', checked: '2026-12-11', provider: 'Google Maps' },
-  'castillo-san-felipe': { score: 4.4, count: 13284, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
-  'boca-del-puente': { score: 4.2, count: 2730, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
-  'las-bovedas': { score: 3.7, count: 2417, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
-  'museo-naval': { score: 4, count: 1067, url: 'https://www.tripadvisor.com/Attractions-g297476-Activities-c49-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
-  'museo-oro-zenu': { score: 4.1, count: 2292, url: 'https://www.tripadvisor.com/Attractions-g297476-Activities-c49-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
-  'santuario-san-pedro-claver': { score: 4.4, count: 2881, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
+  'castillo-san-felipe': { score: 4.7, count: 66399, url: 'https://wanderlog.com/es/place/details/3600/castillo-de-san-felipe-de-barajas', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'boca-del-puente': { score: 4.7, count: 37003, url: 'https://wanderlog.com/place/details/21268/torre-do-rel%C3%B3gio', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'las-bovedas': { score: 4.5, count: 8600, url: 'https://wanderlog.com/place/details/21267/las-bvedas', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'museo-naval': { score: 4.6, count: 3918, url: 'https://wanderlog.com/place/details/141718/museo-naval-del-caribe', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'museo-oro-zenu': { score: 4.6, count: 1380, url: 'https://wanderlog.com/place/details/42429/museo-del-oro-zen%C3%BA', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'santuario-san-pedro-claver': { score: 4.7, count: 2703, url: 'https://wanderlog.com/place/details/3603/igreja-de-s%C3%A3o-pedro-claver', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
   'aviario-nacional-baru': { score: 4.8, count: 593, url: 'https://www.tripadvisor.com/Attraction_Review-g1507145-d9822717-Reviews-Aviario_Nacional_de_Colombia-Isla_Baru_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
   'plaza-santisima-trinidad': { score: 4.5, count: 489, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d10292924-Reviews-Plaza_de_La_Trinidad-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
   'convento-la-popa': { score: 4.2, count: 4447, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d2421858-Reviews-La_Popa_Convent-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
@@ -70,17 +70,17 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
   const p = visitorGuide(slug,locale);
   const c = p.c;
   const w = labels[locale];
-  const rating = ratings[slug];
+  const rating = p.rating ?? ratings[slug];
   const numberLocale = { en: 'en', es: 'es-CO', zh: 'zh-CN' }[locale];
   const score = rating?.score.toLocaleString(numberLocale, { minimumFractionDigits: 1 });
   const count = rating?.count.toLocaleString(numberLocale);
   const reviewCountLabel = { en: 'reviews', es: 'opiniones', zh: '条评价' }[locale];
-  const sourceDate = slug === 'plaza-santisima-trinidad' || slug === 'convento-la-popa' || slug === 'plaza-de-la-aduana' || slug === 'parque-del-centenario' || slug === 'plaza-santo-domingo' || slug === 'teatro-adolfo-mejia'
-    ? '2026-12-11' : '2026-11-24';
+  const sourceDate = p.sourceDate ?? (slug === 'plaza-santisima-trinidad' || slug === 'convento-la-popa' || slug === 'plaza-de-la-aduana' || slug === 'parque-del-centenario' || slug === 'plaza-santo-domingo' || slug === 'teatro-adolfo-mejia'
+    ? '2026-12-11' : '2026-11-24');
   const map = p.map;
   const url = 'https://www.oceanariumrosarioislands.com';
   const titleWith = (label: string) => label + (locale === 'zh' ? '' : ' ') + c.title;
-  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
+  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, cathedral: { en: 'Cathedral', es: 'Catedral', zh: '主教座堂' }[locale], park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
