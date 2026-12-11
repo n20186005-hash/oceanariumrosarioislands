@@ -2389,5 +2389,193 @@
         ]
       }
     }
+  },
+  "museo-arte-moderno": {
+    "address": "Museo de Arte Moderno de Cartagena, Plaza de San Pedro Claver, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "artMuseum",
+    "authority": "Museo de Arte Moderno de Cartagena",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Moderno_de_Cartagena.jpg",
+    "image": "/port/museo-arte-moderno.webp",
+    "related": [
+      "santuario-san-pedro-claver",
+      "plaza-de-la-aduana",
+      "museo-naval"
+    ],
+    "sources": [
+      "https://mamcartagena.org/",
+      "https://mamcartagena.org/faq/"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.4,
+      "count": 484,
+      "url": "https://wanderlog.com/place/details/21274/museo-de-arte-moderno-cartagena",
+      "checked": "2026-12-11",
+      "provider": "Google Maps · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Museo de Arte Moderno de Cartagena",
+        "subtitle": "Arte colombiano y latinoamericano en la Plaza de San Pedro Claver",
+        "scene": "Desde la plaza, entra al museo y consulta qué salas tienen colección permanente y cuáles albergan muestras temporales.",
+        "advice": "Si vienes del muelle, reserva el museo para después del desembarque y deja tiempo antes de que cierren las salas.",
+        "feature": "La colección permanente y las exposiciones temporales permiten comparar obras y enfoques en una sola visita.",
+        "about": "Es un museo de arte moderno situado junto al Santuario de San Pedro Claver, en el Centro Histórico.",
+        "manager": "El Museo de Arte Moderno de Cartagena gestiona las salas, la programación y las visitas guiadas que anuncia en su web.",
+        "duration": "Reserva entre 45 y 75 minutos, según el número de salas que quieras recorrer.",
+        "conditions": "El museo ocupa dos plantas. Pregunta con antelación por el recorrido accesible si necesitas evitar escaleras.",
+        "hours": "El museo publica horario de martes a viernes de 11:00 a 18:00, y sábados y domingos de 11:00 a 17:00. Consulta el horario especial de los lunes festivos en su web.",
+        "fees": "La entrada al museo es de pago. Consulta la tarifa vigente en su web o en la taquilla.",
+        "transport": "Desde La Bodeguita, camina hacia la Plaza de la Aduana y continúa hasta la Plaza de San Pedro Claver. Busca el acceso del museo en la plaza.",
+        "history": "El museo reúne arte moderno colombiano y latinoamericano. Su colección permanente permite acercarse a artistas de la región entre exposiciones temporales.",
+        "architecture": "Dentro del edificio histórico, observa cómo las salas y los pasos entre ellas cambian la distancia a las obras.",
+        "culture": "Las muestras temporales pueden presentar artistas locales, nacionales e internacionales. Consulta el programa antes de ir si buscas una exposición concreta.",
+        "experience": "Elige dos obras con técnicas distintas y vuelve a mirarlas después de leer las fichas de sala.",
+        "notice": "Consulta las reglas de fotografía de cada sala y deja espacio a otros visitantes frente a las obras.",
+        "caption": "Interior del Museo de Arte Moderno de Cartagena. La disposición de las obras cambia con el programa.",
+        "route": [
+          "Llega a la Plaza de San Pedro Claver y localiza la entrada del museo.",
+          "Pregunta en la recepción qué salas están abiertas y comienza por la colección permanente.",
+          "Termina con la exposición temporal y vuelve a la plaza para continuar a pie."
+        ],
+        "photo": [
+          "Desde la plaza, encuadra el acceso al museo junto con el espacio público.",
+          "Si la sala permite fotografías, toma una vista general sin flash ni trípode."
+        ],
+        "stay": [
+          "Alójate en el Centro Histórico para combinar el museo con otras visitas próximas. Desde Getsemaní también puedes llegar a pie por el centro."
+        ],
+        "faq": [
+          [
+            "¿Es parte del santuario?",
+            "El museo y el santuario tienen entradas y horarios propios."
+          ],
+          [
+            "¿Abre los lunes?",
+            "Normalmente cierra. Si el lunes es festivo, la web indica que abre y cierra el martes siguiente."
+          ],
+          [
+            "¿Puedo reservar una visita guiada?",
+            "Sí. El museo recomienda consultar antes, sobre todo para grupos."
+          ],
+          [
+            "¿Hay exposiciones temporales?",
+            "Sí. Revisa el calendario del museo antes de ir."
+          ],
+          [
+            "¿Cómo llego desde el muelle?",
+            "Camina por la Plaza de la Aduana hacia la Plaza de San Pedro Claver."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Cartagena Museum of Modern Art",
+        "subtitle": "Colombian and Latin American art on Plaza de San Pedro Claver",
+        "scene": "Enter from the square and ask which galleries contain works from the permanent collection and which hold temporary exhibitions.",
+        "advice": "If you are coming from the pier, save the museum for after disembarking and allow time before the galleries close.",
+        "feature": "The permanent collection and temporary exhibitions let you compare artworks and approaches in the same visit.",
+        "about": "The museum stands next to the Sanctuary of San Pedro Claver in the historic center.",
+        "manager": "The Cartagena Museum of Modern Art runs the galleries, exhibition program and guided tours listed on its website.",
+        "duration": "Allow 45 to 75 minutes, depending on how many galleries you want to visit.",
+        "conditions": "The museum occupies two floors. Ask in advance about accessible routes if you need to avoid stairs.",
+        "hours": "Published hours are Tuesday to Friday from 11 am to 6 pm and Saturday and Sunday from 11 am to 5 pm. Check the museum website for public-holiday Monday hours.",
+        "fees": "The museum charges admission. Check the current price online or at the ticket desk.",
+        "transport": "From La Bodeguita, walk through Plaza de la Aduana and continue to Plaza de San Pedro Claver. Look for the museum entrance on the square.",
+        "history": "The museum brings together modern Colombian and Latin American art. The permanent collection introduces artists from the region alongside temporary shows.",
+        "architecture": "Inside the historic building, notice how its rooms and connecting passages change your viewing distance from the artworks.",
+        "culture": "Temporary exhibitions can feature local, Colombian and international artists. Check the program before visiting for a specific show.",
+        "experience": "Choose two works made with different techniques and look at them again after reading their gallery labels.",
+        "notice": "Check the photography rules for each gallery and give other visitors room to see the works.",
+        "caption": "Inside the Cartagena Museum of Modern Art. The artworks on view change with the exhibition program.",
+        "route": [
+          "Reach Plaza de San Pedro Claver and find the museum entrance.",
+          "Ask at reception which galleries are open and begin with the permanent collection.",
+          "Finish with the temporary exhibition and return to the square to continue on foot."
+        ],
+        "photo": [
+          "From the square, frame the entrance together with the surrounding public space.",
+          "Where photography is permitted, take a wide gallery view without flash or a tripod."
+        ],
+        "stay": [
+          "Stay in the historic center to combine the museum with other nearby visits. You can also walk from Getsemaní through the old town."
+        ],
+        "faq": [
+          [
+            "Is it part of the sanctuary?",
+            "The museum and sanctuary have separate entrances and hours."
+          ],
+          [
+            "Is it open on Mondays?",
+            "It usually closes. When Monday is a public holiday, its website says it opens Monday and closes the next day."
+          ],
+          [
+            "Can I book a guided tour?",
+            "Yes. The museum recommends arranging it in advance, especially for groups."
+          ],
+          [
+            "Are there temporary exhibitions?",
+            "Yes. Check the museum calendar before visiting."
+          ],
+          [
+            "How do I get there from the pier?",
+            "Walk through Plaza de la Aduana to Plaza de San Pedro Claver."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "卡塔赫纳现代艺术博物馆",
+        "subtitle": "在圣佩德罗·克拉韦尔广场看哥伦比亚与拉美现代艺术",
+        "scene": "从广场找到入口，进馆后先问清哪些展厅陈列常设馆藏，哪些在办临展。",
+        "advice": "若当天从码头返航，可把博物馆排在下船后，给闭馆前的参观留出时间。",
+        "feature": "一趟可以看常设馆藏和临时展览，比较不同作品和创作方式。",
+        "about": "博物馆在老城，紧邻圣佩德罗·克拉韦尔圣所。",
+        "manager": "卡塔赫纳现代艺术博物馆负责展厅运营、展览安排及官网公布的导览服务。",
+        "duration": "按要看的展厅数量预留45至75分钟。",
+        "conditions": "博物馆有两层。如需避开楼梯，建议提前向馆方询问无障碍路线。",
+        "hours": "馆方公布周二至周五11:00至18:00开放，周六、周日11:00至17:00开放。逢周一公休日可查官网的特别安排。",
+        "fees": "博物馆需购票，现行票价可查馆方网站或售票处。",
+        "transport": "从博德吉塔码头经海关广场走到圣佩德罗·克拉韦尔广场，沿广场找博物馆入口。",
+        "history": "馆内收藏哥伦比亚和拉丁美洲现代艺术作品。常设馆藏与不定期更换的临展相互补充，可以借此认识这一地区的艺术家。",
+        "architecture": "在历史建筑里走过展厅与相连的通道，留意空间如何改变你观看作品的距离。",
+        "culture": "临展会介绍卡塔赫纳本地、哥伦比亚其他地区及海外的艺术家。想看某个展览可先查馆方日程。",
+        "experience": "挑两件使用不同技法的作品，读完说明牌后回头再看。",
+        "notice": "进展厅先看拍摄规定，在作品前给其他访客留出空间。",
+        "caption": "卡塔赫纳现代艺术博物馆展厅实景，陈列随展览日程调整。",
+        "route": [
+          "到圣佩德罗·克拉韦尔广场找到博物馆入口。",
+          "在接待处问清开放展厅，先看常设馆藏。",
+          "看完临展回到广场，继续步行游览老城。"
+        ],
+        "photo": [
+          "在广场上把入口和周边的公共空间一起收入画面。",
+          "展厅允许拍照时，可拍展厅全景，避免使用闪光灯和三脚架。"
+        ],
+        "stay": [
+          "住历史中心方便串联博物馆和周边景点。从赫塞马尼也可步行穿过老城抵达。"
+        ],
+        "faq": [
+          [
+            "博物馆属于旁边的圣所吗？",
+            "两处各有入口及开放时间。"
+          ],
+          [
+            "周一开门吗？",
+            "通常闭馆。若周一是公休日，馆方说明周一开放、次日闭馆。"
+          ],
+          [
+            "可以预约导览吗？",
+            "可以，馆方建议提前联系，团体尤其如此。"
+          ],
+          [
+            "有临时展览吗？",
+            "有，出发前可查馆方展览日程。"
+          ],
+          [
+            "从码头怎样走？",
+            "经海关广场步行到圣佩德罗·克拉韦尔广场。"
+          ]
+        ]
+      }
+    }
   }
 }
