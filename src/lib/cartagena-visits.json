@@ -1829,5 +1829,375 @@
         ]
       }
     }
+  },
+  "parque-apolo": {
+    "address": "Parque Apolo, El Cabrero, Cartagena de Indias, Bolívar, Colombia",
+    "group": "park",
+    "authority": "Alcaldía Mayor de Cartagena de Indias",
+    "source": "https://www.cartagena.gov.co/noticias/cartagena-fortalece-su-corredor-verde-parque-apolo-reverdece-recuperacion-mas-4000-metros-cuadrados-zonas-verdes-para-el-disfrute-todos",
+    "sources": [
+      "https://www.cartagena.gov.co/noticias/cartagena-fortalece-su-corredor-verde-parque-apolo-reverdece-recuperacion-mas-4000-metros-cuadrados-zonas-verdes-para-el-disfrute-todos",
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf#page=35"
+    ],
+    "sourceDate": "2026-12-11",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Parque_apolo_1.JPG",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_apolo_1.JPG",
+    "related": [
+      "casa-museo-rafael-nunez",
+      "las-bovedas"
+    ],
+    "copy": {
+      "en": {
+        "title": "Apolo Park",
+        "subtitle": "A green stop across from the Rafael Núñez House Museum",
+        "scene": "Cross into the park from Carrera 2 and follow the paths away from the road.",
+        "advice": "Allow 20–30 minutes for the paths and monuments.",
+        "feature": "Plantings, commemorative busts and the chapel set the park apart from the nearby house museum.",
+        "about": "Built in 1994 to mark a century since Rafael Núñez’s death, the park is in El Cabrero.",
+        "manager": "The City of Cartagena oversees the public park. Its environmental agency led the restoration of the green areas.",
+        "hours": "The park is outdoors. Follow signs at the entrances for opening times.",
+        "fees": "Free admission to the public park.",
+        "transport": "Walk north from Las Bóvedas to El Cabrero and enter opposite the house museum.",
+        "history": "Built in 1994 to mark a century since Rafael Núñez’s death, the park is in El Cabrero.",
+        "architecture": "Plantings, commemorative busts and the chapel set the park apart from the nearby house museum.",
+        "culture": "Look at the chapel and the busts from the park paths. Read the names at the monuments to place them in Cartagena’s history.",
+        "experience": "Look at the chapel and the busts from the park paths. Read the names at the monuments to place them in Cartagena’s history.",
+        "notice": "The park is outdoors. Follow signs at the entrances for opening times.",
+        "caption": "Apolo Park",
+        "duration": "Allow 20–30 minutes for the paths and monuments.",
+        "conditions": "Cross into the park from Carrera 2 and follow the paths away from the road.",
+        "route": [
+          "Start opposite the museum.",
+          "Follow the park paths past the busts.",
+          "Return to Carrera 2 to continue to the museum or the city walls."
+        ],
+        "photo": [
+          "Use the path edge to frame the chapel with surrounding greenery."
+        ],
+        "stay": [
+          "Stay in San Diego to visit on foot."
+        ],
+        "faq": [
+          [
+            "Is the park the same visit as the house museum?",
+            "They have separate entrances across the street."
+          ],
+          [
+            "Is admission free?",
+            "The public park is free."
+          ],
+          [
+            "How long should I allow?",
+            "About 20–30 minutes."
+          ],
+          [
+            "What can I see outdoors?",
+            "The paths, historical busts and chapel exterior."
+          ],
+          [
+            "Where can I go next?",
+            "Visit the Rafael Núñez House Museum or walk back toward Las Bóvedas."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Parque Apolo",
+        "subtitle": "Una parada verde frente a la Casa Museo Rafael Núñez",
+        "scene": "Entra desde la carrera 2 y sigue los senderos que se alejan de la vía.",
+        "advice": "Reserva de 20 a 30 minutos para los senderos y monumentos.",
+        "feature": "La vegetación, los bustos y la ermita distinguen el parque de la casa museo cercana.",
+        "about": "El parque se construyó en 1994 en El Cabrero para conmemorar el centenario de la muerte de Rafael Núñez.",
+        "manager": "La Alcaldía de Cartagena tiene a su cargo el parque público. Su entidad ambiental recuperó las zonas verdes.",
+        "hours": "El parque está al aire libre. Consulta el horario señalado en los accesos.",
+        "fees": "El acceso al parque público es gratuito.",
+        "transport": "Camina al norte desde Las Bóvedas hasta El Cabrero y entra frente a la casa museo.",
+        "history": "El parque se construyó en 1994 en El Cabrero para conmemorar el centenario de la muerte de Rafael Núñez.",
+        "architecture": "La vegetación, los bustos y la ermita distinguen el parque de la casa museo cercana.",
+        "culture": "Observa la ermita y los bustos desde los senderos. Lee los nombres junto a los monumentos para situarlos en la historia de Cartagena.",
+        "experience": "Observa la ermita y los bustos desde los senderos. Lee los nombres junto a los monumentos para situarlos en la historia de Cartagena.",
+        "notice": "El parque está al aire libre. Consulta el horario señalado en los accesos.",
+        "caption": "Parque Apolo",
+        "duration": "Reserva de 20 a 30 minutos para los senderos y monumentos.",
+        "conditions": "Entra desde la carrera 2 y sigue los senderos que se alejan de la vía.",
+        "route": [
+          "Empieza frente a la casa museo.",
+          "Sigue los senderos del parque junto a los bustos.",
+          "Vuelve a la carrera 2 para ir al museo o a las murallas."
+        ],
+        "photo": [
+          "Desde el borde de un sendero, encuadra la ermita con la vegetación."
+        ],
+        "stay": [
+          "Alójate en San Diego para llegar a pie."
+        ],
+        "faq": [
+          [
+            "¿Es la misma visita que la casa museo?",
+            "Los dos lugares tienen accesos propios a lados opuestos de la calle."
+          ],
+          [
+            "¿Se paga entrada?",
+            "El parque público es gratuito."
+          ],
+          [
+            "¿Cuánto tiempo conviene reservar?",
+            "Entre 20 y 30 minutos."
+          ],
+          [
+            "¿Qué puedo ver al aire libre?",
+            "Los senderos, los bustos históricos y el exterior de la ermita."
+          ],
+          [
+            "¿Adónde puedo ir después?",
+            "Visita la casa museo o vuelve hacia Las Bóvedas."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "阿波罗公园",
+        "subtitle": "努涅斯故居对面的绿地",
+        "scene": "从第二大道进入，沿步道走离街道。",
+        "advice": "建议留二十至三十分钟看步道和纪念设施。",
+        "feature": "绿化、人物胸像和小教堂是这处公园的看点。",
+        "about": "公园位于埃尔卡夫雷罗街区，一九九四年建成，纪念拉斐尔·努涅斯逝世一百周年。",
+        "manager": "公园由卡塔赫纳市政府负责，绿地修复由市环境主管机构牵头。",
+        "hours": "公园在户外，开放时间以入口公告为准。",
+        "fees": "公共公园免费进入。",
+        "transport": "从拱顶长廊向北步行到埃尔卡夫雷罗，从故居博物馆对面进入。",
+        "history": "公园位于埃尔卡夫雷罗街区，一九九四年建成，纪念拉斐尔·努涅斯逝世一百周年。",
+        "architecture": "绿化、人物胸像和小教堂是这处公园的看点。",
+        "culture": "沿步道看小教堂和胸像，可读铭牌了解纪念人物与卡塔赫纳的联系。",
+        "experience": "沿步道看小教堂和胸像，可读铭牌了解纪念人物与卡塔赫纳的联系。",
+        "notice": "公园在户外，开放时间以入口公告为准。",
+        "caption": "阿波罗公园",
+        "duration": "建议留二十至三十分钟看步道和纪念设施。",
+        "conditions": "从第二大道进入，沿步道走离街道。",
+        "route": [
+          "从故居博物馆对面进园。",
+          "沿步道经过纪念胸像。",
+          "回到第二大道，过街参观故居或继续走向城墙。"
+        ],
+        "photo": [
+          "站在步道边缘，把绿化和小教堂一同拍入画面。"
+        ],
+        "stay": [
+          "住在圣迭戈街区可以步行前往。"
+        ],
+        "faq": [
+          [
+            "公园和故居是同一个入口吗？",
+            "两个地点分处街道两侧，各有入口。"
+          ],
+          [
+            "要买门票吗？",
+            "公共公园免费。"
+          ],
+          [
+            "建议留多久？",
+            "二十至三十分钟。"
+          ],
+          [
+            "室外可以看什么？",
+            "可以看步道、人物胸像和小教堂外观。"
+          ],
+          [
+            "接下来可以去哪？",
+            "过街参观努涅斯故居，或走回拱顶长廊。"
+          ]
+        ]
+      }
+    },
+    "rating": {
+      "score": 4.3,
+      "count": 387,
+      "provider": "Google Maps",
+      "checked": "2026-12-11",
+      "url": "https://www.google.com/maps/search/?api=1&query=Parque%20Apolo%2C%20El%20Cabrero%2C%20Cartagena%20de%20Indias%2C%20Bol%C3%ADvar%2C%20Colombia&query_place_id=ChIJC7_JM5ov9o4RcG9m0phaAE4"
+    }
+  },
+  "monumento-india-catalina": {
+    "address": "Monumento a la India Catalina, Plaza de Puerto Duro, Avenida Venezuela, Cartagena de Indias, Bolívar, Colombia",
+    "group": "monument",
+    "authority": "Instituto de Patrimonio y Cultura de Cartagena (IPCC)",
+    "source": "https://ipcc.gov.co/wp-content/uploads/2024/05/Inventario-y-Valoracion-del-Patrimonio-Mueble-en-Espacio-Publico-en-el-Centro-Historico-de-Cartagena.pdf#page=140",
+    "sources": [
+      "https://ipcc.gov.co/wp-content/uploads/2024/05/Inventario-y-Valoracion-del-Patrimonio-Mueble-en-Espacio-Publico-en-el-Centro-Historico-de-Cartagena.pdf#page=140",
+      "https://colombia.travel/es/cartagena/monumento-la-india-catalina"
+    ],
+    "photoSource": "https://commons.wikimedia.org/wiki/File:India_Catalina_Statue%2C_Cartagena%2C_Colombia_(24609798295).jpg",
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 3.9,
+      "count": 98,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g297476-d7181000-Reviews-Monumento_a_la_India_Catalina-Cartagena_Cartagena_District_Bolivar_Department.html",
+      "provider": "Tripadvisor",
+      "checked": "2026-12-11"
+    },
+    "related": [
+      "parque-del-centenario",
+      "parque-apolo"
+    ],
+    "copy": {
+      "en": {
+        "title": "India Catalina Monument",
+        "subtitle": "Eladio Gil’s bronze at Puerto Duro",
+        "scene": "Approach from the footpath to see the figure against the open sky.",
+        "advice": "Allow 10–20 minutes on a walk between La Matuna and the northern walls.",
+        "feature": "Look from the footpath at how the bronze silhouette changes as you pass the pedestal.",
+        "about": "Eladio Gil’s bronze at Puerto Duro",
+        "manager": "Cartagena’s heritage institute lists the sculpture in its public-art inventory.",
+        "hours": "The outdoor monument is free to visit. Daylight gives a clear view of the figure and pedestal.",
+        "fees": "The outdoor monument is free to visit. Daylight gives a clear view of the figure and pedestal.",
+        "transport": "Walk to the Puerto Duro sector on Avenida Venezuela, La Matuna.",
+        "history": "Catalina served as an interpreter during the Spanish conquest. Eladio Gil’s sculpture was unveiled in 1974 and moved to Puerto Duro in 2011.",
+        "architecture": "Look from the footpath at how the bronze silhouette changes as you pass the pedestal.",
+        "culture": "Catalina served as an interpreter during the Spanish conquest. Eladio Gil’s sculpture was unveiled in 1974 and moved to Puerto Duro in 2011.",
+        "experience": "Look from the footpath at how the bronze silhouette changes as you pass the pedestal.",
+        "notice": "Use marked pedestrian crossings along Avenida Venezuela.",
+        "caption": "India Catalina Monument",
+        "duration": "Allow 10–20 minutes on a walk between La Matuna and the northern walls.",
+        "conditions": "Use marked pedestrian crossings along Avenida Venezuela.",
+        "route": [
+          "Start on the La Matuna side of Avenida Venezuela.",
+          "Walk to the Puerto Duro monument and read the pedestal from the pedestrian area.",
+          "Continue along the old-town edge toward San Diego."
+        ],
+        "photo": [
+          "Frame the figure from the plaza with open sky behind it."
+        ],
+        "stay": [
+          "Stay in San Diego for a walk from the north end of the walled city."
+        ],
+        "faq": [
+          [
+            "Where is the original monument?",
+            "At Puerto Duro on Avenida Venezuela."
+          ],
+          [
+            "Is it free?",
+            "The outdoor monument is free to visit."
+          ],
+          [
+            "Who made it?",
+            "The sculptor was Eladio Gil."
+          ],
+          [
+            "How long should I stop?",
+            "Allow 10–20 minutes for viewing and photos."
+          ],
+          [
+            "Can I continue on foot?",
+            "Yes, follow the sidewalk toward San Diego."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Monumento a la India Catalina",
+        "subtitle": "El bronce de Eladio Gil en Puerto Duro",
+        "scene": "Acércate por la acera para ver la figura recortada contra el cielo.",
+        "advice": "Reserva de 10 a 20 minutos entre La Matuna y las murallas del norte.",
+        "feature": "Desde el paso peatonal, observa cómo cambia la silueta de bronce al rodear el pedestal.",
+        "about": "El bronce de Eladio Gil en Puerto Duro",
+        "manager": "El Instituto de Patrimonio y Cultura de Cartagena incluye la escultura en su inventario de arte público.",
+        "hours": "El monumento exterior es de acceso gratuito. La luz del día permite ver bien la figura y el pedestal.",
+        "fees": "El monumento exterior es de acceso gratuito. La luz del día permite ver bien la figura y el pedestal.",
+        "transport": "Camina hasta Puerto Duro, sobre la avenida Venezuela en La Matuna.",
+        "history": "Catalina fue intérprete durante la conquista española. La obra de Eladio Gil fue inaugurada en 1974 y trasladada a Puerto Duro en 2011.",
+        "architecture": "Desde el paso peatonal, observa cómo cambia la silueta de bronce al rodear el pedestal.",
+        "culture": "Catalina fue intérprete durante la conquista española. La obra de Eladio Gil fue inaugurada en 1974 y trasladada a Puerto Duro en 2011.",
+        "experience": "Desde el paso peatonal, observa cómo cambia la silueta de bronce al rodear el pedestal.",
+        "notice": "Usa los cruces señalizados de la avenida Venezuela.",
+        "caption": "Monumento a la India Catalina",
+        "duration": "Reserva de 10 a 20 minutos entre La Matuna y las murallas del norte.",
+        "conditions": "Usa los cruces señalizados de la avenida Venezuela.",
+        "route": [
+          "Empieza en el lado de La Matuna de la avenida Venezuela.",
+          "Camina hasta el monumento y observa el pedestal desde la zona peatonal.",
+          "Continúa por el borde del casco antiguo hacia San Diego."
+        ],
+        "photo": [
+          "Encuadra la figura desde la plaza con el cielo despejado al fondo."
+        ],
+        "stay": [
+          "Alójate en San Diego para llegar a pie desde el norte de la ciudad amurallada."
+        ],
+        "faq": [
+          [
+            "¿Dónde está el monumento original?",
+            "En Puerto Duro, sobre la avenida Venezuela."
+          ],
+          [
+            "¿Se paga entrada?",
+            "El monumento exterior es de acceso gratuito."
+          ],
+          [
+            "¿Quién hizo la escultura?",
+            "El escultor fue Eladio Gil."
+          ],
+          [
+            "¿Cuánto tiempo conviene parar?",
+            "De 10 a 20 minutos para observarla y tomar fotos."
+          ],
+          [
+            "¿Se puede continuar caminando?",
+            "Sí, sigue la acera hacia San Diego."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "卡塔利娜纪念像",
+        "subtitle": "杜罗港广场上的埃拉迪奥·希尔铜雕",
+        "scene": "沿人行道靠近，可以用开阔天空作为铜像的背景。",
+        "advice": "从拉马图纳走往北侧城墙时，可留十至二十分钟停留。",
+        "feature": "沿广场人行区域换个角度，观察铜像轮廓和基座的关系。",
+        "about": "杜罗港广场上的埃拉迪奥·希尔铜雕",
+        "manager": "卡塔赫纳遗产与文化研究所将雕像列入公共艺术遗产名录。",
+        "hours": "纪念像位于户外，可免费参观。白天更容易看清人物和基座。",
+        "fees": "纪念像位于户外，可免费参观。白天更容易看清人物和基座。",
+        "transport": "沿拉马图纳的委内瑞拉大道步行到杜罗港广场。",
+        "history": "卡塔利娜曾在西班牙征服时期担任译员。埃拉迪奥·希尔创作的铜像于一九七四年揭幕，并于二〇一一年迁到杜罗港广场。",
+        "architecture": "沿广场人行区域换个角度，观察铜像轮廓和基座的关系。",
+        "culture": "卡塔利娜曾在西班牙征服时期担任译员。埃拉迪奥·希尔创作的铜像于一九七四年揭幕，并于二〇一一年迁到杜罗港广场。",
+        "experience": "沿广场人行区域换个角度，观察铜像轮廓和基座的关系。",
+        "notice": "横过委内瑞拉大道时走标示的人行横道。",
+        "caption": "卡塔利娜纪念像",
+        "duration": "从拉马图纳走往北侧城墙时，可留十至二十分钟停留。",
+        "conditions": "横过委内瑞拉大道时走标示的人行横道。",
+        "route": [
+          "从委内瑞拉大道拉马图纳一侧出发。",
+          "步行到杜罗港广场，从人行区看铜像和基座。",
+          "沿老城边缘继续往圣迭戈走。"
+        ],
+        "photo": [
+          "在广场内以开阔天空为背景拍铜像。"
+        ],
+        "stay": [
+          "可住圣迭戈街区，从城墙内北端步行前往。"
+        ],
+        "faq": [
+          [
+            "原作在哪里？",
+            "在委内瑞拉大道旁的杜罗港广场。"
+          ],
+          [
+            "需要门票吗？",
+            "户外纪念像可免费参观。"
+          ],
+          [
+            "是谁创作了雕像？",
+            "雕塑家埃拉迪奥·希尔。"
+          ],
+          [
+            "停留多久合适？",
+            "参观和拍照可留十至二十分钟。"
+          ],
+          [
+            "之后能继续步行吗？",
+            "可以，沿人行道走向圣迭戈街区。"
+          ]
+        ]
+      }
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/India_Catalina_Statue%2C_Cartagena%2C_Colombia_%2824609798295%29.jpg"
   }
 }
