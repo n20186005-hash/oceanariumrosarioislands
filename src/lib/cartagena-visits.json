@@ -1455,5 +1455,191 @@
         ]
       }
     }
+  },
+  "casa-museo-rafael-nunez": {
+    "address": "Casa Museo Rafael Núñez, Carrera 2 #41-89, El Cabrero, Cartagena de Indias, Bolívar, Colombia",
+    "group": "museum",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Casa_de_Rafael_Nunez.JPG",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Casa_de_Rafael_Nunez.JPG",
+    "authority": "Ministerio de las Culturas, las Artes y los Saberes de Colombia",
+    "source": "https://cartagenacomisionfilmica.com/es/locaciones/casa-museo-rafael-nunez",
+    "sources": [
+      "https://cartagenacomisionfilmica.com/es/locaciones/casa-museo-rafael-nunez",
+      "https://cartagenasocialclub.com/guia/casa-museo-rafael-nunez/",
+      "https://mng.mincultura.gov.co/ministerio/atencion-al-ciudadano/Documents/SEDES%20MINCULTURA_2023.pdf#page=17"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.3,
+      "count": 184,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g297476-d6132701-Reviews-Casa_Museo_Rafael_Nunez-Cartagena_Cartagena_District_Bolivar_Department.html",
+      "checked": "2026-12-11",
+      "provider": "Tripadvisor"
+    },
+    "related": [
+      "las-bovedas",
+      "teatro-adolfo-mejia"
+    ],
+    "copy": {
+      "en": {
+        "title": "Rafael Núñez House Museum",
+        "subtitle": "A nineteenth-century wooden house in El Cabrero",
+        "scene": "Look at the shaded wooden gallery from across the street before entering.",
+        "about": "Rafael Núñez lived here with Soledad Román. The house was declared a national monument in 1950.",
+        "manager": "Colombia’s Ministry of Cultures lists the house among its museums.",
+        "hours": "Tuesday–Friday 9 am–5 pm. Weekends and holidays 10 am–4 pm. Closed Monday.",
+        "fees": "Admission is free.",
+        "transport": "Walk north from Las Bóvedas to Carrera 2 No. 41-89, opposite Parque Apolo.",
+        "feature": "Rocking chairs, a piano and writing furniture show how the house was used.",
+        "advice": "Allow 35–60 minutes to see the rooms. Ask staff about step-free access if needed.",
+        "route": [
+          "Start opposite the house at Parque Apolo.",
+          "Enter from Carrera 2 and follow the open rooms.",
+          "Return to the street and walk toward Las Bóvedas."
+        ],
+        "photo": [
+          "Frame the wooden frontage from the opposite pavement. Ask staff before taking indoor photos."
+        ],
+        "stay": [
+          "Stay in San Diego for a walking route between the walls and El Cabrero."
+        ],
+        "faq": [
+          [
+            "Is admission free?",
+            "Admission is free."
+          ],
+          [
+            "Is it open on Mondays?",
+            "The museum is closed on Mondays."
+          ],
+          [
+            "What is on display?",
+            "Rocking chairs, a piano and writing furniture show how the house was used."
+          ],
+          [
+            "Where is the entrance?",
+            "Walk north from Las Bóvedas to Carrera 2 No. 41-89, opposite Parque Apolo."
+          ],
+          [
+            "Can I walk on to Las Bóvedas?",
+            "Yes. Walk back toward the city walls."
+          ]
+        ],
+        "duration": "Allow 35–60 minutes to see the rooms. Ask staff about step-free access if needed.",
+        "conditions": "Allow 35–60 minutes to see the rooms. Ask staff about step-free access if needed.",
+        "history": "Rafael Núñez lived here with Soledad Román. The house was declared a national monument in 1950.",
+        "architecture": "Look at the shaded wooden gallery from across the street before entering.",
+        "culture": "Rocking chairs, a piano and writing furniture show how the house was used.",
+        "experience": "Enter from Carrera 2 and follow the open rooms.",
+        "notice": "Frame the wooden frontage from the opposite pavement. Ask staff before taking indoor photos.",
+        "caption": "Rafael Núñez House Museum"
+      },
+      "es": {
+        "title": "Casa Museo Rafael Núñez",
+        "subtitle": "Una casa de madera del siglo XIX en El Cabrero",
+        "scene": "Mira la galería sombreada de madera desde la acera opuesta antes de entrar.",
+        "about": "Aquí vivieron Rafael Núñez y Soledad Román. La casa fue declarada monumento nacional en 1950.",
+        "manager": "El Ministerio de las Culturas de Colombia incluye la casa entre sus museos.",
+        "hours": "Martes a viernes de 9 a 17 h. Fines de semana y festivos de 10 a 16 h. Lunes cerrado.",
+        "fees": "La entrada es gratuita.",
+        "transport": "Camina al norte desde Las Bóvedas hasta la carrera 2 n.º 41-89, frente al Parque Apolo.",
+        "feature": "Las mecedoras, el piano y el escritorio revelan cómo se usaba la casa.",
+        "advice": "Reserva de 35 a 60 minutos para ver las salas. Consulta al personal si necesitas acceso sin escalones.",
+        "route": [
+          "Empieza frente a la casa en el Parque Apolo.",
+          "Entra por la carrera 2 y recorre las salas abiertas.",
+          "Regresa a la calle y camina hacia Las Bóvedas."
+        ],
+        "photo": [
+          "Encuadra la fachada de madera desde la acera opuesta. Pregunta antes de fotografiar interiores."
+        ],
+        "stay": [
+          "Alójate en San Diego para caminar entre la muralla y El Cabrero."
+        ],
+        "faq": [
+          [
+            "¿Hay que pagar entrada?",
+            "La entrada es gratuita."
+          ],
+          [
+            "¿Abre los lunes?",
+            "El museo cierra los lunes."
+          ],
+          [
+            "¿Qué se exhibe?",
+            "Las mecedoras, el piano y el escritorio revelan cómo se usaba la casa."
+          ],
+          [
+            "¿Dónde queda la entrada?",
+            "Camina al norte desde Las Bóvedas hasta la carrera 2 n.º 41-89, frente al Parque Apolo."
+          ],
+          [
+            "¿Puedo seguir a Las Bóvedas a pie?",
+            "Sí. Camina de regreso hacia la muralla."
+          ]
+        ],
+        "duration": "Reserva de 35 a 60 minutos para ver las salas. Consulta al personal si necesitas acceso sin escalones.",
+        "conditions": "Reserva de 35 a 60 minutos para ver las salas. Consulta al personal si necesitas acceso sin escalones.",
+        "history": "Aquí vivieron Rafael Núñez y Soledad Román. La casa fue declarada monumento nacional en 1950.",
+        "architecture": "Mira la galería sombreada de madera desde la acera opuesta antes de entrar.",
+        "culture": "Las mecedoras, el piano y el escritorio revelan cómo se usaba la casa.",
+        "experience": "Entra por la carrera 2 y recorre las salas abiertas.",
+        "notice": "Encuadra la fachada de madera desde la acera opuesta. Pregunta antes de fotografiar interiores.",
+        "caption": "Casa Museo Rafael Núñez"
+      },
+      "zh": {
+        "title": "拉斐尔·努涅斯故居博物馆",
+        "subtitle": "埃尔卡夫雷罗街区的十九世纪木屋",
+        "scene": "进馆前先在街道对侧看看遮阳的木廊。",
+        "about": "拉斐尔·努涅斯与索莱达·罗曼曾住在这里。故居于一九五〇年列为国家纪念建筑。",
+        "manager": "哥伦比亚文化部将这座故居列入所属博物馆名录。",
+        "hours": "周二至周五九点至十七点。周末及节假日十点至十六点。周一闭馆。",
+        "fees": "免费入馆。",
+        "transport": "从拱顶长廊向北步行，到第二大道四十一至八十九号。入口正对阿波罗公园。",
+        "feature": "摇椅、钢琴和书桌能看出故居不同房间的用途。",
+        "advice": "建议留三十五至六十分钟看展。需要无台阶通行时，可向馆员询问。",
+        "route": [
+          "从故居对面的阿波罗公园出发。",
+          "由第二大道入口进馆，依次看开放的展室。",
+          "出馆回到街上，继续步行去拱顶长廊。"
+        ],
+        "photo": [
+          "在街对面的人行道上拍摄木立面。室内拍照前请先询问馆员。"
+        ],
+        "stay": [
+          "住在圣迭戈街区，可步行往返城墙和埃尔卡夫雷罗。"
+        ],
+        "faq": [
+          [
+            "入馆要买票吗？",
+            "免费入馆。"
+          ],
+          [
+            "周一开门吗？",
+            "博物馆周一闭馆。"
+          ],
+          [
+            "能看到哪些展品？",
+            "摇椅、钢琴和书桌能看出故居不同房间的用途。"
+          ],
+          [
+            "入口在哪儿？",
+            "从拱顶长廊向北步行，到第二大道四十一至八十九号。入口正对阿波罗公园。"
+          ],
+          [
+            "到拱顶长廊能步行吗？",
+            "可以，沿街往老城城墙方向走。"
+          ]
+        ],
+        "duration": "建议留三十五至六十分钟看展。需要无台阶通行时，可向馆员询问。",
+        "conditions": "建议留三十五至六十分钟看展。需要无台阶通行时，可向馆员询问。",
+        "history": "拉斐尔·努涅斯与索莱达·罗曼曾住在这里。故居于一九五〇年列为国家纪念建筑。",
+        "architecture": "进馆前先在街道对侧看看遮阳的木廊。",
+        "culture": "摇椅、钢琴和书桌能看出故居不同房间的用途。",
+        "experience": "由第二大道入口进馆，依次看开放的展室。",
+        "notice": "在街对面的人行道上拍摄木立面。室内拍照前请先询问馆员。",
+        "caption": "拉斐尔·努涅斯故居博物馆"
+      }
+    }
   }
 }
