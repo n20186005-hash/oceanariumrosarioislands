@@ -2630,7 +2630,7 @@
         ],
         "advice": "Entra por el lado de la Catedral.",
         "feature": "Los árboles enmarcan el pedestal y dejan entrever los balcones del perímetro.",
-        "about": "El parque arbolado ocupa una manzana del centro histórico y ofrece perspectivas distintas de los edificios que lo rodean.",
+        "about": "El antiguo espacio cívico permite leer en un solo giro la historia religiosa, judicial y museística del centro, con la Catedral, el Palacio de la Inquisición y el Museo del Oro en distintos bordes.",
         "culture": "La antigua plaza mayor es hoy un jardín público presidido por la estatua ecuestre de Simón Bolívar.",
         "experience": "Rodea la estatua y compara los perfiles del caballo.",
         "faq": [
@@ -2653,6 +2653,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja entre 15 y 25 minutos para bordear el jardín y ver la estatua."
+          ],
+          [
+            "¿Qué museo queda junto al lado de la carrera 4?",
+            "El Museo del Oro Zenú. Revisa su horario antes de combinarlo con la plaza."
           ]
         ]
       },
@@ -2684,7 +2688,7 @@
         ],
         "advice": "Enter from the cathedral side.",
         "feature": "Trees frame the pedestal and offer glimpses of the balconies on the perimeter.",
-        "about": "This leafy park occupies a block of the historic center and gives different views of the buildings around it.",
+        "about": "A single turn around the former civic square brings the city’s religious, judicial and museum history into view, with the cathedral, Palace of the Inquisition and Gold Museum on different sides.",
         "culture": "The former main square is now a public garden centered on the equestrian statue of Simón Bolívar.",
         "experience": "Circle the statue and compare the profiles of the horse.",
         "faq": [
@@ -2707,6 +2711,10 @@
           [
             "How long should I allow?",
             "Allow 15 to 25 minutes to walk around the garden and see the statue."
+          ],
+          [
+            "Which museum is on the Carrera 4 side?",
+            "The Zenú Gold Museum. Check its hours before pairing it with the square."
           ]
         ]
       },
@@ -2738,7 +2746,7 @@
         ],
         "advice": "从主教座堂一侧走进公园。",
         "feature": "树木环绕雕像底座，从树隙可以看见广场周边的阳台。",
-        "about": "公园占据老城的一个街块，绕行时可以从不同角度看周边建筑。",
+        "about": "沿这座昔日的市民广场转一圈，主教座堂、宗教裁判所宫和黄金博物馆分列不同边缘，可把老城的宗教、司法和博物馆历史放在同一段步行中看。",
         "culture": "昔日的主广场如今是公共花园，中央立着西蒙·玻利瓦尔骑马像。",
         "experience": "绕雕像比较马匹的侧面轮廓。",
         "faq": [
@@ -2761,6 +2769,10 @@
           [
             "预留多久？",
             "绕花园看雕像可留15至25分钟。"
+          ],
+          [
+            "第四大道一侧是哪家博物馆？",
+            "泽努黄金博物馆，准备顺路参观时先查开放时间。"
           ]
         ]
       }
@@ -2817,7 +2829,7 @@
         ],
         "advice": "Llega por el borde de la plaza y mira la portada.",
         "feature": "Mira la sucesión de arcos de piedra y el ábside azul que cierra la nave.",
-        "about": "En la calle 35, la portada de piedra abre paso a una nave que se descubre mejor desde el eje central.",
+        "about": "La visita de la plaza y la del templo tienen ritmos distintos: en el exterior puedes ver el frente completo, mientras que desde la entrada se aprecia cómo la nave dirige la mirada hacia el altar.",
         "culture": "La iglesia conserva el nombre de la orden dominica que se estableció en el centro histórico.",
         "experience": "Si el templo está abierto, mira el ábside desde el eje de la nave.",
         "faq": [
@@ -2840,6 +2852,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Dedica 15 a 25 minutos a la fachada y a la nave cuando esté abierta."
+          ],
+          [
+            "¿Dónde se ve mejor toda la fachada?",
+            "Cruza al borde abierto de la plaza para dejar distancia entre la cámara y la portada."
           ]
         ]
       },
@@ -2871,7 +2887,7 @@
         ],
         "advice": "Approach along the square and look at the stone portal.",
         "feature": "Look for the succession of stone arches and the blue apse that closes the nave.",
-        "about": "On Calle 35, the stone portal leads to a church whose nave is easiest to read from the central aisle.",
+        "about": "The square and the church offer different viewpoints. From the square you can take in the whole façade, while the doorway shows how the nave leads the eye toward the altar.",
         "culture": "The church retains the name of the Dominican order that established itself in the historic center.",
         "experience": "If the church is open, view the apse from the nave’s central aisle.",
         "faq": [
@@ -2894,6 +2910,10 @@
           [
             "How long should I allow?",
             "Allow 15 to 25 minutes for the façade and the nave when open."
+          ],
+          [
+            "Where can I see the whole façade?",
+            "Cross to the open edge of the square to get enough distance from the doorway."
           ]
         ]
       },
@@ -2925,7 +2945,7 @@
         ],
         "advice": "沿广场边缘走到教堂，先看石门。",
         "feature": "留意成排石拱和中殿尽头的蓝色后殿。",
-        "about": "从第35街石门进去后，沿中轴线最容易看清中殿的布局。",
+        "about": "广场适合看完整的教堂正面，从门口向内望则能看清中殿如何把视线引到祭坛，两处可按礼拜时间分别安排。",
         "culture": "教堂保留了早年在老城活动的多明我会名称。",
         "experience": "教堂开放时，从中殿过道望向后殿。",
         "faq": [
@@ -2948,6 +2968,10 @@
           [
             "预留多久？",
             "看外观与开放的中殿可留15至25分钟。"
+          ],
+          [
+            "在哪里看得见完整立面？",
+            "走到广场开阔的一侧，拉开与教堂正门的距离。"
           ]
         ]
       }
@@ -3005,7 +3029,7 @@
         ],
         "advice": "Entra desde la Plaza de la Aduana.",
         "feature": "Busca las esculturas de figuras y oficios cotidianos repartidas cerca de las fachadas.",
-        "about": "La plaza abre paso desde el sector portuario al centro histórico y permite ver dos edificios culturales sin entrar en ninguno.",
+        "about": "Además de las puertas del museo y del santuario, fíjate en las figuras callejeras que sitúan escenas de trabajo cotidiano a la altura de los peatones.",
         "culture": "La plaza se desarrolló frente al conjunto jesuita de San Pedro Claver.",
         "experience": "Rodea las esculturas y compara la escala de las dos fachadas.",
         "faq": [
@@ -3028,6 +3052,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja 15 a 25 minutos para la plaza y más tiempo si visitas el santuario o el museo."
+          ],
+          [
+            "¿Puedo pasar de camino al Museo de Arte Moderno?",
+            "Sí. Busca su puerta junto al santuario en el borde de la plaza."
           ]
         ]
       },
@@ -3059,7 +3087,7 @@
         ],
         "advice": "Enter from Plaza de la Aduana.",
         "feature": "Look for outdoor sculptures depicting people and everyday trades near the façades.",
-        "about": "The square opens onto the old town from the waterfront and offers views of two cultural buildings from public space.",
+        "about": "Beyond the museum and sanctuary entrances, look at the street figures that put scenes of everyday work at pedestrian level.",
         "culture": "The square developed in front of the Jesuit complex of San Pedro Claver.",
         "experience": "Circle the sculptures and compare the scale of the two façades.",
         "faq": [
@@ -3082,6 +3110,10 @@
           [
             "How long should I allow?",
             "Allow 15 to 25 minutes for the square, plus time for either indoor visit."
+          ],
+          [
+            "Can I stop on my way to the Modern Art Museum?",
+            "Yes. Its entrance is next to the sanctuary on the edge of the square."
           ]
         ]
       },
@@ -3113,7 +3145,7 @@
         ],
         "advice": "从海关广场一侧走进来。",
         "feature": "沿着建筑立面找描绘人物与日常职业的露天雕塑。",
-        "about": "从港区进入老城时可以顺路在这里停留，从公共广场看两座文化建筑。",
+        "about": "除了博物馆与圣所的入口，也可看看与行人视线接近的雕塑，它们把日常劳作的场景带到广场上。",
         "culture": "广场在圣佩德罗·克拉韦尔耶稣会建筑群前形成。",
         "experience": "绕着雕塑走一圈，比较两座建筑立面的大小。",
         "faq": [
@@ -3136,6 +3168,10 @@
           [
             "预留多久？",
             "广场可留15至25分钟，入内参观另计。"
+          ],
+          [
+            "去现代艺术博物馆会经过这里吗？",
+            "会，博物馆入口在广场边，紧邻圣所。"
           ]
         ]
       }
@@ -3192,7 +3228,7 @@
         ],
         "advice": "Entra desde el Parque del Centenario.",
         "feature": "Las figuras y pedestales se alinean con la visual hacia la puerta del Reloj.",
-        "about": "La explanada permite orientarse antes de cruzar a la ciudad amurallada o seguir hacia el Parque del Centenario.",
+        "about": "Desde la explanada se entiende la secuencia de espacios: el parque queda del lado de Getsemaní, el paseo delante de la muralla y la Plaza de los Coches después de pasar el arco.",
         "culture": "El paseo recuerda a los mártires de Cartagena y forma parte del entorno histórico del antiguo acceso a la ciudad.",
         "experience": "Compara las inscripciones de los pedestales y mira hacia la puerta de la ciudad.",
         "faq": [
@@ -3215,6 +3251,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Dedica de 10 a 20 minutos a recorrer los monumentos y continuar a pie."
+          ],
+          [
+            "¿Cómo sigo hasta la Plaza de los Coches?",
+            "Camina hacia la Torre del Reloj y cruza su arco hacia el lado interior de la muralla."
           ]
         ]
       },
@@ -3246,7 +3286,7 @@
         ],
         "advice": "Enter from Parque del Centenario.",
         "feature": "The monuments and their pedestals line up with the view toward the Clock Tower gate.",
-        "about": "Use this open space to get your bearings before crossing into the walled city or heading to Parque del Centenario.",
+        "about": "The forecourt reveals the order of the public spaces: the park on the Getsemaní side, the promenade outside the wall and Plaza de los Coches beyond the gate.",
         "culture": "The promenade commemorates Cartagena’s martyrs and is part of the historic approach to the walled city.",
         "experience": "Compare the inscriptions on the pedestals and look toward the city gate.",
         "faq": [
@@ -3269,6 +3309,10 @@
           [
             "How long should I allow?",
             "Allow 10 to 20 minutes for the monuments before continuing on foot."
+          ],
+          [
+            "How do I continue to Plaza de los Coches?",
+            "Walk toward the Clock Tower and pass through its arch into the walled city."
           ]
         ]
       },
@@ -3300,7 +3344,7 @@
         ],
         "advice": "从百年纪念公园走入大道。",
         "feature": "纪念像和基座沿着通往钟楼门的视线排列。",
-        "about": "想穿过钟楼进老城或转往百年纪念公园，可先在这片开阔空间看清方向。",
+        "about": "在开阔处可以看清街区之间的顺序：赫塞马尼一侧是公园，城墙外是步道，过钟楼门才是马车广场。",
         "culture": "步道纪念卡塔赫纳的烈士，也是前往旧时城门的历史动线之一。",
         "experience": "比较雕像基座上的铭文，朝城门望过去。",
         "faq": [
@@ -3323,6 +3367,10 @@
           [
             "预留多久？",
             "看沿途纪念碑并走完全段，可留10至20分钟。"
+          ],
+          [
+            "怎么从这里去马车广场？",
+            "朝钟楼走，穿过门洞进入城墙内侧。"
           ]
         ]
       }
@@ -3378,7 +3426,7 @@
         ],
         "advice": "Llega por el lado de Santo Toribio.",
         "feature": "La estatua central y las esquinas arboladas ofrecen dos perspectivas de las fachadas bajas.",
-        "about": "Una plaza pequeña con árboles que permite interrumpir el recorrido entre el centro y Las Bóvedas.",
+        "about": "La referencia al antiguo nombre de los Jagüeyes y el pedestal dedicado a Fernández Madrid permiten seguir dos etapas distintas en la historia de este espacio de San Diego.",
         "culture": "La antigua Plaza de los Jagüeyes honra a José Fernández Madrid, firmante del acta de 1811.",
         "experience": "Mira la estatua desde una esquina y luego desde el interior de la plaza.",
         "faq": [
@@ -3401,6 +3449,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja 15 a 25 minutos para el monumento y las vistas desde sus esquinas."
+          ],
+          [
+            "¿Qué nombre antiguo puedo ver en explicaciones de la plaza?",
+            "Plaza de los Jagüeyes. Se refiere al mismo espacio del barrio San Diego."
           ]
         ]
       },
@@ -3432,7 +3484,7 @@
         ],
         "advice": "Approach from the Santo Toribio side.",
         "feature": "The central statue and the tree-lined corners offer different views of the low façades.",
-        "about": "This small tree-lined square makes a convenient pause between the historic center and Las Bóvedas.",
+        "about": "The older name, Plaza de los Jagüeyes, and the pedestal dedicated to Fernández Madrid point to two different periods in the history of this San Diego space.",
         "culture": "The former Plaza de los Jagüeyes honors José Fernández Madrid, a signatory of the 1811 declaration.",
         "experience": "Compare the statue from a corner and from inside the square.",
         "faq": [
@@ -3455,6 +3507,10 @@
           [
             "How long should I allow?",
             "Allow 15 to 25 minutes for the monument and views from its corners."
+          ],
+          [
+            "What older name might I see in descriptions?",
+            "Plaza de los Jagüeyes refers to the same square in San Diego."
           ]
         ]
       },
@@ -3486,7 +3542,7 @@
         ],
         "advice": "从圣托里比奥教堂一侧进入。",
         "feature": "位于中央的雕像和有树的角落提供了观看低层立面的不同角度。",
-        "about": "从历史中心去地牢拱廊途中，适合在这座有树的小广场停一下。",
+        "about": "老称呼哈圭耶斯广场和纪念费尔南德斯·德马德里的底座，分别提示了这处圣迭戈公共空间的两个历史阶段。",
         "culture": "广场旧名哈圭耶斯广场，如今纪念1811年独立宣言签署人何塞·费尔南德斯·马德里。",
         "experience": "分别从角落和广场内部看雕像。",
         "faq": [
@@ -3509,6 +3565,10 @@
           [
             "预留多久？",
             "看纪念像、走到几个角落取景可留15至25分钟。"
+          ],
+          [
+            "资料里的哈圭耶斯广场是在别处吗？",
+            "这是圣迭戈街区这座广场的旧称。"
           ]
         ]
       }
@@ -3523,7 +3583,8 @@
     "related": [
       "plaza-fernandez-madrid",
       "las-bovedas",
-      "convento-santa-clara"
+      "convento-santa-clara",
+      "la-serrezuela"
     ],
     "sources": [
       "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
@@ -3565,7 +3626,7 @@
         ],
         "advice": "Llega desde la calle del Torno.",
         "feature": "Desde el centro se distinguen el volumen del antiguo convento y las casas con balcones.",
-        "about": "Desde las esquinas se ven los balcones y las terracitas de este cruce del casco amurallado.",
+        "about": "La diferencia entre los balcones domésticos y el muro continuo de Santa Clara explica por qué la plaza tiene un carácter distinto según el lado desde donde se mire.",
         "culture": "La plaza se formó en el barrio histórico de San Diego junto al conjunto de Santa Clara.",
         "experience": "Rodea el espacio abierto para comparar las fachadas.",
         "faq": [
@@ -3588,6 +3649,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja entre 15 y 30 minutos para el exterior o más si paras a comer."
+          ],
+          [
+            "¿Puedo ver Santa Clara sin entrar al hotel?",
+            "Sí. Las fachadas que dan al espacio público se ven desde la plaza y la calle del Torno."
           ]
         ]
       },
@@ -3619,7 +3684,7 @@
         ],
         "advice": "Approach along Calle del Torno.",
         "feature": "From the center, compare the former convent’s broad mass with the balconied houses.",
-        "about": "From the corners you can see the balconies and terraces at this meeting of streets inside the walled city.",
+        "about": "The contrast between domestic balconies and Santa Clara’s long convent wall gives the square a different character depending on which side you stand on.",
         "culture": "The square developed in the historic San Diego neighborhood beside the Santa Clara complex.",
         "experience": "Circle the open space to compare its façades.",
         "faq": [
@@ -3642,6 +3707,10 @@
           [
             "How long should I allow?",
             "Allow 15 to 30 minutes outdoors, or longer for food."
+          ],
+          [
+            "Can I see Santa Clara without entering the hotel?",
+            "Yes. The exterior facing public space is visible from the square and Calle del Torno."
           ]
         ]
       },
@@ -3673,7 +3742,7 @@
         ],
         "advice": "从托尔诺街方向走来。",
         "feature": "从中间比对旧修道院的体量和带阳台的住宅。",
-        "about": "在城墙内几条街的交会处，从广场角落可看四周阳台和露天座位。",
+        "about": "民居的小阳台和圣克拉拉旧修道院的连续墙面形成对比，换到广场另一边就能看到尺度的变化。",
         "culture": "广场在圣迭戈历史街区内，紧邻圣克拉拉建筑群。",
         "experience": "绕开阔区域走一圈，比较周边立面。",
         "faq": [
@@ -3696,6 +3765,10 @@
           [
             "预留多久？",
             "在室外看一圈可留15至30分钟，打算用餐可另加时间。"
+          ],
+          [
+            "不进酒店能看到圣克拉拉旧修道院吗？",
+            "可以，从广场和托尔诺街可看面向公共空间的外立面。"
           ]
         ]
       }
@@ -3751,7 +3824,7 @@
         ],
         "advice": "Acércate desde la avenida Blas de Lezo.",
         "feature": "Reconoce las banderas y el monumento naval en el entorno del parque.",
-        "about": "El parque marca la transición entre el Museo Naval y la avenida que lleva al muelle.",
+        "about": "El paisaje de banderas y monumentos aporta contexto al Museo Naval y a la bahía. La caminata exterior permite situar los dos elementos en relación con el muelle.",
         "culture": "El parque reúne referencias al patrimonio naval de Cartagena y su relación con el puerto.",
         "experience": "Mira el monumento desde el lado que siga abierto.",
         "faq": [
@@ -3774,6 +3847,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Dedica 15 a 25 minutos al recorrido exterior si el acceso está habilitado."
+          ],
+          [
+            "Si hay obras, ¿cómo organizo el paseo?",
+            "Consulta los avisos del Distrito y reserva el Museo Naval o el frente del muelle como siguiente parada."
           ]
         ]
       },
@@ -3805,7 +3882,7 @@
         ],
         "advice": "Approach from Avenida Blas de Lezo.",
         "feature": "Look for the flags and naval memorial in the park area.",
-        "about": "The park marks the transition between the Naval Museum and the avenue leading to the pier.",
+        "about": "The flags and memorials add context to the Naval Museum and the bay. The outdoor walk helps place both in relation to the pier.",
         "culture": "The park recalls Cartagena’s naval heritage and relationship with the harbor.",
         "experience": "View the memorial from the side that is open.",
         "faq": [
@@ -3828,6 +3905,10 @@
           [
             "How long should I allow?",
             "Allow 15 to 25 minutes for an outdoor visit when access is available."
+          ],
+          [
+            "How should I plan the walk if there is construction?",
+            "Check city notices and use the Naval Museum or pier frontage as your next stop."
           ]
         ]
       },
@@ -3859,7 +3940,7 @@
         ],
         "advice": "从布拉斯·德莱索大道靠近。",
         "feature": "在公园一带辨认纪念像和旗杆。",
-        "about": "公园位于海军博物馆与通往码头的大道之间。",
+        "about": "旗杆与纪念像为理解海军博物馆和海湾提供背景。沿公园外缘走一段，可以辨认两者与码头的相对位置。",
         "culture": "公园纪念卡塔赫纳的海军历史及城市与港口的联系。",
         "experience": "从开放的一侧看纪念像。",
         "faq": [
@@ -3882,6 +3963,10 @@
           [
             "预留多久？",
             "开放时，室外步行可预留15至25分钟。"
+          ],
+          [
+            "遇到施工怎么安排路线？",
+            "先查市府公告，可把海军博物馆或码头沿岸作为下一站。"
           ]
         ]
       }
@@ -3938,7 +4023,7 @@
         ],
         "advice": "Llega a la sede de la calle 5.",
         "feature": "Compara las piezas de la sala de berilos con Petra, una matriz mineral de gran tamaño, y con la réplica de mina.",
-        "about": "La exposición permite pasar de las muestras de mineral a una recreación del entorno de extracción.",
+        "about": "La visita separa tres momentos: reconocer el mineral, entender dónde se extrae y ver cómo se transforma en una pieza de joyería.",
         "culture": "El museo presenta la tradición de la esmeralda colombiana y conecta el mineral con el trabajo de joyería.",
         "experience": "Compara las muestras de berilo con la matriz Petra.",
         "faq": [
@@ -3961,6 +4046,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Reserva 40 a 60 minutos para las salas. Los talleres requieren tiempo aparte."
+          ],
+          [
+            "¿La visita gratuita incluye fabricar una joya?",
+            "El taller se reserva aparte. Si solo quieres ver minerales, elige la visita al museo."
           ]
         ]
       },
@@ -3992,7 +4081,7 @@
         ],
         "advice": "Go to the Calle 5 branch.",
         "feature": "Compare the beryl specimens with Petra, a large mineral matrix, and with the model mine.",
-        "about": "The exhibition leads from mineral specimens to a reconstruction of a mining environment.",
+        "about": "The exhibits separate three stages: identifying the mineral, understanding where it is extracted and seeing how it becomes a piece of jewelry.",
         "culture": "The museum introduces Colombia’s emerald tradition and connects the mineral to jewelry making.",
         "experience": "Compare the beryl samples with the Petra matrix.",
         "faq": [
@@ -4015,6 +4104,10 @@
           [
             "How long should I allow?",
             "Allow 40 to 60 minutes for the galleries. Set aside separate time for a workshop."
+          ],
+          [
+            "Does the free visit include making jewelry?",
+            "The workshop is booked separately. Choose the museum visit if you only want to see the mineral collection."
           ]
         ]
       },
@@ -4046,7 +4139,7 @@
         ],
         "advice": "到第5街门店。",
         "feature": "对比绿柱石样本、大块佩特拉矿石和复原矿井。",
-        "about": "展览从矿物样品一路讲到采矿环境的复原。",
+        "about": "展览可以按三个环节来看：先认矿物，再看开采环境，最后理解宝石怎样被加工成首饰。",
         "culture": "馆内介绍哥伦比亚祖母绿传统，并展示宝石原料和首饰加工的联系。",
         "experience": "对比绿柱石样本和佩特拉矿石。",
         "faq": [
@@ -4069,6 +4162,10 @@
           [
             "预留多久？",
             "看展可留40至60分钟，手作课程另留时间。"
+          ],
+          [
+            "免费参观包含首饰制作吗？",
+            "手作课程要另外预约。只看矿石时选择博物馆参观即可。"
           ]
         ]
       }
@@ -4125,7 +4222,7 @@
         ],
         "advice": "Empieza en la Plaza de la Trinidad.",
         "feature": "Los nombres en cerámica y las fachadas enfrentadas dan la escala de este paso.",
-        "about": "Entra despacio para ver los rótulos cerámicos y cómo las fachadas quedan enfrentadas a corta distancia.",
+        "about": "Los rótulos y las puertas se ven de cerca porque la calle es estrecha. Cruza en grupos pequeños para dejar sitio a quienes salen de las viviendas.",
         "culture": "El callejón pertenece a Getsemaní, cuya vida barrial se reconoce como patrimonio cultural inmaterial.",
         "experience": "Cruza el callejón por el centro dejando libres las puertas.",
         "faq": [
@@ -4148,6 +4245,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja de 10 a 15 minutos para atravesar el tramo y ver los detalles."
+          ],
+          [
+            "¿Dónde puedo detenerme si voy en grupo?",
+            "Acuerda un punto de reunión en la Plaza de la Trinidad y cruza el callejón en grupos pequeños."
           ]
         ]
       },
@@ -4179,7 +4280,7 @@
         ],
         "advice": "Start at Plaza de la Trinidad.",
         "feature": "Ceramic signs and facing façades show the scale of the passage.",
-        "about": "Walk slowly enough to see the ceramic street signs and how close the facing façades are.",
+        "about": "The narrow lane brings signs and doorways into close view. Walk in small groups so residents have room to come and go.",
         "culture": "The lane belongs to Getsemaní, whose neighborhood life is recognized as intangible cultural heritage.",
         "experience": "Walk through the center of the lane and keep doorways clear.",
         "faq": [
@@ -4202,6 +4303,10 @@
           [
             "How long should I allow?",
             "Allow 10 to 15 minutes to walk along the lane and see its details."
+          ],
+          [
+            "Where should a group stop?",
+            "Pick a meeting spot in Plaza de la Trinidad and walk through the lane in small groups."
           ]
         ]
       },
@@ -4233,7 +4338,7 @@
         ],
         "advice": "从圣三一广场出发。",
         "feature": "陶瓷街牌和相对的住宅立面衬出通道的尺度。",
-        "about": "慢慢走，留意陶瓷街牌以及相距不远的两排住宅立面。",
+        "about": "窄巷让街牌和住宅门面都离行人很近。同行人多时分开走，给进出住宅的居民留出空间。",
         "culture": "窄巷属于赫塞马尼社区，该社区的街区生活获非物质文化遗产认定。",
         "experience": "沿巷道中间穿过，给出入口留空。",
         "faq": [
@@ -4256,6 +4361,10 @@
           [
             "预留多久？",
             "走完这一段并看街牌可留10至15分钟。"
+          ],
+          [
+            "一群人去哪里集合比较方便？",
+            "在圣三一广场约集合点，再分小组通过窄巷。"
           ]
         ]
       }
@@ -4313,7 +4422,7 @@
         ],
         "advice": "Llega desde Parque de Bolívar.",
         "feature": "Mira la relación entre la fachada institucional y el volumen de la Catedral al otro lado del espacio público.",
-        "about": "La fachada del palacio se ve desde la Plaza de la Proclamación, a pocos pasos del Parque de Bolívar.",
+        "about": "El conjunto conserva su vínculo con el gobierno departamental. Desde la plaza se puede leer su fachada sin ocupar la entrada de oficinas.",
         "culture": "El nombre recuerda la proclamación de la independencia de Cartagena en 1811, vinculada a este lugar.",
         "experience": "Compara la fachada del palacio con la escala de la Catedral.",
         "faq": [
@@ -4336,6 +4445,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Dedica de 10 a 20 minutos a la fachada y al entorno de la plaza."
+          ],
+          [
+            "¿Dónde espero a alguien si el edificio está en uso?",
+            "Elige un borde abierto de la plaza y deja libre el acceso administrativo."
           ]
         ]
       },
@@ -4367,7 +4480,7 @@
         ],
         "advice": "Approach from Parque de Bolívar.",
         "feature": "Compare the government façade with the cathedral’s mass across the shared public space.",
-        "about": "See the palace façade from Plaza de la Proclamación, a few steps from Parque de Bolívar.",
+        "about": "The building retains its connection with the departmental government. The square gives a view of its frontage without standing in the office doorway.",
         "culture": "The name recalls Cartagena’s 1811 declaration of independence, which is associated with this place.",
         "experience": "Compare the scale of the palace façade and cathedral.",
         "faq": [
@@ -4390,6 +4503,10 @@
           [
             "How long should I allow?",
             "Allow 10 to 20 minutes for its exterior and the surrounding square."
+          ],
+          [
+            "Where can I wait if the building is in use?",
+            "Choose an open edge of the square and leave the government entrance clear."
           ]
         ]
       },
@@ -4421,7 +4538,7 @@
         ],
         "advice": "从玻利瓦尔公园走来。",
         "feature": "在公共广场上比较行政建筑立面与另一侧的主教座堂体量。",
-        "about": "从玻利瓦尔公园走几步到宣言广场，就能看见宫殿立面。",
+        "about": "这座建筑仍与省政府办公有关，从广场就能看完整立面，无需站在办公室入口。",
         "culture": "名称来自与此地有关的1811年卡塔赫纳独立宣言。",
         "experience": "比较宫殿立面与主教座堂的大小。",
         "faq": [
@@ -4444,6 +4561,10 @@
           [
             "预留多久？",
             "看外观与广场环境可留10至20分钟。"
+          ],
+          [
+            "遇到办公活动，可以在哪里等同伴？",
+            "在广场敞开的一侧等候，给办公入口留出通道。"
           ]
         ]
       }
@@ -4500,7 +4621,7 @@
         ],
         "advice": "Entra al Parque Apolo por el lado de El Cabrero.",
         "feature": "Mira los pináculos de la fachada y su contraste con el volumen bajo de la casa museo vecina.",
-        "about": "Desde el parque se reconoce la pequeña iglesia de Nuestra Señora de las Mercedes por su fachada y sus pináculos.",
+        "about": "La ermita, el parque y la casa museo cuentan partes diferentes de la historia de Rafael Núñez y Soledad Román. Puedes ver su relación desde la acera aunque el templo esté cerrado.",
         "culture": "Construida en 1885 por iniciativa de Soledad Román, la capilla alberga sus restos y los de Rafael Núñez.",
         "experience": "Mira la fachada frontal y consulta si el templo está abierto.",
         "faq": [
@@ -4523,6 +4644,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja 15 a 25 minutos para el exterior y añade tiempo si puedes entrar."
+          ],
+          [
+            "¿Qué puedo ver si la ermita está cerrada?",
+            "Desde el Parque Apolo puedes observar los pináculos y luego continuar a la Casa Museo Rafael Núñez."
           ]
         ]
       },
@@ -4554,7 +4679,7 @@
         ],
         "advice": "Enter Parque Apolo from El Cabrero.",
         "feature": "Compare the façade pinnacles with the lower mass of the neighboring house museum.",
-        "about": "From the park, look for the façade and pinnacles of the small Church of Our Lady of Mercy.",
+        "about": "The chapel, park and house museum tell different parts of Rafael Núñez and Soledad Román’s story. Their relationship is visible from the sidewalk even when the church is shut.",
         "culture": "Built in 1885 at the initiative of Soledad Román, the chapel holds her remains and those of Rafael Núñez.",
         "experience": "Look at the façade straight on and ask whether the chapel is open.",
         "faq": [
@@ -4577,6 +4702,10 @@
           [
             "How long should I allow?",
             "Allow 15 to 25 minutes for the exterior and more if you can go inside."
+          ],
+          [
+            "What can I see if the chapel is closed?",
+            "Look at the pinnacles from Parque Apolo, then continue to the Rafael Núñez House Museum."
           ]
         ]
       },
@@ -4608,7 +4737,7 @@
         ],
         "advice": "从卡布雷罗街区一侧进阿波罗公园。",
         "feature": "比较教堂立面上的小尖塔与旁边较低的故居建筑。",
-        "about": "从公园看立面上的小尖塔，可辨认慈悲圣母小教堂。",
+        "about": "小教堂、公园和故居博物馆分别讲述拉斐尔·努涅斯与索莱达·罗曼故事的不同部分，即使礼拜堂关闭，也能从人行道辨认三处的关系。",
         "culture": "教堂于1885年由索莱达·罗曼倡建，内安葬着她和拉斐尔·努涅斯。",
         "experience": "正面看立面，问清教堂是否开放。",
         "faq": [
@@ -4631,6 +4760,10 @@
           [
             "预留多久？",
             "看外观可留15至25分钟，若可入内再另留时间。"
+          ],
+          [
+            "小教堂关闭后还可以看什么？",
+            "从阿波罗公园看立面和尖塔，再步行去拉斐尔·努涅斯故居博物馆。"
           ]
         ]
       }
@@ -4687,7 +4820,7 @@
         ],
         "advice": "Entra por un acceso señalizado en la Carrera 1.",
         "feature": "Mira el contraste entre los edificios altos, los espigones y las franjas de arena.",
-        "about": "Aquí se pasa de la avenida al litoral abierto con pocos metros de separación entre la ciudad y el mar.",
+        "about": "La avenida, los hoteles y los espigones forman un frente de playa urbano continuo. Elige primero la entrada, ya que no todos los puntos de la avenida dan al mismo tramo de arena.",
         "culture": "El crecimiento hotelero de Bocagrande convirtió esta costa en el frente de playa urbano más reconocible de Cartagena.",
         "experience": "Camina un tramo de arena para ver los espigones y el perfil urbano.",
         "faq": [
@@ -4710,6 +4843,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja de 45 a 90 minutos para la arena y el paseo frente al mar."
+          ],
+          [
+            "¿Dónde acuerdo la recogida?",
+            "Elige un punto de la Carrera 1 frente al acceso que piensas usar y guárdalo antes de bajar a la arena."
           ]
         ]
       },
@@ -4741,7 +4878,7 @@
         ],
         "advice": "Enter through a marked access off Carrera 1.",
         "feature": "Compare the tall buildings, breakwaters and strips of sand.",
-        "about": "A few steps take you from the avenue to the city’s open sea frontage.",
+        "about": "The avenue, hotels and breakwaters form a continuous urban beachfront. Choose your access first because different points along the avenue lead to different stretches of sand.",
         "culture": "Hotel development in Bocagrande made this coastline Cartagena’s most recognizable urban beachfront.",
         "experience": "Walk along the sand to see the breakwaters and skyline.",
         "faq": [
@@ -4764,6 +4901,10 @@
           [
             "How long should I allow?",
             "Allow 45 to 90 minutes for the sand and waterfront stroll."
+          ],
+          [
+            "Where should I arrange pickup?",
+            "Save a point on Carrera 1 by your chosen entrance before stepping onto the sand."
           ]
         ]
       },
@@ -4795,7 +4936,7 @@
         ],
         "advice": "从第一大道有标识的入口进入。",
         "feature": "对比高楼、防波堤和沙带的尺度。",
-        "about": "从大道走几步就到开阔的海岸，城市和海面近在一处。",
+        "about": "大道、酒店和防波堤共同形成连续的城市岸线。先选好入口，因为从大道不同位置下去会到不同的沙滩段。",
         "culture": "随着博卡格兰德酒店业发展，这里成为卡塔赫纳辨识度较高的城市海岸。",
         "experience": "沿沙滩走一段，看防波堤和城市天际线。",
         "faq": [
@@ -4818,6 +4959,10 @@
           [
             "预留多久？",
             "玩沙和沿海走一段可留45至90分钟。"
+          ],
+          [
+            "回程在哪里约车？",
+            "下到沙滩前先保存所选入口附近的第一大道上车点。"
           ]
         ]
       }
@@ -4874,7 +5019,7 @@
         ],
         "advice": "Llega por un acceso público de Castillogrande.",
         "feature": "El ritmo de las casas y edificios del barrio se aprecia desde la orilla y cambia respecto al frente de torres de Bocagrande.",
-        "about": "Continúa más allá de Bocagrande hasta el barrio Castillogrande para un paseo distinto por la costa.",
+        "about": "El extremo residencial de la península ofrece vistas distintas de Bocagrande. Guarda en el mapa el acceso por el que llegaste antes de caminar por la orilla.",
         "culture": "El litoral de Castillogrande forma parte del extremo residencial de la península al sur del Centro Histórico.",
         "experience": "Camina por la arena seca para observar el perfil de la península.",
         "faq": [
@@ -4897,6 +5042,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja entre 40 y 75 minutos para caminar por la orilla."
+          ],
+          [
+            "¿Qué le digo al conductor para llegar al tramo correcto?",
+            "Indica Playas Castillo Grande en el barrio Castillogrande y acuerda un acceso público específico."
           ]
         ]
       },
@@ -4928,7 +5077,7 @@
         ],
         "advice": "Arrive through a public access in Castillogrande.",
         "feature": "From the water’s edge, compare the neighborhood’s houses and buildings with the tower-lined Bocagrande waterfront.",
-        "about": "Continue beyond Bocagrande to the Castillogrande neighborhood for a different section of coast.",
+        "about": "The residential end of the peninsula offers different views from Bocagrande. Save your entrance on the map before walking along the shore.",
         "culture": "Castillogrande occupies the residential end of the peninsula south of the historic center.",
         "experience": "Walk along dry sand to see the shape of the peninsula.",
         "faq": [
@@ -4951,6 +5100,10 @@
           [
             "How long should I allow?",
             "Allow 40 to 75 minutes for a shoreline walk."
+          ],
+          [
+            "What should I tell the driver to reach the right section?",
+            "Specify Playas Castillo Grande in Castillogrande and agree on a particular public entrance."
           ]
         ]
       },
@@ -4982,7 +5135,7 @@
         ],
         "advice": "从街区公共入口抵达。",
         "feature": "从岸边可比较这里的住宅和博卡格兰德沿海一排高楼的布局。",
-        "about": "从博卡格兰德继续向半岛末端走，可在卡斯蒂略格兰德住宅区换一段海岸散步。",
+        "about": "半岛住宅区末端的岸景与博卡格兰德不同。沿海散步前可以先在地图上存好来时的入口。",
         "culture": "卡斯蒂略格兰德位于老城以南的半岛住宅区末端。",
         "experience": "沿干沙带走，看看半岛海岸线的形状。",
         "faq": [
@@ -5005,6 +5158,10 @@
           [
             "预留多久？",
             "沿海岸散步可留40至75分钟。"
+          ],
+          [
+            "怎么和司机说清要去的海滩？",
+            "告诉司机是卡斯蒂略格兰德街区的同名沙滩，并约定具体公共入口。"
           ]
         ]
       }
@@ -5061,7 +5218,7 @@
         ],
         "advice": "Entra por un acceso público del corregimiento.",
         "feature": "Mira la diferencia entre el frente de arena abierta y los accesos de las calles del pueblo.",
-        "about": "El litoral se abre junto al corregimiento de La Boquilla, con entradas y sectores de playa diferenciados.",
+        "about": "El litoral pertenece al corregimiento pesquero y se utiliza por sectores. Comprueba si tu traslado te deja en Playa Azul o en otro acceso de La Boquilla.",
         "culture": "La Boquilla es un poblado pesquero costero. El litoral urbano de Cartagena se prolonga hacia el norte hasta este entorno.",
         "experience": "Camina junto al litoral manteniéndote en el sector habilitado.",
         "faq": [
@@ -5084,6 +5241,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja una a dos horas para el paseo y añade tiempo si almuerzas en la zona."
+          ],
+          [
+            "¿Playa Azul abarca toda La Boquilla?",
+            "La Alcaldía identifica Playa Azul como un sector concreto. Confirma por cuál de los accesos vas a entrar."
           ]
         ]
       },
@@ -5115,7 +5276,7 @@
         ],
         "advice": "Enter from a public village access.",
         "feature": "Compare the wide-open sand with the narrower entrances off the village streets.",
-        "about": "The coast opens alongside La Boquilla, with different entrances serving different beach sections.",
+        "about": "The fishing village’s waterfront is divided into different areas. Confirm whether your ride stops at Playa Azul or at another La Boquilla entrance.",
         "culture": "La Boquilla is a coastal fishing settlement where Cartagena’s urban shoreline gives way to the northern villages.",
         "experience": "Walk along the coast within an open beach section.",
         "faq": [
@@ -5138,6 +5299,10 @@
           [
             "How long should I allow?",
             "Allow one to two hours for a beach walk, plus time if you eat locally."
+          ],
+          [
+            "Does Playa Azul cover all of La Boquilla?",
+            "The city identifies Playa Azul as a specific section. Confirm which entrance you are using."
           ]
         ]
       },
@@ -5169,7 +5334,7 @@
         ],
         "advice": "从村内公共入口进入。",
         "feature": "看开阔沙面与村内较窄的进出街道如何衔接。",
-        "about": "拉博基亚村旁有一段开阔海岸，不同入口通向不同沙滩区。",
+        "about": "拉博基亚渔村的公共海岸分成多个区段。叫车前问清下车处是蓝色海滩还是拉博基亚的其他入口。",
         "culture": "拉博基亚是沿海渔村，也处在卡塔赫纳城市岸线向北部村落延伸的位置。",
         "experience": "沿海岸在开放区域内走一段。",
         "faq": [
@@ -5192,6 +5357,10 @@
           [
             "预留多久？",
             "散步可留一至两小时，准备就餐可另加时间。"
+          ],
+          [
+            "蓝色海滩是拉博基亚全部海岸吗？",
+            "市政府公告里的蓝色海滩是其中一个区段，出发前确认具体入口。"
           ]
         ]
       }
@@ -5249,7 +5418,7 @@
         ],
         "advice": "Llega a la Plaza de San Diego.",
         "feature": "Compara el amplio volumen de los muros del convento con los balcones de las casas vecinas.",
-        "about": "La vista desde la plaza permite reconocer el antiguo volumen conventual dentro del barrio amurallado.",
+        "about": "El antiguo conjunto religioso se reconoce por el muro de gran escala que enfrenta las casas de San Diego. La adaptación hotelera permite ver desde la calle cómo se integró al barrio actual.",
         "culture": "El hotel ocupa un antiguo convento del siglo XVII adaptado a un uso hotelero contemporáneo.",
         "experience": "Rodea la parte visible desde la calle para observar sus muros y fachadas.",
         "faq": [
@@ -5272,6 +5441,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Dedica 10 a 20 minutos al exterior; para entrar, organiza una reserva o consulta con el hotel."
+          ],
+          [
+            "¿A qué lugar corresponden las reseñas?",
+            "Al Sofitel Legend Santa Clara Cartagena, que funciona dentro del antiguo convento."
           ]
         ]
       },
@@ -5303,7 +5476,7 @@
         ],
         "advice": "Arrive in Plaza de San Diego.",
         "feature": "Compare the scale of the convent walls with the balconies of neighboring houses.",
-        "about": "From the square, you can recognize the footprint of the old convent in the walled neighborhood.",
+        "about": "The religious complex is recognizable by its broad wall facing the houses of San Diego. From the street you can see how the converted hotel fits into today’s neighborhood.",
         "culture": "The hotel occupies a former 17th-century convent adapted for contemporary hotel use.",
         "experience": "Walk around the parts visible from the street and look at the walls and façades.",
         "faq": [
@@ -5326,6 +5499,10 @@
           [
             "How long should I allow?",
             "Allow 10 to 20 minutes for the exterior. To enter, make a reservation or contact the hotel."
+          ],
+          [
+            "What place do the reviews describe?",
+            "They refer to Sofitel Legend Santa Clara Cartagena, which occupies the former convent."
           ]
         ]
       },
@@ -5357,7 +5534,7 @@
         ],
         "advice": "到达圣迭戈广场。",
         "feature": "比较修道院高而宽的墙体与附近民居小阳台的比例。",
-        "about": "从广场可以辨认城墙内这座旧修道院的轮廓。",
+        "about": "旧修道院的大尺度墙面与圣迭戈民居相对，从街上就能看到这座改作酒店的历史建筑如何嵌在今天的街区里。",
         "culture": "酒店使用一座17世纪的旧修道院，是历史建筑改作当代住宿的例子。",
         "experience": "沿公共街道绕一段，看看正面和高墙。",
         "faq": [
@@ -5380,6 +5557,10 @@
           [
             "预留多久？",
             "看外观可留10至20分钟。如想入内，先向酒店查询或预约。"
+          ],
+          [
+            "页面评价对应哪一处？",
+            "对应在旧修道院内经营的索菲特传奇圣克拉拉酒店。"
           ]
         ]
       }
@@ -5436,7 +5617,7 @@
         ],
         "advice": "Entra por un acceso público desde la avenida.",
         "feature": "Observa cómo se separan los productos frescos, las cocinas y los corredores de carga.",
-        "about": "En los corredores se suceden ventas de frutas, alimentos y puestos de cocina de mercado.",
+        "about": "Se trata de una central de abastos en actividad. Una ruta corta desde el acceso público permite comparar productos y cocinas sin atravesar los carriles de carga.",
         "culture": "La Alcaldía mantiene un proyecto de traslado de la central de abastos. Esta guía corresponde al mercado actual sobre Pedro de Heredia.",
         "experience": "Recorre los puestos de productos frescos y pregunta qué preparan las cocinas ese día.",
         "faq": [
@@ -5459,6 +5640,10 @@
           [
             "¿Cuánto tiempo reservo?",
             "Deja entre 45 y 75 minutos para un primer recorrido."
+          ],
+          [
+            "¿Dónde espero el taxi de regreso?",
+            "Acuerda con el conductor un acceso público fuera de las zonas de carga de la avenida Pedro de Heredia."
           ]
         ]
       },
@@ -5490,7 +5675,7 @@
         ],
         "advice": "Enter through a public gate off the avenue.",
         "feature": "Notice where fresh produce, kitchens and loading corridors occupy different spaces.",
-        "about": "The aisles alternate among fruit, other foods and stalls serving market cooking.",
+        "about": "This is an active wholesale market. A short route from the public entrance lets you compare produce and cooked food without crossing the loading lanes.",
         "culture": "The city has a project to relocate the wholesale market. This guide refers to the existing Pedro de Heredia site.",
         "experience": "Browse the produce and ask what the cooks are preparing that day.",
         "faq": [
@@ -5513,6 +5698,10 @@
           [
             "How long should I allow?",
             "Allow 45 to 75 minutes for a first visit."
+          ],
+          [
+            "Where should I wait for my return taxi?",
+            "Agree on a public entrance clear of the loading areas on Avenida Pedro de Heredia."
           ]
         ]
       },
@@ -5544,7 +5733,7 @@
         ],
         "advice": "从大道旁公共入口进入。",
         "feature": "留意生鲜区、现做食物区和装卸通道各自如何分布。",
-        "about": "市场走道两侧分布着水果、生鲜和售卖现做食物的摊位。",
+        "about": "这仍是在运作的批发市场。从公共入口走一段短路线，就能比较生鲜和熟食摊，无须穿过装卸通道。",
         "culture": "市政府有迁移批发市场的计划。这里的指南对应佩德罗·德埃雷迪亚大道旁的现有市场。",
         "experience": "看生鲜摊位，问熟食摊当天做了什么。",
         "faq": [
@@ -5567,6 +5756,198 @@
           [
             "预留多久？",
             "首次走访可留45至75分钟。"
+          ],
+          [
+            "回程出租车在哪里等？",
+            "和司机约在佩德罗·德埃雷迪亚大道一侧的公共入口，避开装卸区域。"
+          ]
+        ]
+      }
+    }
+  },
+  "la-serrezuela": {
+    "address": "Centro Comercial La Serrezuela, Carrera 11 #39-21, San Diego, Cartagena de Indias, Bolívar, Colombia",
+    "group": "culturalComplex",
+    "authority": "Centro Comercial La Serrezuela",
+    "photoSource": "https://www.brhotels.com.co/lugares/la-serrezuela/",
+    "image": "/port/la-serrezuela.webp",
+    "related": [
+      "plaza-san-diego",
+      "convento-santa-clara",
+      "las-bovedas"
+    ],
+    "sources": [
+      "https://laserrezuela.co/historia",
+      "https://laserrezuela.co/contactanos"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.5,
+      "count": 373,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g297476-d16738742-Reviews-La_Serrezuela-Cartagena_Cartagena_District_Bolivar_Department.html",
+      "checked": "2026-12-11",
+      "provider": "Tripadvisor"
+    },
+    "copy": {
+      "es": {
+        "title": "La Serrezuela",
+        "subtitle": "Un antiguo circo teatro convertido en centro comercial en San Diego",
+        "scene": "Desde la carrera 11, entra al recinto y busca el espacio circular. Las galerías y las gradas muestran la forma del antiguo ruedo.",
+        "advice": "Empieza por la planta baja y cambia de nivel después de ver el centro. Si quieres comer, consulta el horario del área gastronómica por separado.",
+        "feature": "La circulación alrededor del antiguo ruedo permite comparar en un solo recorrido los balcones y la estructura de madera.",
+        "about": "La Serrezuela es un centro comercial que recupera un antiguo recinto de espectáculos del barrio San Diego. El espacio circular conserva la memoria de sus usos como plaza de toros y circo teatro.",
+        "manager": "La administración del Centro Comercial La Serrezuela gestiona el acceso a las áreas comunes y publica los horarios del recinto. Cada comercio fija sus propias condiciones de servicio.",
+        "duration": "Deja de 30 a 60 minutos para el paseo. Si incluyes una comida, reserva tiempo adicional.",
+        "conditions": "Es un recinto de varios niveles. Pregunta en recepción por el recorrido accesible si necesitas evitar escaleras.",
+        "hours": "El operador anuncia tiendas de domingo a jueves de 10:00 a 20:00 y viernes y sábados de 10:00 a 21:00. El área gastronómica tiene horario propio.",
+        "fees": "Consulta la programación para actividades con entrada. Compras y consumos se pagan directamente en cada local.",
+        "transport": "Desde Las Bóvedas, camina hacia la carrera 11 en San Diego. Si vas en taxi, indica La Serrezuela, carrera 11 #39-21.",
+        "history": "La plaza inaugurada en 1930 adoptó un estilo mudéjar. En 1935 pasó a funcionar como circo teatro, con usos de cine y teatro.",
+        "architecture": "Desde una galería superior puedes seguir el perímetro curvo y ver cómo los niveles de madera enmarcan el espacio central.",
+        "culture": "Al cambiar de nivel se entiende cómo el antiguo espacio de espectadores se ha incorporado al uso comercial de hoy.",
+        "experience": "Compara la vista desde abajo con una vista desde una galería superior abierta al público.",
+        "notice": "Consulta la cartelera oficial si vas por un evento y deja libres las barandas en las zonas de tránsito.",
+        "caption": "Interior de La Serrezuela con las graderías de madera alrededor del antiguo ruedo.",
+        "route": [
+          "Entra por la carrera 11 y localiza el recinto circular.",
+          "Rodea el centro y sube por un acceso público para comparar las vistas.",
+          "Baja hacia la salida y continúa a Las Bóvedas o a la Plaza de San Diego."
+        ],
+        "photo": [
+          "Desde la planta baja, encuadra hacia arriba para mostrar los niveles de madera.",
+          "Prueba un encuadre diagonal desde una galería pública sin detener el paso."
+        ],
+        "stay": [
+          "San Diego permite combinar la visita con un paseo por las murallas y volver a pie."
+        ],
+        "faq": [
+          [
+            "¿Dónde se ve el antiguo ruedo?",
+            "En el espacio circular interior, rodeado por las galerías y las gradas de madera."
+          ],
+          [
+            "¿Cuál es la entrada a pie desde Las Bóvedas?",
+            "Ve hacia la carrera 11 en San Diego y busca la entrada del centro comercial."
+          ],
+          [
+            "¿Las tiendas y la comida tienen el mismo horario?",
+            "El operador publica horarios separados para tiendas y el área gastronómica."
+          ],
+          [
+            "¿Se puede recorrer sin subir escaleras?",
+            "Puedes ver el centro desde abajo. Para cambiar de nivel, pregunta en recepción por la ruta accesible."
+          ],
+          [
+            "¿Cómo confirmo un espectáculo?",
+            "Consulta la programación de La Serrezuela antes de ir; los horarios comerciales no indican qué eventos hay."
+          ]
+        ]
+      },
+      "en": {
+        "title": "La Serrezuela",
+        "subtitle": "A former circus theater turned shopping center in San Diego",
+        "scene": "Enter from Carrera 11 and look for the circular hall. The galleries and stands reveal the shape of the former arena.",
+        "advice": "Start on the ground floor before changing levels. If you plan to eat, check the food area’s separate hours.",
+        "feature": "Walking around the former arena lets you compare its balconies and wooden structure in one circuit.",
+        "about": "La Serrezuela is a shopping center adapted from a historic entertainment venue in San Diego. Its circular interior recalls its time as a bullring and circus theater.",
+        "manager": "The La Serrezuela shopping center administration manages the common areas and publishes the building’s hours. Individual businesses set their own service terms.",
+        "duration": "Allow 30 to 60 minutes to look around, plus extra time for a meal.",
+        "conditions": "There are several levels. Ask at reception about an accessible route if you need to avoid stairs.",
+        "hours": "The operator lists retail hours as Sunday to Thursday 10 am to 8 pm and Friday and Saturday 10 am to 9 pm. The food area has separate hours.",
+        "fees": "Check the program for ticketed events. Pay individual businesses for food and shopping.",
+        "transport": "From Las Bóvedas, walk toward Carrera 11 in San Diego. In a taxi, specify La Serrezuela at Carrera 11 #39-21.",
+        "history": "The arena inaugurated in 1930 used a Mudéjar style. In 1935 it became a circus theater with cinema and stage performances.",
+        "architecture": "From an upper gallery, follow the curve and see how the wooden levels frame the center.",
+        "culture": "Changing levels makes it easier to see how the old viewing areas fit into the shopping center today.",
+        "experience": "Compare the ground-floor view with the view from an upper gallery open to visitors.",
+        "notice": "Check the official program if you want to attend an event. Keep the railings clear where people are passing.",
+        "caption": "Inside La Serrezuela, wooden stands surround the former arena.",
+        "route": [
+          "Enter from Carrera 11 and find the circular hall.",
+          "Walk around the center, then use a public route to an upper level to compare views.",
+          "Return to the exit and continue to Las Bóvedas or Plaza de San Diego."
+        ],
+        "photo": [
+          "Angle the camera upward from the ground floor to include the wooden levels.",
+          "Try a diagonal view from a public gallery where there is room to pass."
+        ],
+        "stay": [
+          "Stay in San Diego to combine La Serrezuela with a walk on the walls and return on foot."
+        ],
+        "faq": [
+          [
+            "Where can I see the former arena?",
+            "Look for the circular interior surrounded by wooden galleries and stands."
+          ],
+          [
+            "How do I walk here from Las Bóvedas?",
+            "Head toward Carrera 11 in San Diego and look for the shopping center entrance."
+          ],
+          [
+            "Do shops and food outlets keep the same hours?",
+            "The operator publishes separate hours for retail and the food area."
+          ],
+          [
+            "Can I visit without climbing stairs?",
+            "You can see the center from the ground floor. Ask reception about accessible routes to other levels."
+          ],
+          [
+            "How do I check for a show?",
+            "See La Serrezuela’s program before leaving. Retail hours do not specify event times."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "拉塞雷苏埃拉",
+        "subtitle": "圣迭戈街区由旧马戏剧院改建的商业中心",
+        "scene": "从第11大道进入后先找圆形大厅，环廊和看台保留了旧场地的轮廓。",
+        "advice": "先站在底层看清中央空间，再换楼层。准备吃饭时，另查餐饮区的开放时间。",
+        "feature": "绕旧场地走一圈，可以比较不同高度的栏杆、环廊和木结构。",
+        "about": "拉塞雷苏埃拉由圣迭戈历史街区的一处演出场所改建而来。中央圆形空间仍能看出它曾作斗牛场和马戏剧院的格局。",
+        "manager": "拉塞雷苏埃拉商业中心管理方负责公共区域通行并公布开放时段，各店铺按自己的条件提供服务。",
+        "duration": "参观可留30至60分钟，用餐另留时间。",
+        "conditions": "场馆有多层。如需避开楼梯，可在接待处询问无障碍路线。",
+        "hours": "馆方公布商店周日至周四10:00至20:00、周五和周六10:00至21:00开放，餐饮区另有营业时间。",
+        "fees": "有票活动以节目公告为准，购物与餐饮在各店另行支付。",
+        "transport": "从地牢拱廊走向圣迭戈街区第11大道。打车可报拉塞雷苏埃拉、第11大道39-21号。",
+        "history": "1930年开放的场地采用穆德哈尔风格。1935年改作马戏剧院，用于放映与戏剧演出。",
+        "architecture": "从上层环廊沿弧线看过去，可以辨认木质楼层怎样围住中央空间。",
+        "culture": "换一层再看，可以理解旧看台如何融入现在的商业空间。",
+        "experience": "先从底层看中央空间，再到向公众开放的上层环廊回望。",
+        "notice": "若为演出而来先查官方节目表，拍照时留出靠栏杆的通行空间。",
+        "caption": "拉塞雷苏埃拉室内，木质看台围绕原来的圆形场地。",
+        "route": [
+          "从第11大道进入，找到圆形大厅。",
+          "绕中央空间走一段，走开放通道上楼比较视角。",
+          "返回出口，继续去地牢拱廊或圣迭戈广场。"
+        ],
+        "photo": [
+          "从底层抬高镜头，把不同高度的木质楼层拍进去。",
+          "在不挡路的公共环廊一侧斜拍。"
+        ],
+        "stay": [
+          "住圣迭戈街区，可以步行串联这里与城墙后再返回。"
+        ],
+        "faq": [
+          [
+            "哪里能看见旧场地？",
+            "找被木质环廊和看台围起来的圆形大厅。"
+          ],
+          [
+            "从地牢拱廊怎么走？",
+            "朝圣迭戈的第11大道方向走，找商业中心入口。"
+          ],
+          [
+            "商店和餐饮营业时间一样吗？",
+            "管理方分别公布零售区与餐饮区的时段。"
+          ],
+          [
+            "不走楼梯能看吗？",
+            "底层可看圆形大厅。如需去其他楼层，可问接待处无障碍路线。"
+          ],
+          [
+            "怎样确认当天有没有演出？",
+            "出发前查商业中心官方节目表，商店营业时间和演出时段分别公布。"
           ]
         ]
       }
