@@ -1,8 +1,25 @@
+import { itineraries, itinerarySlugs } from '@/lib/itineraries';
 import type { ReactNode } from 'react';
 import Header from './Header';
 import Footer from './Footer';
 import type { NearbyLocale } from '@/lib/nearby';
 import { visitorGuide, type GuideSlug } from '@/lib/visitorGuide';
+
+const ratings: Partial<Record<GuideSlug, {score: number; count: number; url: string; checked: string; provider?: string}>> = {
+  'parque-del-centenario': { score: 4.4, count: 4791, url: 'https://www.google.com/maps/search/?api=1&query=Parque+del+Centenario%2C+Getseman%C3%AD%2C+Cartagena+de+Indias%2C+Bol%C3%ADvar%2C+Colombia&query_place_id=ChIJESaXJZ4v9o4RcMpl1r0H14E', checked: '2026-12-11', provider: 'Google Maps' },
+  'plaza-santo-domingo': { score: 4.6, count: 10871, url: 'https://www.google.com/maps/search/?api=1&query=Plaza+de+Santo+Domingo%2C+Centro+Hist%C3%B3rico%2C+Cartagena+de+Indias%2C+Bol%C3%ADvar%2C+Colombia&query_place_id=ChIJK5gNOqAv9o4ROBqrL_clHwU', checked: '2026-12-11', provider: 'Google Maps' },
+  'teatro-adolfo-mejia': { score: 4.4, count: 79, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d7212413-Reviews-Teatro_Adolfo_Mejia_Teatro_Heredia-Cartagena_Cartagena_District_Bolivar_Departmen.html', checked: '2026-12-11', provider: 'Tripadvisor' },
+  'plaza-de-la-aduana': { score: 4.6, count: 3280, url: 'https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Aduana+Cartagena&query_place_id=ChIJsfwXWHUv9o4R-yrFJEjioNs', checked: '2026-12-11', provider: 'Google Maps' },
+  'castillo-san-felipe': { score: 4.7, count: 66399, url: 'https://wanderlog.com/es/place/details/3600/castillo-de-san-felipe-de-barajas', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'boca-del-puente': { score: 4.7, count: 37003, url: 'https://wanderlog.com/place/details/21268/torre-do-rel%C3%B3gio', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'las-bovedas': { score: 4.5, count: 8600, url: 'https://wanderlog.com/place/details/21267/las-bvedas', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'museo-naval': { score: 4.6, count: 3918, url: 'https://wanderlog.com/place/details/141718/museo-naval-del-caribe', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'museo-oro-zenu': { score: 4.6, count: 1380, url: 'https://wanderlog.com/place/details/42429/museo-del-oro-zen%C3%BA', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'santuario-san-pedro-claver': { score: 4.7, count: 2703, url: 'https://wanderlog.com/place/details/3603/igreja-de-s%C3%A3o-pedro-claver', checked: '2026-12-11', provider: 'Google Maps · Wanderlog' },
+  'aviario-nacional-baru': { score: 4.8, count: 593, url: 'https://www.tripadvisor.com/Attraction_Review-g1507145-d9822717-Reviews-Aviario_Nacional_de_Colombia-Isla_Baru_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
+  'plaza-santisima-trinidad': { score: 4.5, count: 489, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d10292924-Reviews-Plaza_de_La_Trinidad-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
+  'convento-la-popa': { score: 4.2, count: 4447, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d2421858-Reviews-La_Popa_Convent-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
+};
 
 const labels = {
   en: {
@@ -53,11 +70,19 @@ function Detail({ title, children }: { title: string; children: ReactNode }) {
 export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; locale: NearbyLocale }) {
   const p = visitorGuide(slug,locale);
   const c = p.c;
+  const routes = itinerarySlugs.filter(key => itineraries[key].stops.some(stop => stop === slug));
   const w = labels[locale];
+  const rating = p.rating ?? ratings[slug];
+  const numberLocale = { en: 'en', es: 'es-CO', zh: 'zh-CN' }[locale];
+  const score = rating?.score.toLocaleString(numberLocale, { minimumFractionDigits: 1 });
+  const count = rating?.count.toLocaleString(numberLocale);
+  const reviewCountLabel = { en: 'reviews', es: 'opiniones', zh: '条评价' }[locale];
+  const sourceDate = p.sourceDate ?? (slug === 'plaza-santisima-trinidad' || slug === 'convento-la-popa' || slug === 'plaza-de-la-aduana' || slug === 'parque-del-centenario' || slug === 'plaza-santo-domingo' || slug === 'teatro-adolfo-mejia'
+    ? '2026-12-11' : '2026-11-24');
   const map = p.map;
   const url = 'https://www.oceanariumrosarioislands.com';
   const titleWith = (label: string) => label + (locale === 'zh' ? '' : ' ') + c.title;
-  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType };
+  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, church: { en: 'Church', es: 'Iglesia', zh: '教堂' }[locale], promenade: { en: 'Pedestrian route', es: 'Paseo peatonal', zh: '步行通道' }[locale], palace: { en: 'Historic government building', es: 'Edificio histórico de gobierno', zh: '历史行政建筑' }[locale], market: { en: 'Public market', es: 'Mercado público', zh: '公共市场' }[locale], pier: { en: 'Tourist pier', es: 'Muelle turístico', zh: '旅游码头' }[locale], cathedral: { en: 'Cathedral', es: 'Catedral', zh: '主教座堂' }[locale], park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], artMuseum: { en: 'Art museum', es: 'Museo de arte', zh: '艺术博物馆' }[locale], museum: { en: 'House museum', es: 'Casa museo', zh: '故居博物馆' }[locale], monument: { en: 'Public monument', es: 'Monumento público', zh: '公共纪念雕像' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -91,6 +116,7 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
             <div className="p-6 sm:p-8 space-y-4">
               <h1 className="font-display text-4xl sm:text-5xl font-bold">{c.title}</h1>
               <p className="text-lg">{c.subtitle}</p>
+              {rating && <p><a className={link} href="#reviews">{score}/5 ({count} {reviewCountLabel})</a></p>}
               <a className={link} href={map}>{w.openReviews} ↗</a>
               <p><strong>{w.hours}</strong> · {c.hours.split(/(?<=[.!?。])\s*/u)[0]}</p>
               <p>{p.entrance}</p><a href={map} className={link}>{w.map} ↗</a>
@@ -100,11 +126,11 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
             </a>
           </div>
         </header>
+        <Section id="about" title={titleWith(w.about)}><p>{c.manager}</p><p>{c.about}</p></Section>
         <Section id="explore" title={titleWith(w.explore)}>{p.introductions.map(txt=><p key={txt}>{txt}</p>)}
           <div id="visit-advice"><h3 className="text-lg font-semibold mb-2">{w.advice}</h3>{p.advice.map(tip=><p key={tip} className="mb-2">{tip}</p>)}</div>
           <div id="features"><h3 className="text-lg font-semibold mb-2">{w.features}</h3>{p.features.map(txt=><p key={txt}>{txt}</p>)}</div>
         </Section>
-        <Section id="about" title={titleWith(w.about)}><p>{c.manager}</p><p>{c.about}</p></Section>
         <Section id="basics" title={w.basic}><dl className="divide-y" style={{ borderColor: 'var(--border-color)' }}>
           {facts.map(([label,value])=><div key={label} className="grid gap-1 py-3 sm:grid-cols-[12rem_1fr]"><dt className="font-semibold">{label}</dt><dd>{value}</dd></div>)}
         </dl></Section>
@@ -120,11 +146,15 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
         <Section id="photo-spots" title={w.photo}><ul className="list-disc pl-6 space-y-3">{c.photo.map(spot=><li key={spot}>{spot}</li>)}</ul>{p.additionalPhotos.map(txt=><p key={txt}>{txt}</p>)}</Section>
         <Section id="photograph" title={w.gallery}><figure><img src={p.image} alt={c.caption} loading="lazy" className="w-full max-h-[480px] object-contain rounded-2xl"/><figcaption className="text-sm mt-3">{c.caption} <a href={p.photoSource} className={link}>{w.photoSource} ↗</a></figcaption></figure></Section>
         <Section id="lodging" title={w.stay}>{p.stayIntro && <p>{p.stayIntro}</p>}{c.stay.map(area=><p key={area}>{area}</p>)}</Section>
-        <Section id="reviews" title={w.reviews}><a href={map} className={link}>{w.openReviews} · {c.title} ↗</a></Section>
+        <Section id="reviews" title={w.reviews}>
+          {rating && <p><strong>{score}/5 ({count} {reviewCountLabel})</strong> · <a href={rating.url} className={link}>{rating.provider ?? 'Tripadvisor'} ↗</a> · <time dateTime={rating.checked}>{rating.checked}</time></p>}
+          <a href={map} className={link}>{w.openReviews} · {c.title} ↗</a></Section>
         <Section id="directions" title={w.directions}><address className="not-italic">{p.address}</address>{p.entrance !== p.address && <p>{p.entrance}</p>}<a href={map} className={link}>{w.map} · {p.localName} ↗</a></Section>
         <Section id="faq" title={w.faq}><dl className="space-y-4">{c.faq.map(([q,a])=><div key={q}><dt className="font-semibold">{q}</dt><dd className="mt-1">{a}</dd></div>)}</dl></Section>
-        <Section id="related" title={w.related}><nav className="flex flex-wrap gap-x-6 gap-y-2"><a className={link} href={'/'+locale+'#nearby'}>{w.home}</a>{p.related.map(item=><a className={'inline-flex items-center gap-2 '+link} key={item.slug} href={'/'+locale+'/nearby/'+item.slug}>{item.image && <img src={item.image} alt="" loading="lazy" className="w-20 h-14 object-cover rounded-lg"/>}{item.title}</a>)}</nav></Section>
-        <Section id="sources" title={w.sources}><time dateTime="2026-11-24">{w.checked}</time><ul className="space-y-2">{p.sources.map(s=><li key={s}><a href={s} className={link}>{sourceLabel(s)} · {new URL(s).hostname} ↗</a></li>)}</ul></Section>
+        <Section id="related" title={w.related}><nav className="flex flex-wrap gap-x-6 gap-y-2"><a className={link} href={'/'+locale+'#nearby'}>{w.home}</a>
+          {routes.map(key => <a className={link} key={key} href={`/${locale}/itineraries/${key}`}>{itineraries[key].copy[locale].title}</a>)}
+          {p.related.map(item=><a className={'inline-flex items-center gap-2 '+link} key={item.slug} href={'/'+locale+'/nearby/'+item.slug}>{item.image && <img src={item.image} alt="" loading="lazy" className="w-20 h-14 object-cover rounded-lg"/>}{item.title}</a>)}</nav></Section>
+        <Section id="sources" title={w.sources}><time dateTime={sourceDate}>{sourceDate}</time><ul className="space-y-2">{p.sources.map(s=><li key={s}><a href={s} className={link}>{sourceLabel(s)} · {new URL(s).hostname} ↗</a></li>)}</ul></Section>
       </article>
     </main>
     <Footer/>

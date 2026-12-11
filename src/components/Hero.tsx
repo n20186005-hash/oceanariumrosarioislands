@@ -1,4 +1,8 @@
+import { nearbyPlaces } from '@/lib/nearby';
+import { portPlaces } from '@/lib/portPlaces';
 import { useTranslations } from 'next-intl';
+
+const nearbyCount = new Set([...Object.keys(nearbyPlaces), ...Object.keys(portPlaces)]).size;
 
 export default function Hero() {
   const t = useTranslations('hero');
@@ -55,7 +59,7 @@ export default function Hero() {
               <span className="text-white text-sm">{t('openMaps')}</span>
             </a>
             <a href="#nearby" className="flex items-center gap-1.5 bg-white/15 backdrop-blur-sm rounded-full px-4 py-2 hover:bg-white/25 transition-colors">
-              <span className="text-white text-sm">{t('nearby')}</span>
+              <span className="text-white text-sm">{t('nearbyCount', { count: nearbyCount })}</span>
             </a>
           </div>
 

@@ -20,7 +20,8 @@
     "ratingNote": "Google · verified October 2026",
     "hours": "Aquarium / Marine Research Center / Eco-Tourism",
     "openMaps": "View Location",
-    "nearby": "Explore 11 nearby places"
+    "nearby": "Explore 11 nearby places",
+    "nearbyCount": "Explore {count, plural, one {# nearby place} other {# nearby places}}"
   },
   "intro": {
     "title": "Explore Oceanarium Rosario Islands",

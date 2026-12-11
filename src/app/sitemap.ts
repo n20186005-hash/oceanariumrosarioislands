@@ -1,3 +1,4 @@
+import { itinerarySlugs } from '@/lib/itineraries';
 import { portPlaces } from '@/lib/portPlaces';
 import { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
@@ -21,6 +22,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: route === '' ? 'weekly' : 'monthly',
         priority: route === '' ? 1 : 0.5,
       });
+    }
+    for (const slug of itinerarySlugs) {
+      sitemap.push({ url: `${baseUrl}/${locale}/itineraries/${slug}`, changeFrequency: 'monthly', priority: 0.7 });
     }
     for (const key of TOPIC_ORDER) {
       sitemap.push({

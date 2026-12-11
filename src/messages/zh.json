@@ -20,7 +20,8 @@
     "ratingNote": "Google · 2026年10月核实",
     "hours": "生态旅游 · 海洋研究 · 亲子精选",
     "openMaps": "查看位置",
-    "nearby": "探索 11 个周边景点"
+    "nearby": "探索 11 个周边景点",
+    "nearbyCount": "探索 {count, number} 个周边景点"
   },
   "intro": {
     "title": "探索露天海洋奇观",
