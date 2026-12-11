@@ -4,7 +4,8 @@ import Footer from './Footer';
 import type { NearbyLocale } from '@/lib/nearby';
 import { visitorGuide, type GuideSlug } from '@/lib/visitorGuide';
 
-const ratings: Partial<Record<GuideSlug, {score: number; count: number; url: string; checked: string}>> = {
+const ratings: Partial<Record<GuideSlug, {score: number; count: number; url: string; checked: string; provider?: string}>> = {
+  'plaza-de-la-aduana': { score: 4.6, count: 3280, url: 'https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Aduana+Cartagena&query_place_id=ChIJsfwXWHUv9o4R-yrFJEjioNs', checked: '2026-12-11', provider: 'Google Maps' },
   'castillo-san-felipe': { score: 4.4, count: 13284, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
   'boca-del-puente': { score: 4.2, count: 2730, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
   'las-bovedas': { score: 3.7, count: 2417, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
@@ -71,7 +72,7 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
   const score = rating?.score.toLocaleString(numberLocale, { minimumFractionDigits: 1 });
   const count = rating?.count.toLocaleString(numberLocale);
   const reviewCountLabel = { en: 'reviews', es: 'opiniones', zh: '条评价' }[locale];
-  const sourceDate = slug === 'plaza-santisima-trinidad' || slug === 'convento-la-popa'
+  const sourceDate = slug === 'plaza-santisima-trinidad' || slug === 'convento-la-popa' || slug === 'plaza-de-la-aduana'
     ? '2026-12-11' : '2026-11-24';
   const map = p.map;
   const url = 'https://www.oceanariumrosarioislands.com';
@@ -141,7 +142,7 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
         <Section id="photograph" title={w.gallery}><figure><img src={p.image} alt={c.caption} loading="lazy" className="w-full max-h-[480px] object-contain rounded-2xl"/><figcaption className="text-sm mt-3">{c.caption} <a href={p.photoSource} className={link}>{w.photoSource} ↗</a></figcaption></figure></Section>
         <Section id="lodging" title={w.stay}>{p.stayIntro && <p>{p.stayIntro}</p>}{c.stay.map(area=><p key={area}>{area}</p>)}</Section>
         <Section id="reviews" title={w.reviews}>
-          {rating && <p><strong>{score}/5 ({count} {reviewCountLabel})</strong> · <a href={rating.url} className={link}>Tripadvisor ↗</a> · <time dateTime={rating.checked}>{rating.checked}</time></p>}
+          {rating && <p><strong>{score}/5 ({count} {reviewCountLabel})</strong> · <a href={rating.url} className={link}>{rating.provider ?? 'Tripadvisor'} ↗</a> · <time dateTime={rating.checked}>{rating.checked}</time></p>}
           <a href={map} className={link}>{w.openReviews} · {c.title} ↗</a></Section>
         <Section id="directions" title={w.directions}><address className="not-italic">{p.address}</address>{p.entrance !== p.address && <p>{p.entrance}</p>}<a href={map} className={link}>{w.map} · {p.localName} ↗</a></Section>
         <Section id="faq" title={w.faq}><dl className="space-y-4">{c.faq.map(([q,a])=><div key={q}><dt className="font-semibold">{q}</dt><dd className="mt-1">{a}</dd></div>)}</dl></Section>
