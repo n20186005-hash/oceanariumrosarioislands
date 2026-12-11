@@ -2577,5 +2577,2999 @@
         ]
       }
     }
+  },
+  "parque-bolivar": {
+    "address": "Parque de Bolívar, Carrera 4, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "park",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_de_Bol%C3%ADvar_Cartagena.JPG",
+    "image": "/port/parque-bolivar.webp",
+    "related": [
+      "museo-oro-zenu",
+      "palacio-inquisicion",
+      "catedral-santa-catalina"
+    ],
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf",
+      "https://colombia.travel/es/cartagena"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.5,
+      "count": 2512,
+      "url": "https://evendo.com/locations/colombia/cartagena/landmark/plaza-de-bolivar",
+      "checked": "2026-12-11",
+      "provider": "Google · Evendo"
+    },
+    "copy": {
+      "es": {
+        "title": "Parque de Bolívar",
+        "subtitle": "Una pausa a la sombra entre la Catedral y el Museo del Oro Zenú",
+        "scene": "El parque arbolado ocupa una manzana del centro histórico y ofrece perspectivas distintas de los edificios que lo rodean.",
+        "manager": "El Distrito de Cartagena de Indias tiene a cargo el espacio público del parque.",
+        "duration": "Deja entre 15 y 25 minutos para bordear el jardín y ver la estatua.",
+        "conditions": "Las sendas son exteriores y hay bordillos en los cruces con la calle.",
+        "hours": "Visítalo de día para ver la estatua y las fachadas. Cada museo del entorno tiene su propio horario.",
+        "fees": "El parque es de acceso gratuito. Las entradas a recintos cercanos se consultan por separado.",
+        "transport": "Desde la Catedral baja hacia la carrera 4 y entra por el lado del Museo del Oro Zenú.",
+        "history": "La antigua plaza mayor es hoy un jardín público presidido por la estatua ecuestre de Simón Bolívar.",
+        "architecture": "Los árboles enmarcan el pedestal y dejan entrever los balcones del perímetro.",
+        "notice": "Deja libre el paso frente al Museo del Oro cuando haya grupos.",
+        "caption": "La estatua ecuestre de Bolívar entre los árboles del parque.",
+        "route": [
+          "Entra por el lado de la Catedral.",
+          "Rodea la estatua y compara los perfiles del caballo.",
+          "Sal hacia el Museo del Oro o el Palacio de la Inquisición."
+        ],
+        "photo": [
+          "Usa los árboles como marco para el monumento.",
+          "Toma una vista lateral cuando la luz deje ver el relieve del pedestal."
+        ],
+        "stay": [
+          "Alójate en el Centro Histórico si vas a combinar varios museos a pie."
+        ],
+        "advice": "Entra por el lado de la Catedral.",
+        "feature": "Los árboles enmarcan el pedestal y dejan entrever los balcones del perímetro.",
+        "about": "El parque arbolado ocupa una manzana del centro histórico y ofrece perspectivas distintas de los edificios que lo rodean.",
+        "culture": "La antigua plaza mayor es hoy un jardín público presidido por la estatua ecuestre de Simón Bolívar.",
+        "experience": "Rodea la estatua y compara los perfiles del caballo.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Visítalo de día para ver la estatua y las fachadas. Cada museo del entorno tiene su propio horario."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "El parque es de acceso gratuito. Las entradas a recintos cercanos se consultan por separado."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde la Catedral baja hacia la carrera 4 y entra por el lado del Museo del Oro Zenú."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Rodea la estatua y compara los perfiles del caballo."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja entre 15 y 25 minutos para bordear el jardín y ver la estatua."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Parque de Bolívar",
+        "subtitle": "A shaded break between the cathedral and the Zenú Gold Museum",
+        "scene": "This leafy park occupies a block of the historic center and gives different views of the buildings around it.",
+        "manager": "The District of Cartagena de Indias oversees the park’s public space.",
+        "duration": "Allow 15 to 25 minutes to walk around the garden and see the statue.",
+        "conditions": "The paths are outdoors and the street crossings have curbs.",
+        "hours": "Go in daylight to see the statue and façades. The nearby museums set their own hours.",
+        "fees": "Entry to the park is free. Check admission for neighboring sites separately.",
+        "transport": "From the cathedral, head toward Carrera 4 and enter on the Zenú Gold Museum side.",
+        "history": "The former main square is now a public garden centered on the equestrian statue of Simón Bolívar.",
+        "architecture": "Trees frame the pedestal and offer glimpses of the balconies on the perimeter.",
+        "notice": "When groups gather outside the Gold Museum, keep the pedestrian route clear.",
+        "caption": "Bolívar’s equestrian statue among the park’s trees.",
+        "route": [
+          "Enter from the cathedral side.",
+          "Circle the statue and compare the profiles of the horse.",
+          "Leave toward the Gold Museum or Palace of the Inquisition."
+        ],
+        "photo": [
+          "Use the trees to frame the monument.",
+          "Try a side view when light reveals the relief on the pedestal."
+        ],
+        "stay": [
+          "Stay in the historic center if you plan to visit several museums on foot."
+        ],
+        "advice": "Enter from the cathedral side.",
+        "feature": "Trees frame the pedestal and offer glimpses of the balconies on the perimeter.",
+        "about": "This leafy park occupies a block of the historic center and gives different views of the buildings around it.",
+        "culture": "The former main square is now a public garden centered on the equestrian statue of Simón Bolívar.",
+        "experience": "Circle the statue and compare the profiles of the horse.",
+        "faq": [
+          [
+            "When should I go?",
+            "Go in daylight to see the statue and façades. The nearby museums set their own hours."
+          ],
+          [
+            "Is there an admission charge?",
+            "Entry to the park is free. Check admission for neighboring sites separately."
+          ],
+          [
+            "How do I get there?",
+            "From the cathedral, head toward Carrera 4 and enter on the Zenú Gold Museum side."
+          ],
+          [
+            "What should I look for?",
+            "Circle the statue and compare the profiles of the horse."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 15 to 25 minutes to walk around the garden and see the statue."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "玻利瓦尔公园",
+        "subtitle": "在主教座堂和泽努黄金博物馆之间找一处树荫",
+        "scene": "公园占据老城的一个街块，绕行时可以从不同角度看周边建筑。",
+        "manager": "卡塔赫纳市政府负责这处公园的公共空间。",
+        "duration": "绕花园看雕像可留15至25分钟。",
+        "conditions": "步道在室外，与街道相接处有路缘。",
+        "hours": "白天适合看雕像和周边立面。附近各博物馆有自己的开放时间。",
+        "fees": "公园免费，周边场馆的门票另行查询。",
+        "transport": "从主教座堂朝第四大道走，从泽努黄金博物馆一侧进入。",
+        "history": "昔日的主广场如今是公共花园，中央立着西蒙·玻利瓦尔骑马像。",
+        "architecture": "树木环绕雕像底座，从树隙可以看见广场周边的阳台。",
+        "notice": "黄金博物馆门前有团队集合时，给步行的人留出通道。",
+        "caption": "玻利瓦尔公园树木间的骑马像。",
+        "route": [
+          "从主教座堂一侧走进公园。",
+          "绕雕像比较马匹的侧面轮廓。",
+          "从黄金博物馆或宗教裁判所宫一侧离开。"
+        ],
+        "photo": [
+          "用树木框住雕像。",
+          "底座浮雕有侧光时拍一张侧面照。"
+        ],
+        "stay": [
+          "打算步行连逛几间博物馆，可住在老城。"
+        ],
+        "advice": "从主教座堂一侧走进公园。",
+        "feature": "树木环绕雕像底座，从树隙可以看见广场周边的阳台。",
+        "about": "公园占据老城的一个街块，绕行时可以从不同角度看周边建筑。",
+        "culture": "昔日的主广场如今是公共花园，中央立着西蒙·玻利瓦尔骑马像。",
+        "experience": "绕雕像比较马匹的侧面轮廓。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天适合看雕像和周边立面。附近各博物馆有自己的开放时间。"
+          ],
+          [
+            "进去要付费吗？",
+            "公园免费，周边场馆的门票另行查询。"
+          ],
+          [
+            "怎样前往？",
+            "从主教座堂朝第四大道走，从泽努黄金博物馆一侧进入。"
+          ],
+          [
+            "到了看什么？",
+            "绕雕像比较马匹的侧面轮廓。"
+          ],
+          [
+            "预留多久？",
+            "绕花园看雕像可留15至25分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "iglesia-santo-domingo": {
+    "address": "Iglesia de Santo Domingo, Calle 35, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "church",
+    "authority": "Parroquia Santo Domingo · Arquidiócesis de Cartagena",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Nave_principal%2C_Iglesia_Santo_Domingo%2C_Cartagena_deIndias%2C_Colombia.jpg",
+    "image": "/port/iglesia-santo-domingo.webp",
+    "related": [
+      "plaza-santo-domingo",
+      "catedral-santa-catalina"
+    ],
+    "sources": [
+      "https://arquicartagena.org/parroquias/santo-domingo/",
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.7,
+      "count": 356,
+      "url": "https://wanderlog.com/es/place/details/21272/iglesia-de-santo-domingo",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Iglesia de Santo Domingo",
+        "subtitle": "Nave histórica frente a la plaza de la Gertrudis",
+        "scene": "En la calle 35, la portada de piedra abre paso a una nave que se descubre mejor desde el eje central.",
+        "manager": "La parroquia Santo Domingo pertenece a la Arquidiócesis de Cartagena y atiende el culto y las consultas de acceso.",
+        "duration": "Dedica 15 a 25 minutos a la fachada y a la nave cuando esté abierta.",
+        "conditions": "La entrada tiene cambios de nivel y el interior sigue en uso litúrgico.",
+        "hours": "Consulta los horarios con la parroquia. Si hay misa, organiza la visita alrededor de la celebración.",
+        "fees": "La fachada se ve desde la calle sin coste. Consulta con la parroquia las condiciones para entrar.",
+        "transport": "Camina desde la Catedral hacia la calle 35 y cruza la Plaza de Santo Domingo hasta la portada.",
+        "history": "La iglesia conserva el nombre de la orden dominica que se estableció en el centro histórico.",
+        "architecture": "Mira la sucesión de arcos de piedra y el ábside azul que cierra la nave.",
+        "notice": "Mantén silencio y consulta si se puede fotografiar antes de entrar.",
+        "caption": "Nave principal de la iglesia de Santo Domingo, con vista al ábside.",
+        "route": [
+          "Llega por el borde de la plaza y mira la portada.",
+          "Si el templo está abierto, mira el ábside desde el eje de la nave.",
+          "Sal por la plaza hacia la Catedral o la muralla."
+        ],
+        "photo": [
+          "Desde la plaza, deja espacio por encima de la portada.",
+          "Con permiso, encuadra los arcos interiores desde un punto que no obstruya el paso."
+        ],
+        "stay": [
+          "Una habitación en una calle lateral del Centro permite volver a pie evitando el ruido de las mesas de la plaza por la noche."
+        ],
+        "advice": "Llega por el borde de la plaza y mira la portada.",
+        "feature": "Mira la sucesión de arcos de piedra y el ábside azul que cierra la nave.",
+        "about": "En la calle 35, la portada de piedra abre paso a una nave que se descubre mejor desde el eje central.",
+        "culture": "La iglesia conserva el nombre de la orden dominica que se estableció en el centro histórico.",
+        "experience": "Si el templo está abierto, mira el ábside desde el eje de la nave.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Consulta los horarios con la parroquia. Si hay misa, organiza la visita alrededor de la celebración."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La fachada se ve desde la calle sin coste. Consulta con la parroquia las condiciones para entrar."
+          ],
+          [
+            "¿Cómo llego?",
+            "Camina desde la Catedral hacia la calle 35 y cruza la Plaza de Santo Domingo hasta la portada."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Si el templo está abierto, mira el ábside desde el eje de la nave."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Dedica 15 a 25 minutos a la fachada y a la nave cuando esté abierta."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Church of Santo Domingo",
+        "subtitle": "A historic nave facing the square with Botero’s Gertrudis",
+        "scene": "On Calle 35, the stone portal leads to a church whose nave is easiest to read from the central aisle.",
+        "manager": "Santo Domingo parish belongs to the Archdiocese of Cartagena and handles worship and inquiries about access.",
+        "duration": "Allow 15 to 25 minutes for the façade and the nave when open.",
+        "conditions": "There are changes in level at the entrance and the church remains in liturgical use.",
+        "hours": "Ask the parish for its schedule. Plan your visit around any service taking place.",
+        "fees": "The street view is free. Ask the parish about access to the interior.",
+        "transport": "Walk from the cathedral toward Calle 35 and cross Plaza de Santo Domingo to the portal.",
+        "history": "The church retains the name of the Dominican order that established itself in the historic center.",
+        "architecture": "Look for the succession of stone arches and the blue apse that closes the nave.",
+        "notice": "Keep quiet and ask about photography before visiting inside.",
+        "caption": "Main nave of Santo Domingo Church, looking toward the apse.",
+        "route": [
+          "Approach along the square and look at the stone portal.",
+          "If the church is open, view the apse from the nave’s central aisle.",
+          "Cross the square on your way to the cathedral or the wall."
+        ],
+        "photo": [
+          "From the square, leave space above the portal in your frame.",
+          "With permission, photograph the interior arches without blocking the aisle."
+        ],
+        "stay": [
+          "A side street in the historic center puts you within walking distance and away from evening noise from tables on the square."
+        ],
+        "advice": "Approach along the square and look at the stone portal.",
+        "feature": "Look for the succession of stone arches and the blue apse that closes the nave.",
+        "about": "On Calle 35, the stone portal leads to a church whose nave is easiest to read from the central aisle.",
+        "culture": "The church retains the name of the Dominican order that established itself in the historic center.",
+        "experience": "If the church is open, view the apse from the nave’s central aisle.",
+        "faq": [
+          [
+            "When should I go?",
+            "Ask the parish for its schedule. Plan your visit around any service taking place."
+          ],
+          [
+            "Is there an admission charge?",
+            "The street view is free. Ask the parish about access to the interior."
+          ],
+          [
+            "How do I get there?",
+            "Walk from the cathedral toward Calle 35 and cross Plaza de Santo Domingo to the portal."
+          ],
+          [
+            "What should I look for?",
+            "If the church is open, view the apse from the nave’s central aisle."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 15 to 25 minutes for the façade and the nave when open."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "圣多明各教堂",
+        "subtitle": "博特罗雕塑所在广场对面的历史教堂",
+        "scene": "从第35街石门进去后，沿中轴线最容易看清中殿的布局。",
+        "manager": "圣多明各堂区隶属卡塔赫纳总教区，负责礼拜及参观咨询。",
+        "duration": "看外观与开放的中殿可留15至25分钟。",
+        "conditions": "入口有高差，教堂仍举行礼拜。",
+        "hours": "向堂区查询开放时间，遇弥撒时按礼拜安排参观。",
+        "fees": "从街上看外观免费。入内条件向堂区查询。",
+        "transport": "从主教座堂走向第35街，穿过圣多明各广场到教堂门口。",
+        "history": "教堂保留了早年在老城活动的多明我会名称。",
+        "architecture": "留意成排石拱和中殿尽头的蓝色后殿。",
+        "notice": "入内保持安静，拍照前先询问。",
+        "caption": "卡塔赫纳圣多明各教堂中殿及后殿。",
+        "route": [
+          "沿广场边缘走到教堂，先看石门。",
+          "教堂开放时，从中殿过道望向后殿。",
+          "经广场继续前往主教座堂或城墙。"
+        ],
+        "photo": [
+          "从广场拍石门，在画面上方留出空间。",
+          "征得同意后，在不挡通道的位置拍连续的石拱。"
+        ],
+        "stay": [
+          "住老城侧街仍可步行过来，也能避开广场露天座位区的夜间声响。"
+        ],
+        "advice": "沿广场边缘走到教堂，先看石门。",
+        "feature": "留意成排石拱和中殿尽头的蓝色后殿。",
+        "about": "从第35街石门进去后，沿中轴线最容易看清中殿的布局。",
+        "culture": "教堂保留了早年在老城活动的多明我会名称。",
+        "experience": "教堂开放时，从中殿过道望向后殿。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "向堂区查询开放时间，遇弥撒时按礼拜安排参观。"
+          ],
+          [
+            "进去要付费吗？",
+            "从街上看外观免费。入内条件向堂区查询。"
+          ],
+          [
+            "怎样前往？",
+            "从主教座堂走向第35街，穿过圣多明各广场到教堂门口。"
+          ],
+          [
+            "到了看什么？",
+            "教堂开放时，从中殿过道望向后殿。"
+          ],
+          [
+            "预留多久？",
+            "看外观与开放的中殿可留15至25分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "plaza-san-pedro-claver": {
+    "address": "Plaza de San Pedro Claver, Carrera 4, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "plaza",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Escultura_en_la_plaza.jpg",
+    "image": "/port/plaza-san-pedro-claver.webp",
+    "related": [
+      "santuario-san-pedro-claver",
+      "museo-arte-moderno",
+      "muelle-la-bodeguita"
+    ],
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf",
+      "https://mamcartagena.org/faq/"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.3,
+      "count": 371,
+      "url": "https://www.tripadvisor.co/Attraction_Review-g297476-d10121639-Reviews-Plaza_de_San_Pedro_Claver-Cartagena_Cartagena_District_Bolivar_Department.html",
+      "checked": "2026-12-11",
+      "provider": "Tripadvisor"
+    },
+    "copy": {
+      "es": {
+        "title": "Plaza de San Pedro Claver",
+        "subtitle": "Esculturas y fachadas entre el santuario y el Museo de Arte Moderno",
+        "scene": "La plaza abre paso desde el sector portuario al centro histórico y permite ver dos edificios culturales sin entrar en ninguno.",
+        "manager": "El Distrito de Cartagena tiene a cargo el espacio público de la plaza. El santuario y el museo establecen sus propias condiciones de visita.",
+        "duration": "Deja 15 a 25 minutos para la plaza y más tiempo si visitas el santuario o el museo.",
+        "conditions": "La plaza es exterior y tiene pavimento de piedra y bordillos en el borde.",
+        "hours": "Recorre el espacio público de día. Confirma por separado la apertura del museo y del santuario.",
+        "fees": "La plaza es gratuita. Los recintos con entrada se pagan aparte.",
+        "transport": "Desde el Muelle de La Bodeguita, camina hacia la Plaza de la Aduana y continúa hacia la iglesia de San Pedro Claver.",
+        "history": "La plaza se desarrolló frente al conjunto jesuita de San Pedro Claver.",
+        "architecture": "Busca las esculturas de figuras y oficios cotidianos repartidas cerca de las fachadas.",
+        "notice": "Deja libre la entrada al templo cuando se reúnen los fieles.",
+        "caption": "Escultura al aire libre en la Plaza de San Pedro Claver.",
+        "route": [
+          "Entra desde la Plaza de la Aduana.",
+          "Rodea las esculturas y compara la escala de las dos fachadas.",
+          "Continúa al Museo de Arte Moderno o al santuario según el horario."
+        ],
+        "photo": [
+          "Busca desde el lado abierto una vista de la fachada completa.",
+          "Acércate al suelo para encuadrar una escultura con el pavimento."
+        ],
+        "stay": [
+          "El Centro Histórico queda a pie del muelle y de la plaza."
+        ],
+        "advice": "Entra desde la Plaza de la Aduana.",
+        "feature": "Busca las esculturas de figuras y oficios cotidianos repartidas cerca de las fachadas.",
+        "about": "La plaza abre paso desde el sector portuario al centro histórico y permite ver dos edificios culturales sin entrar en ninguno.",
+        "culture": "La plaza se desarrolló frente al conjunto jesuita de San Pedro Claver.",
+        "experience": "Rodea las esculturas y compara la escala de las dos fachadas.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Recorre el espacio público de día. Confirma por separado la apertura del museo y del santuario."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La plaza es gratuita. Los recintos con entrada se pagan aparte."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde el Muelle de La Bodeguita, camina hacia la Plaza de la Aduana y continúa hacia la iglesia de San Pedro Claver."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Rodea las esculturas y compara la escala de las dos fachadas."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja 15 a 25 minutos para la plaza y más tiempo si visitas el santuario o el museo."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Plaza de San Pedro Claver",
+        "subtitle": "Sculptures and façades between the sanctuary and the Modern Art Museum",
+        "scene": "The square opens onto the old town from the waterfront and offers views of two cultural buildings from public space.",
+        "manager": "The District of Cartagena oversees the square. The sanctuary and museum manage access to their own buildings.",
+        "duration": "Allow 15 to 25 minutes for the square, plus time for either indoor visit.",
+        "conditions": "The square is outdoors, with stone paving and curbs around the edge.",
+        "hours": "Walk through in daylight. Check museum and sanctuary hours separately.",
+        "fees": "The square is free. Admission to indoor attractions is separate.",
+        "transport": "From La Bodeguita pier, walk via Plaza de la Aduana toward San Pedro Claver Church.",
+        "history": "The square developed in front of the Jesuit complex of San Pedro Claver.",
+        "architecture": "Look for outdoor sculptures depicting people and everyday trades near the façades.",
+        "notice": "Keep the church entrance clear when worshippers gather.",
+        "caption": "Outdoor sculpture on Plaza de San Pedro Claver in Cartagena.",
+        "route": [
+          "Enter from Plaza de la Aduana.",
+          "Circle the sculptures and compare the scale of the two façades.",
+          "Continue into the museum or sanctuary according to their schedules."
+        ],
+        "photo": [
+          "Use the open side of the square for a full façade view.",
+          "Frame one sculpture low enough to include the paving."
+        ],
+        "stay": [
+          "The historic center is within walking distance of both the square and the pier."
+        ],
+        "advice": "Enter from Plaza de la Aduana.",
+        "feature": "Look for outdoor sculptures depicting people and everyday trades near the façades.",
+        "about": "The square opens onto the old town from the waterfront and offers views of two cultural buildings from public space.",
+        "culture": "The square developed in front of the Jesuit complex of San Pedro Claver.",
+        "experience": "Circle the sculptures and compare the scale of the two façades.",
+        "faq": [
+          [
+            "When should I go?",
+            "Walk through in daylight. Check museum and sanctuary hours separately."
+          ],
+          [
+            "Is there an admission charge?",
+            "The square is free. Admission to indoor attractions is separate."
+          ],
+          [
+            "How do I get there?",
+            "From La Bodeguita pier, walk via Plaza de la Aduana toward San Pedro Claver Church."
+          ],
+          [
+            "What should I look for?",
+            "Circle the sculptures and compare the scale of the two façades."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 15 to 25 minutes for the square, plus time for either indoor visit."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "圣佩德罗·克拉韦尔广场",
+        "subtitle": "圣所与现代艺术博物馆之间的露天雕塑",
+        "scene": "从港区进入老城时可以顺路在这里停留，从公共广场看两座文化建筑。",
+        "manager": "卡塔赫纳市政府负责广场公共空间，圣所和博物馆分别管理各自的入口。",
+        "duration": "广场可留15至25分钟，入内参观另计。",
+        "conditions": "广场为室外石铺地，外围有路缘。",
+        "hours": "可在白天步行过广场。博物馆和圣所各有开放时间。",
+        "fees": "广场免费，室内场馆按各自规定购票。",
+        "transport": "从博德吉塔码头经海关广场，步行朝圣佩德罗·克拉韦尔教堂走。",
+        "history": "广场在圣佩德罗·克拉韦尔耶稣会建筑群前形成。",
+        "architecture": "沿着建筑立面找描绘人物与日常职业的露天雕塑。",
+        "notice": "礼拜者集合时，给教堂入口留出通道。",
+        "caption": "圣佩德罗·克拉韦尔广场上的露天雕塑。",
+        "route": [
+          "从海关广场一侧走进来。",
+          "绕着雕塑走一圈，比较两座建筑立面的大小。",
+          "根据开放时间继续参观博物馆或圣所。"
+        ],
+        "photo": [
+          "从广场开阔的一侧拍完整的建筑立面。",
+          "放低相机，把雕塑和石铺地一同取入画面。"
+        ],
+        "stay": [
+          "住历史中心，去广场和码头都可步行。"
+        ],
+        "advice": "从海关广场一侧走进来。",
+        "feature": "沿着建筑立面找描绘人物与日常职业的露天雕塑。",
+        "about": "从港区进入老城时可以顺路在这里停留，从公共广场看两座文化建筑。",
+        "culture": "广场在圣佩德罗·克拉韦尔耶稣会建筑群前形成。",
+        "experience": "绕着雕塑走一圈，比较两座建筑立面的大小。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "可在白天步行过广场。博物馆和圣所各有开放时间。"
+          ],
+          [
+            "进去要付费吗？",
+            "广场免费，室内场馆按各自规定购票。"
+          ],
+          [
+            "怎样前往？",
+            "从博德吉塔码头经海关广场，步行朝圣佩德罗·克拉韦尔教堂走。"
+          ],
+          [
+            "到了看什么？",
+            "绕着雕塑走一圈，比较两座建筑立面的大小。"
+          ],
+          [
+            "预留多久？",
+            "广场可留15至25分钟，入内参观另计。"
+          ]
+        ]
+      }
+    }
+  },
+  "camellon-de-los-martires": {
+    "address": "Camellón de los Mártires, Sector Torre del Reloj, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "promenade",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Camell%C3%B3n_de_Los_M%C3%A1rtires_2.jpg",
+    "image": "/port/camellon-de-los-martires.webp",
+    "related": [
+      "boca-del-puente",
+      "parque-del-centenario",
+      "muelle-la-bodeguita"
+    ],
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.6,
+      "count": 371,
+      "url": "https://wanderlog.com/es/place/details/483782/camell%C3%B3n-de-los-m%C3%A1rtires",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Camellón de los Mártires",
+        "subtitle": "Paseo peatonal entre Getsemaní y la Torre del Reloj",
+        "scene": "La explanada permite orientarse antes de cruzar a la ciudad amurallada o seguir hacia el Parque del Centenario.",
+        "manager": "El Distrito de Cartagena de Indias gestiona el espacio público del paseo.",
+        "duration": "Dedica de 10 a 20 minutos a recorrer los monumentos y continuar a pie.",
+        "conditions": "Es un tramo expuesto al sol con cruces vehiculares en los extremos.",
+        "hours": "Ve de día para leer las inscripciones. Para actos públicos, sigue los desvíos señalizados.",
+        "fees": "El paseo y sus monumentos son de acceso libre.",
+        "transport": "Desde Getsemaní, bordea el Parque del Centenario hasta el paseo frente a la Torre del Reloj.",
+        "history": "El paseo recuerda a los mártires de Cartagena y forma parte del entorno histórico del antiguo acceso a la ciudad.",
+        "architecture": "Las figuras y pedestales se alinean con la visual hacia la puerta del Reloj.",
+        "notice": "Para fotografiar la torre, quédate dentro del espacio peatonal.",
+        "caption": "Camellón de los Mártires con monumentos y la Torre del Reloj al fondo.",
+        "route": [
+          "Entra desde el Parque del Centenario.",
+          "Compara las inscripciones de los pedestales y mira hacia la puerta de la ciudad.",
+          "Continúa hacia la torre o baja hacia el muelle."
+        ],
+        "photo": [
+          "Usa una toma longitudinal hacia el reloj.",
+          "Prueba una toma lateral que separe los pedestales entre sí."
+        ],
+        "stay": [
+          "Getsemaní y el Centro Histórico quedan a ambos lados del paseo."
+        ],
+        "advice": "Entra desde el Parque del Centenario.",
+        "feature": "Las figuras y pedestales se alinean con la visual hacia la puerta del Reloj.",
+        "about": "La explanada permite orientarse antes de cruzar a la ciudad amurallada o seguir hacia el Parque del Centenario.",
+        "culture": "El paseo recuerda a los mártires de Cartagena y forma parte del entorno histórico del antiguo acceso a la ciudad.",
+        "experience": "Compara las inscripciones de los pedestales y mira hacia la puerta de la ciudad.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve de día para leer las inscripciones. Para actos públicos, sigue los desvíos señalizados."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "El paseo y sus monumentos son de acceso libre."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde Getsemaní, bordea el Parque del Centenario hasta el paseo frente a la Torre del Reloj."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Compara las inscripciones de los pedestales y mira hacia la puerta de la ciudad."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Dedica de 10 a 20 minutos a recorrer los monumentos y continuar a pie."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Camellón de los Mártires",
+        "subtitle": "A pedestrian promenade between Getsemaní and the Clock Tower",
+        "scene": "Use this open space to get your bearings before crossing into the walled city or heading to Parque del Centenario.",
+        "manager": "The District of Cartagena de Indias oversees public space along the promenade.",
+        "duration": "Allow 10 to 20 minutes for the monuments before continuing on foot.",
+        "conditions": "The walk is exposed to the sun, with street crossings at the ends.",
+        "hours": "Visit during daylight to read inscriptions. During events, follow marked diversions.",
+        "fees": "The promenade and its monuments are free to visit.",
+        "transport": "From Getsemaní, skirt Parque del Centenario and look for the promenade facing the Clock Tower.",
+        "history": "The promenade commemorates Cartagena’s martyrs and is part of the historic approach to the walled city.",
+        "architecture": "The monuments and their pedestals line up with the view toward the Clock Tower gate.",
+        "notice": "Stay in pedestrian space when photographing the tower.",
+        "caption": "Camellón de los Mártires with its monuments and the Clock Tower behind.",
+        "route": [
+          "Enter from Parque del Centenario.",
+          "Compare the inscriptions on the pedestals and look toward the city gate.",
+          "Continue to the tower or turn toward the pier."
+        ],
+        "photo": [
+          "Frame the clock from along the promenade’s length.",
+          "Try a side view that separates one pedestal from the next."
+        ],
+        "stay": [
+          "Getsemaní and the historic center lie on opposite sides of the promenade."
+        ],
+        "advice": "Enter from Parque del Centenario.",
+        "feature": "The monuments and their pedestals line up with the view toward the Clock Tower gate.",
+        "about": "Use this open space to get your bearings before crossing into the walled city or heading to Parque del Centenario.",
+        "culture": "The promenade commemorates Cartagena’s martyrs and is part of the historic approach to the walled city.",
+        "experience": "Compare the inscriptions on the pedestals and look toward the city gate.",
+        "faq": [
+          [
+            "When should I go?",
+            "Visit during daylight to read inscriptions. During events, follow marked diversions."
+          ],
+          [
+            "Is there an admission charge?",
+            "The promenade and its monuments are free to visit."
+          ],
+          [
+            "How do I get there?",
+            "From Getsemaní, skirt Parque del Centenario and look for the promenade facing the Clock Tower."
+          ],
+          [
+            "What should I look for?",
+            "Compare the inscriptions on the pedestals and look toward the city gate."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 10 to 20 minutes for the monuments before continuing on foot."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "烈士大道",
+        "subtitle": "赫塞马尼与钟楼之间的步行广场",
+        "scene": "想穿过钟楼进老城或转往百年纪念公园，可先在这片开阔空间看清方向。",
+        "manager": "卡塔赫纳市政府负责这片步行大道的公共空间。",
+        "duration": "看沿途纪念碑并走完全段，可留10至20分钟。",
+        "conditions": "路段日晒较强，两端有过街路口。",
+        "hours": "白天便于读基座铭文。遇公共活动，按现场指示绕行。",
+        "fees": "步行大道和沿途纪念碑可免费参观。",
+        "transport": "从赫塞马尼沿百年纪念公园边缘走，找钟楼对面的大道。",
+        "history": "步道纪念卡塔赫纳的烈士，也是前往旧时城门的历史动线之一。",
+        "architecture": "纪念像和基座沿着通往钟楼门的视线排列。",
+        "notice": "拍钟楼时留在步行空间内。",
+        "caption": "烈士大道上的纪念碑与远处的钟楼。",
+        "route": [
+          "从百年纪念公园走入大道。",
+          "比较雕像基座上的铭文，朝城门望过去。",
+          "走向钟楼，或转往博德吉塔码头。"
+        ],
+        "photo": [
+          "沿大道纵向拍钟楼。",
+          "侧拍时给不同基座留出间隔。"
+        ],
+        "stay": [
+          "赫塞马尼与历史中心位于大道两端，住任一侧都可步行到达。"
+        ],
+        "advice": "从百年纪念公园走入大道。",
+        "feature": "纪念像和基座沿着通往钟楼门的视线排列。",
+        "about": "想穿过钟楼进老城或转往百年纪念公园，可先在这片开阔空间看清方向。",
+        "culture": "步道纪念卡塔赫纳的烈士，也是前往旧时城门的历史动线之一。",
+        "experience": "比较雕像基座上的铭文，朝城门望过去。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天便于读基座铭文。遇公共活动，按现场指示绕行。"
+          ],
+          [
+            "进去要付费吗？",
+            "步行大道和沿途纪念碑可免费参观。"
+          ],
+          [
+            "怎样前往？",
+            "从赫塞马尼沿百年纪念公园边缘走，找钟楼对面的大道。"
+          ],
+          [
+            "到了看什么？",
+            "比较雕像基座上的铭文，朝城门望过去。"
+          ],
+          [
+            "预留多久？",
+            "看沿途纪念碑并走完全段，可留10至20分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "plaza-fernandez-madrid": {
+    "address": "Plaza Fernández de Madrid, Barrio San Diego, Cartagena de Indias, Bolívar, Colombia",
+    "group": "plaza",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_Fernando_Madrid%2C_Cartagena%2C_Colombia.jpg",
+    "image": "/port/plaza-fernandez-madrid.webp",
+    "related": [
+      "plaza-san-diego",
+      "las-bovedas"
+    ],
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.7,
+      "count": 105,
+      "url": "https://wanderlog.com/es/place/details/4733424/plaza-fern%C3%A1ndez-madrid-antiguamente-plaza-de-los-jag%C3%BCeyes",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Plaza Fernández de Madrid",
+        "subtitle": "Sombra y una estatua cívica en el barrio San Diego",
+        "scene": "Una plaza pequeña con árboles que permite interrumpir el recorrido entre el centro y Las Bóvedas.",
+        "manager": "El Distrito de Cartagena de Indias gestiona el espacio público de la plaza.",
+        "duration": "Deja 15 a 25 minutos para el monumento y las vistas desde sus esquinas.",
+        "conditions": "La visita es exterior. Los bordillos y las mesas reducen el paso en algunos puntos.",
+        "hours": "Pasa de día para distinguir los detalles del pedestal. Los negocios tienen horarios propios.",
+        "fees": "Se puede caminar por la plaza sin pagar. Las consumiciones son independientes.",
+        "transport": "Desde la Plaza de San Diego, camina por las calles del barrio hacia la iglesia de Santo Toribio.",
+        "history": "La antigua Plaza de los Jagüeyes honra a José Fernández Madrid, firmante del acta de 1811.",
+        "architecture": "La estatua central y las esquinas arboladas ofrecen dos perspectivas de las fachadas bajas.",
+        "notice": "Respeta los accesos a viviendas y comercios en los bordes.",
+        "caption": "Monumento de José Fernández Madrid en la plaza de San Diego que lleva su nombre.",
+        "route": [
+          "Llega por el lado de Santo Toribio.",
+          "Mira la estatua desde una esquina y luego desde el interior de la plaza.",
+          "Sigue hacia Plaza de San Diego."
+        ],
+        "photo": [
+          "Usa el follaje para enmarcar el pedestal.",
+          "Toma una vista desde una esquina para incluir balcones y sombra."
+        ],
+        "stay": [
+          "Busca alojamiento en San Diego para volver caminando entre las plazas del barrio."
+        ],
+        "advice": "Llega por el lado de Santo Toribio.",
+        "feature": "La estatua central y las esquinas arboladas ofrecen dos perspectivas de las fachadas bajas.",
+        "about": "Una plaza pequeña con árboles que permite interrumpir el recorrido entre el centro y Las Bóvedas.",
+        "culture": "La antigua Plaza de los Jagüeyes honra a José Fernández Madrid, firmante del acta de 1811.",
+        "experience": "Mira la estatua desde una esquina y luego desde el interior de la plaza.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Pasa de día para distinguir los detalles del pedestal. Los negocios tienen horarios propios."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "Se puede caminar por la plaza sin pagar. Las consumiciones son independientes."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde la Plaza de San Diego, camina por las calles del barrio hacia la iglesia de Santo Toribio."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Mira la estatua desde una esquina y luego desde el interior de la plaza."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja 15 a 25 minutos para el monumento y las vistas desde sus esquinas."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Plaza Fernández de Madrid",
+        "subtitle": "Shade and a civic monument in the San Diego neighborhood",
+        "scene": "This small tree-lined square makes a convenient pause between the historic center and Las Bóvedas.",
+        "manager": "The District of Cartagena de Indias oversees the public square.",
+        "duration": "Allow 15 to 25 minutes for the monument and views from its corners.",
+        "conditions": "The square is outdoors. Curbs and tables narrow some parts of the walkway.",
+        "hours": "Come in daylight for the pedestal details. Businesses set their own hours.",
+        "fees": "Walking through the square is free. Food and drinks are separate.",
+        "transport": "From Plaza de San Diego, walk through the neighborhood toward Santo Toribio Church.",
+        "history": "The former Plaza de los Jagüeyes honors José Fernández Madrid, a signatory of the 1811 declaration.",
+        "architecture": "The central statue and the tree-lined corners offer different views of the low façades.",
+        "notice": "Keep entrances to homes and businesses clear along the edges.",
+        "caption": "The monument to José Fernández Madrid in his namesake square in San Diego.",
+        "route": [
+          "Approach from the Santo Toribio side.",
+          "Compare the statue from a corner and from inside the square.",
+          "Continue toward Plaza de San Diego."
+        ],
+        "photo": [
+          "Use leaves to frame the pedestal.",
+          "Photograph diagonally from a corner to include balconies and shade."
+        ],
+        "stay": [
+          "Stay in San Diego to walk back through the neighborhood squares."
+        ],
+        "advice": "Approach from the Santo Toribio side.",
+        "feature": "The central statue and the tree-lined corners offer different views of the low façades.",
+        "about": "This small tree-lined square makes a convenient pause between the historic center and Las Bóvedas.",
+        "culture": "The former Plaza de los Jagüeyes honors José Fernández Madrid, a signatory of the 1811 declaration.",
+        "experience": "Compare the statue from a corner and from inside the square.",
+        "faq": [
+          [
+            "When should I go?",
+            "Come in daylight for the pedestal details. Businesses set their own hours."
+          ],
+          [
+            "Is there an admission charge?",
+            "Walking through the square is free. Food and drinks are separate."
+          ],
+          [
+            "How do I get there?",
+            "From Plaza de San Diego, walk through the neighborhood toward Santo Toribio Church."
+          ],
+          [
+            "What should I look for?",
+            "Compare the statue from a corner and from inside the square."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 15 to 25 minutes for the monument and views from its corners."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "费尔南德斯·德马德里广场",
+        "subtitle": "圣迭戈街区的树荫和独立纪念像",
+        "scene": "从历史中心去地牢拱廊途中，适合在这座有树的小广场停一下。",
+        "manager": "卡塔赫纳市政府负责广场的公共空间。",
+        "duration": "看纪念像、走到几个角落取景可留15至25分钟。",
+        "conditions": "广场为露天空间，部分路缘和餐桌旁的通道较窄。",
+        "hours": "白天便于看基座细节。各店按自己的时间营业。",
+        "fees": "步行过广场免费，餐饮另付。",
+        "transport": "从圣迭戈广场沿街往圣托里比奥教堂方向走。",
+        "history": "广场旧名哈圭耶斯广场，如今纪念1811年独立宣言签署人何塞·费尔南德斯·马德里。",
+        "architecture": "位于中央的雕像和有树的角落提供了观看低层立面的不同角度。",
+        "notice": "在广场边走动时，给居民和店铺留出门口空间。",
+        "caption": "以何塞·费尔南德斯·马德里命名的广场及其纪念像。",
+        "route": [
+          "从圣托里比奥教堂一侧进入。",
+          "分别从角落和广场内部看雕像。",
+          "继续步行前往圣迭戈广场。"
+        ],
+        "photo": [
+          "用树叶框出雕像底座。",
+          "从角落斜拍，把阳台和树荫一起收入画面。"
+        ],
+        "stay": [
+          "住圣迭戈街区，可沿附近几座广场步行返回。"
+        ],
+        "advice": "从圣托里比奥教堂一侧进入。",
+        "feature": "位于中央的雕像和有树的角落提供了观看低层立面的不同角度。",
+        "about": "从历史中心去地牢拱廊途中，适合在这座有树的小广场停一下。",
+        "culture": "广场旧名哈圭耶斯广场，如今纪念1811年独立宣言签署人何塞·费尔南德斯·马德里。",
+        "experience": "分别从角落和广场内部看雕像。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天便于看基座细节。各店按自己的时间营业。"
+          ],
+          [
+            "进去要付费吗？",
+            "步行过广场免费，餐饮另付。"
+          ],
+          [
+            "怎样前往？",
+            "从圣迭戈广场沿街往圣托里比奥教堂方向走。"
+          ],
+          [
+            "到了看什么？",
+            "分别从角落和广场内部看雕像。"
+          ],
+          [
+            "预留多久？",
+            "看纪念像、走到几个角落取景可留15至25分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "plaza-san-diego": {
+    "address": "Plaza de San Diego, Barrio San Diego, Calle del Torno, Cartagena de Indias, Bolívar, Colombia",
+    "group": "plaza",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_San_Diego_in_Cartagena%2C_Colombia_%2824210718554%29.jpg",
+    "image": "/port/plaza-san-diego.webp",
+    "related": [
+      "plaza-fernandez-madrid",
+      "las-bovedas",
+      "convento-santa-clara"
+    ],
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.3,
+      "count": 1271,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g297476-d3215051-Reviews-Plaza_de_San_Diego-Cartagena_Cartagena_District_Bolivar_Department.html",
+      "checked": "2026-12-11",
+      "provider": "Tripadvisor"
+    },
+    "copy": {
+      "es": {
+        "title": "Plaza de San Diego",
+        "subtitle": "Una plaza de barrio al pie del antiguo convento de Santa Clara",
+        "scene": "Desde las esquinas se ven los balcones y las terracitas de este cruce del casco amurallado.",
+        "manager": "El Distrito de Cartagena administra el espacio público exterior. Los locales privados gestionan sus terrazas y accesos.",
+        "duration": "Deja entre 15 y 30 minutos para el exterior o más si paras a comer.",
+        "conditions": "La plaza es exterior. Las mesas y los bordillos pueden estrechar el paso.",
+        "hours": "Puedes pasar de día o al atardecer. Las terrazas tienen horarios independientes.",
+        "fees": "La plaza es gratuita. Comer o entrar a recintos privados tiene sus propias condiciones.",
+        "transport": "Desde Las Bóvedas, camina hacia la calle del Torno y busca el edificio del antiguo convento.",
+        "history": "La plaza se formó en el barrio histórico de San Diego junto al conjunto de Santa Clara.",
+        "architecture": "Desde el centro se distinguen el volumen del antiguo convento y las casas con balcones.",
+        "notice": "Atraviesa por los pasos libres, sin cruzar entre mesas cuando estén ocupadas.",
+        "caption": "Vista de la Plaza de San Diego desde una posición elevada.",
+        "route": [
+          "Llega desde la calle del Torno.",
+          "Rodea el espacio abierto para comparar las fachadas.",
+          "Continúa hacia Fernández de Madrid o Las Bóvedas."
+        ],
+        "photo": [
+          "Desde una esquina, busca una diagonal entre la plaza y el convento.",
+          "Encuadra los balcones sin ocupar las puertas."
+        ],
+        "stay": [
+          "Busca una habitación en San Diego en una calle lateral si prefieres descansar lejos de las terrazas."
+        ],
+        "advice": "Llega desde la calle del Torno.",
+        "feature": "Desde el centro se distinguen el volumen del antiguo convento y las casas con balcones.",
+        "about": "Desde las esquinas se ven los balcones y las terracitas de este cruce del casco amurallado.",
+        "culture": "La plaza se formó en el barrio histórico de San Diego junto al conjunto de Santa Clara.",
+        "experience": "Rodea el espacio abierto para comparar las fachadas.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Puedes pasar de día o al atardecer. Las terrazas tienen horarios independientes."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La plaza es gratuita. Comer o entrar a recintos privados tiene sus propias condiciones."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde Las Bóvedas, camina hacia la calle del Torno y busca el edificio del antiguo convento."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Rodea el espacio abierto para comparar las fachadas."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja entre 15 y 30 minutos para el exterior o más si paras a comer."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Plaza de San Diego",
+        "subtitle": "A neighborhood square beside the former Santa Clara convent",
+        "scene": "From the corners you can see the balconies and terraces at this meeting of streets inside the walled city.",
+        "manager": "The District of Cartagena oversees public space. Individual businesses manage their terraces and entrances.",
+        "duration": "Allow 15 to 30 minutes outdoors, or longer for food.",
+        "conditions": "The square is outdoors. Tables and curbs narrow some walking routes.",
+        "hours": "Walk through in daylight or around dusk. Terraces set their own hours.",
+        "fees": "The square is free. Food and access to private premises have separate terms.",
+        "transport": "From Las Bóvedas, walk toward Calle del Torno and look for the former convent.",
+        "history": "The square developed in the historic San Diego neighborhood beside the Santa Clara complex.",
+        "architecture": "From the center, compare the former convent’s broad mass with the balconied houses.",
+        "notice": "Use the open pedestrian routes instead of cutting through occupied tables.",
+        "caption": "Elevated view of Plaza de San Diego in Cartagena.",
+        "route": [
+          "Approach along Calle del Torno.",
+          "Circle the open space to compare its façades.",
+          "Continue to Fernández de Madrid or Las Bóvedas."
+        ],
+        "photo": [
+          "Look for a diagonal view between square and convent from a corner.",
+          "Frame the balconies while keeping doorways clear."
+        ],
+        "stay": [
+          "For a quieter room in San Diego, look on a side street away from the terraces."
+        ],
+        "advice": "Approach along Calle del Torno.",
+        "feature": "From the center, compare the former convent’s broad mass with the balconied houses.",
+        "about": "From the corners you can see the balconies and terraces at this meeting of streets inside the walled city.",
+        "culture": "The square developed in the historic San Diego neighborhood beside the Santa Clara complex.",
+        "experience": "Circle the open space to compare its façades.",
+        "faq": [
+          [
+            "When should I go?",
+            "Walk through in daylight or around dusk. Terraces set their own hours."
+          ],
+          [
+            "Is there an admission charge?",
+            "The square is free. Food and access to private premises have separate terms."
+          ],
+          [
+            "How do I get there?",
+            "From Las Bóvedas, walk toward Calle del Torno and look for the former convent."
+          ],
+          [
+            "What should I look for?",
+            "Circle the open space to compare its façades."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 15 to 30 minutes outdoors, or longer for food."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "圣迭戈广场",
+        "subtitle": "圣克拉拉旧修道院旁的街区广场",
+        "scene": "在城墙内几条街的交会处，从广场角落可看四周阳台和露天座位。",
+        "manager": "卡塔赫纳市政府负责室外公共空间，各商户分别管理自家的露台和入口。",
+        "duration": "在室外看一圈可留15至30分钟，打算用餐可另加时间。",
+        "conditions": "广场为露天空间，餐桌和路缘会使部分通道变窄。",
+        "hours": "白天或傍晚均可走过广场，餐馆露台各有营业时间。",
+        "fees": "广场免费，餐饮或进入私人场馆按各自规定收费。",
+        "transport": "从地牢拱廊步行到托尔诺街，找圣克拉拉旧修道院。",
+        "history": "广场在圣迭戈历史街区内，紧邻圣克拉拉建筑群。",
+        "architecture": "从中间比对旧修道院的体量和带阳台的住宅。",
+        "notice": "从留出的公共步行区穿过，避开有人就餐的桌椅。",
+        "caption": "从较高的位置俯拍卡塔赫纳圣迭戈广场。",
+        "route": [
+          "从托尔诺街方向走来。",
+          "绕开阔区域走一圈，比较周边立面。",
+          "继续去费尔南德斯·德马德里广场或地牢拱廊。"
+        ],
+        "photo": [
+          "在角落斜拍广场与旧修道院。",
+          "拍阳台时给出入口留出空间。"
+        ],
+        "stay": [
+          "想避开广场餐馆的声响，可以住在圣迭戈的侧街。"
+        ],
+        "advice": "从托尔诺街方向走来。",
+        "feature": "从中间比对旧修道院的体量和带阳台的住宅。",
+        "about": "在城墙内几条街的交会处，从广场角落可看四周阳台和露天座位。",
+        "culture": "广场在圣迭戈历史街区内，紧邻圣克拉拉建筑群。",
+        "experience": "绕开阔区域走一圈，比较周边立面。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天或傍晚均可走过广场，餐馆露台各有营业时间。"
+          ],
+          [
+            "进去要付费吗？",
+            "广场免费，餐饮或进入私人场馆按各自规定收费。"
+          ],
+          [
+            "怎样前往？",
+            "从地牢拱廊步行到托尔诺街，找圣克拉拉旧修道院。"
+          ],
+          [
+            "到了看什么？",
+            "绕开阔区域走一圈，比较周边立面。"
+          ],
+          [
+            "预留多久？",
+            "在室外看一圈可留15至30分钟，打算用餐可另加时间。"
+          ]
+        ]
+      }
+    }
+  },
+  "parque-de-la-marina": {
+    "address": "Parque de la Marina, Avenida Blas de Lezo, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "park",
+    "authority": "Distrito de Cartagena de Indias · Armada Nacional",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_de_la_Marina.JPG",
+    "image": "/port/parque-de-la-marina.webp",
+    "related": [
+      "museo-naval",
+      "muelle-la-bodeguita"
+    ],
+    "sources": [
+      "https://www.cartagena.gov.co/noticias/acuerdo-dumek-turbay-armada-nacional-el-parque-marina-sera-renovado-transformado-el-gran-pulmon-verde-centro-historico-cartagena"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.4,
+      "count": 652,
+      "url": "https://wanderlog.com/place/details/141751/parque-de-la-marina",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Parque de la Marina",
+        "subtitle": "Un jardín con memoria naval junto al frente portuario",
+        "scene": "El parque marca la transición entre el Museo Naval y la avenida que lleva al muelle.",
+        "manager": "El Distrito y la Armada Nacional coordinan la intervención del parque. Consulta los avisos del Distrito para saber qué tramos están habilitados.",
+        "duration": "Dedica 15 a 25 minutos al recorrido exterior si el acceso está habilitado.",
+        "conditions": "Los senderos son exteriores y los trabajos pueden modificar los cruces.",
+        "hours": "Consulta los avisos de obras antes de ir. Usa solo los sectores abiertos al público.",
+        "fees": "El espacio público habilitado se visita sin entrada. El Museo Naval tiene tarifa propia.",
+        "transport": "Desde el Muelle de La Bodeguita camina por la avenida Blas de Lezo hacia el Museo Naval.",
+        "history": "El parque reúne referencias al patrimonio naval de Cartagena y su relación con el puerto.",
+        "architecture": "Reconoce las banderas y el monumento naval en el entorno del parque.",
+        "notice": "Respeta las vallas y usa las aceras abiertas para continuar al museo.",
+        "caption": "Monumento y banderas en el Parque de la Marina.",
+        "route": [
+          "Acércate desde la avenida Blas de Lezo.",
+          "Mira el monumento desde el lado que siga abierto.",
+          "Continúa al Museo Naval por una acera habilitada."
+        ],
+        "photo": [
+          "Encuadra las banderas desde una zona de paso público.",
+          "Usa una toma amplia para situar el monumento en el parque."
+        ],
+        "stay": [
+          "El Centro Histórico permite combinar el parque con la zona de embarque."
+        ],
+        "advice": "Acércate desde la avenida Blas de Lezo.",
+        "feature": "Reconoce las banderas y el monumento naval en el entorno del parque.",
+        "about": "El parque marca la transición entre el Museo Naval y la avenida que lleva al muelle.",
+        "culture": "El parque reúne referencias al patrimonio naval de Cartagena y su relación con el puerto.",
+        "experience": "Mira el monumento desde el lado que siga abierto.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Consulta los avisos de obras antes de ir. Usa solo los sectores abiertos al público."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "El espacio público habilitado se visita sin entrada. El Museo Naval tiene tarifa propia."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde el Muelle de La Bodeguita camina por la avenida Blas de Lezo hacia el Museo Naval."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Mira el monumento desde el lado que siga abierto."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Dedica 15 a 25 minutos al recorrido exterior si el acceso está habilitado."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Parque de la Marina",
+        "subtitle": "A waterfront garden with naval memorials",
+        "scene": "The park marks the transition between the Naval Museum and the avenue leading to the pier.",
+        "manager": "The District and the Colombian Navy are coordinating work on the park. Check city notices for open sections.",
+        "duration": "Allow 15 to 25 minutes for an outdoor visit when access is available.",
+        "conditions": "The paths are outdoors and construction may alter crossings.",
+        "hours": "Check construction notices before leaving and use the sections open to visitors.",
+        "fees": "Open public areas are free. The Naval Museum has separate admission.",
+        "transport": "From La Bodeguita pier, follow Avenida Blas de Lezo toward the Naval Museum.",
+        "history": "The park recalls Cartagena’s naval heritage and relationship with the harbor.",
+        "architecture": "Look for the flags and naval memorial in the park area.",
+        "notice": "Respect barriers and take open sidewalks on your way to the museum.",
+        "caption": "Memorial and flags in Parque de la Marina.",
+        "route": [
+          "Approach from Avenida Blas de Lezo.",
+          "View the memorial from the side that is open.",
+          "Continue to the Naval Museum along an open sidewalk."
+        ],
+        "photo": [
+          "Frame the flags from a public path.",
+          "Use a wide view to place the memorial within the park."
+        ],
+        "stay": [
+          "The historic center puts both the park and the boarding area within walking distance."
+        ],
+        "advice": "Approach from Avenida Blas de Lezo.",
+        "feature": "Look for the flags and naval memorial in the park area.",
+        "about": "The park marks the transition between the Naval Museum and the avenue leading to the pier.",
+        "culture": "The park recalls Cartagena’s naval heritage and relationship with the harbor.",
+        "experience": "View the memorial from the side that is open.",
+        "faq": [
+          [
+            "When should I go?",
+            "Check construction notices before leaving and use the sections open to visitors."
+          ],
+          [
+            "Is there an admission charge?",
+            "Open public areas are free. The Naval Museum has separate admission."
+          ],
+          [
+            "How do I get there?",
+            "From La Bodeguita pier, follow Avenida Blas de Lezo toward the Naval Museum."
+          ],
+          [
+            "What should I look for?",
+            "View the memorial from the side that is open."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 15 to 25 minutes for an outdoor visit when access is available."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "海军公园",
+        "subtitle": "港区附近带有海军纪念设施的花园",
+        "scene": "公园位于海军博物馆与通往码头的大道之间。",
+        "manager": "卡塔赫纳市政府与哥伦比亚海军协调公园更新。开放路段可查看市政府公告。",
+        "duration": "开放时，室外步行可预留15至25分钟。",
+        "conditions": "步道在室外，施工期间过街路线会调整。",
+        "hours": "出发前查看施工公告，经已开放路段进入。",
+        "fees": "已开放的公共空间免费。海军博物馆另行售票。",
+        "transport": "从博德吉塔码头沿布拉斯·德莱索大道往海军博物馆走。",
+        "history": "公园纪念卡塔赫纳的海军历史及城市与港口的联系。",
+        "architecture": "在公园一带辨认纪念像和旗杆。",
+        "notice": "按围挡导向走开放的人行道前往博物馆。",
+        "caption": "海军公园的纪念像与旗帜。",
+        "route": [
+          "从布拉斯·德莱索大道靠近。",
+          "从开放的一侧看纪念像。",
+          "沿开放的人行道继续到海军博物馆。"
+        ],
+        "photo": [
+          "站在公共步道拍旗帜。",
+          "用宽画幅拍纪念像与周边公园环境。"
+        ],
+        "stay": [
+          "住历史中心可步行串联公园和登船区。"
+        ],
+        "advice": "从布拉斯·德莱索大道靠近。",
+        "feature": "在公园一带辨认纪念像和旗杆。",
+        "about": "公园位于海军博物馆与通往码头的大道之间。",
+        "culture": "公园纪念卡塔赫纳的海军历史及城市与港口的联系。",
+        "experience": "从开放的一侧看纪念像。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "出发前查看施工公告，经已开放路段进入。"
+          ],
+          [
+            "进去要付费吗？",
+            "已开放的公共空间免费。海军博物馆另行售票。"
+          ],
+          [
+            "怎样前往？",
+            "从博德吉塔码头沿布拉斯·德莱索大道往海军博物馆走。"
+          ],
+          [
+            "到了看什么？",
+            "从开放的一侧看纪念像。"
+          ],
+          [
+            "预留多久？",
+            "开放时，室外步行可预留15至25分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "museo-esmeralda-bocagrande": {
+    "address": "Museo de la Esmeralda Caribe Jewelry, Calle 5 #2-51, Bocagrande, Cartagena de Indias, Bolívar, Colombia",
+    "group": "museum",
+    "authority": "Caribe Jewelry",
+    "photoSource": "https://www.caribejewelry.com/es",
+    "image": "/port/museo-esmeralda-bocagrande.webp",
+    "related": [
+      "playa-bocagrande",
+      "playa-castillogrande",
+      "museo-oro-zenu"
+    ],
+    "sources": [
+      "https://www.caribejewelry.com/es"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.5,
+      "count": 2273,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g297476-d5984768-Reviews-Caribe_Jewelry_Museum_Factory-Cartagena_Cartagena_District_Bolivar_Department.html",
+      "checked": "2026-12-11",
+      "provider": "Tripadvisor"
+    },
+    "copy": {
+      "es": {
+        "title": "Museo de la Esmeralda de Bocagrande",
+        "subtitle": "Berilos y una réplica de mina en el museo de Caribe Jewelry",
+        "scene": "La exposición permite pasar de las muestras de mineral a una recreación del entorno de extracción.",
+        "manager": "Caribe Jewelry opera el museo y gestiona las reservas de visitas y talleres.",
+        "duration": "Reserva 40 a 60 minutos para las salas. Los talleres requieren tiempo aparte.",
+        "conditions": "Es una visita interior; pregunta en la recepción por el acceso a cada sala.",
+        "hours": "El operador publica de lunes a viernes de 9:30 a 17:00 y sábados de 9:30 a 16:00. Consulta los festivos con el museo.",
+        "fees": "La visita al museo es gratuita según el operador. Los talleres y compras se pagan por separado.",
+        "transport": "En Bocagrande busca Caribe Jewelry en la calle 5 #2-51 y usa el acceso anunciado para el museo.",
+        "history": "El museo presenta la tradición de la esmeralda colombiana y conecta el mineral con el trabajo de joyería.",
+        "architecture": "Compara las piezas de la sala de berilos con Petra, una matriz mineral de gran tamaño, y con la réplica de mina.",
+        "notice": "Pregunta por las reglas de fotografía y separa la visita gratuita de los talleres antes de reservar.",
+        "caption": "Fachada del Museo de la Esmeralda de Caribe Jewelry en Bocagrande.",
+        "route": [
+          "Llega a la sede de la calle 5.",
+          "Compara las muestras de berilo con la matriz Petra.",
+          "Termina junto a la réplica de mina y consulta por separado cualquier taller."
+        ],
+        "photo": [
+          "Fotografía la fachada desde la acera.",
+          "Pregunta si puedes fotografiar la matriz Petra antes de hacerlo."
+        ],
+        "stay": [
+          "Bocagrande permite combinar la visita con una caminata corta hacia el frente de playa."
+        ],
+        "advice": "Llega a la sede de la calle 5.",
+        "feature": "Compara las piezas de la sala de berilos con Petra, una matriz mineral de gran tamaño, y con la réplica de mina.",
+        "about": "La exposición permite pasar de las muestras de mineral a una recreación del entorno de extracción.",
+        "culture": "El museo presenta la tradición de la esmeralda colombiana y conecta el mineral con el trabajo de joyería.",
+        "experience": "Compara las muestras de berilo con la matriz Petra.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "El operador publica de lunes a viernes de 9:30 a 17:00 y sábados de 9:30 a 16:00. Consulta los festivos con el museo."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La visita al museo es gratuita según el operador. Los talleres y compras se pagan por separado."
+          ],
+          [
+            "¿Cómo llego?",
+            "En Bocagrande busca Caribe Jewelry en la calle 5 #2-51 y usa el acceso anunciado para el museo."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Compara las muestras de berilo con la matriz Petra."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Reserva 40 a 60 minutos para las salas. Los talleres requieren tiempo aparte."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Bocagrande Emerald Museum",
+        "subtitle": "Beryl specimens and a model mine at Caribe Jewelry’s museum",
+        "scene": "The exhibition leads from mineral specimens to a reconstruction of a mining environment.",
+        "manager": "Caribe Jewelry operates the museum and handles tour and workshop bookings.",
+        "duration": "Allow 40 to 60 minutes for the galleries. Set aside separate time for a workshop.",
+        "conditions": "This is an indoor visit. Ask reception about access to individual galleries.",
+        "hours": "The operator lists Monday to Friday 9:30 am to 5 pm and Saturday 9:30 am to 4 pm. Ask the museum about holidays.",
+        "fees": "The operator lists free museum admission. Workshops and purchases cost extra.",
+        "transport": "In Bocagrande, find Caribe Jewelry at Calle 5 #2-51 and follow signs for the museum.",
+        "history": "The museum introduces Colombia’s emerald tradition and connects the mineral to jewelry making.",
+        "architecture": "Compare the beryl specimens with Petra, a large mineral matrix, and with the model mine.",
+        "notice": "Ask about photography and check whether your booking is for the free visit or a separate workshop.",
+        "caption": "Front of the Caribe Jewelry Emerald Museum in Bocagrande.",
+        "route": [
+          "Go to the Calle 5 branch.",
+          "Compare the beryl samples with the Petra matrix.",
+          "Finish beside the model mine and inquire separately about workshops."
+        ],
+        "photo": [
+          "Photograph the frontage from the sidewalk.",
+          "Ask before photographing the Petra matrix."
+        ],
+        "stay": [
+          "Stay in Bocagrande to combine the museum with a short walk to the beach."
+        ],
+        "advice": "Go to the Calle 5 branch.",
+        "feature": "Compare the beryl specimens with Petra, a large mineral matrix, and with the model mine.",
+        "about": "The exhibition leads from mineral specimens to a reconstruction of a mining environment.",
+        "culture": "The museum introduces Colombia’s emerald tradition and connects the mineral to jewelry making.",
+        "experience": "Compare the beryl samples with the Petra matrix.",
+        "faq": [
+          [
+            "When should I go?",
+            "The operator lists Monday to Friday 9:30 am to 5 pm and Saturday 9:30 am to 4 pm. Ask the museum about holidays."
+          ],
+          [
+            "Is there an admission charge?",
+            "The operator lists free museum admission. Workshops and purchases cost extra."
+          ],
+          [
+            "How do I get there?",
+            "In Bocagrande, find Caribe Jewelry at Calle 5 #2-51 and follow signs for the museum."
+          ],
+          [
+            "What should I look for?",
+            "Compare the beryl samples with the Petra matrix."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 40 to 60 minutes for the galleries. Set aside separate time for a workshop."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "博卡格兰德祖母绿博物馆",
+        "subtitle": "在加勒比珠宝博物馆看绿柱石和矿井复原场景",
+        "scene": "展览从矿物样品一路讲到采矿环境的复原。",
+        "manager": "加勒比珠宝公司运营博物馆，负责参观和手作课程预约。",
+        "duration": "看展可留40至60分钟，手作课程另留时间。",
+        "conditions": "博物馆为室内场馆，各展厅通行条件可向前台查询。",
+        "hours": "馆方公布周一至周五9:30至17:00、周六9:30至16:00开放，节假日安排可向馆方查询。",
+        "fees": "馆方公布参观免费，课程和商品另付。",
+        "transport": "在博卡格兰德第5街2-51号找到加勒比珠宝门店，按博物馆指示进入。",
+        "history": "馆内介绍哥伦比亚祖母绿传统，并展示宝石原料和首饰加工的联系。",
+        "architecture": "对比绿柱石样本、大块佩特拉矿石和复原矿井。",
+        "notice": "提前问拍照规则，预约时看清免费参观和付费课程各自的选项。",
+        "caption": "博卡格兰德加勒比珠宝祖母绿博物馆正面。",
+        "route": [
+          "到第5街门店。",
+          "对比绿柱石样本和佩特拉矿石。",
+          "最后看复原矿井，想上手作课再另问安排。"
+        ],
+        "photo": [
+          "从人行道拍立面。",
+          "拍佩特拉矿石前先询问。"
+        ],
+        "stay": [
+          "住博卡格兰德，参观后可以步行去海滩。"
+        ],
+        "advice": "到第5街门店。",
+        "feature": "对比绿柱石样本、大块佩特拉矿石和复原矿井。",
+        "about": "展览从矿物样品一路讲到采矿环境的复原。",
+        "culture": "馆内介绍哥伦比亚祖母绿传统，并展示宝石原料和首饰加工的联系。",
+        "experience": "对比绿柱石样本和佩特拉矿石。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "馆方公布周一至周五9:30至17:00、周六9:30至16:00开放，节假日安排可向馆方查询。"
+          ],
+          [
+            "进去要付费吗？",
+            "馆方公布参观免费，课程和商品另付。"
+          ],
+          [
+            "怎样前往？",
+            "在博卡格兰德第5街2-51号找到加勒比珠宝门店，按博物馆指示进入。"
+          ],
+          [
+            "到了看什么？",
+            "对比绿柱石样本和佩特拉矿石。"
+          ],
+          [
+            "预留多久？",
+            "看展可留40至60分钟，手作课程另留时间。"
+          ]
+        ]
+      }
+    }
+  },
+  "callejon-angosto": {
+    "address": "Callejón Angosto, Getsemaní, Cartagena de Indias, Bolívar, Colombia",
+    "group": "promenade",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Callej%C3%B3n_Angosto%2C_Getseman%C3%AD%2C_Cartagena.jpg",
+    "image": "/port/callejon-angosto.webp",
+    "related": [
+      "plaza-santisima-trinidad",
+      "parque-del-centenario"
+    ],
+    "sources": [
+      "https://cartagena.gov.co/noticias/vida-barrio-getsemani-declarada-patrimonio-cultural-inmaterial-nacion",
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.6,
+      "count": 944,
+      "url": "https://wanderlog.com/es/place/details/483751/callej%C3%B3n-angosto",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Callejón Angosto",
+        "subtitle": "Un paso residencial estrecho en el corazón de Getsemaní",
+        "scene": "Entra despacio para ver los rótulos cerámicos y cómo las fachadas quedan enfrentadas a corta distancia.",
+        "manager": "El Distrito de Cartagena gestiona la vía pública. Los vecinos conservan el uso de sus puertas y fachadas residenciales.",
+        "duration": "Deja de 10 a 15 minutos para atravesar el tramo y ver los detalles.",
+        "conditions": "Es una calle angosta con poco espacio para detenerse en grupo.",
+        "hours": "Ve de día para ver los rótulos. El acceso puede cambiar durante celebraciones del barrio.",
+        "fees": "La calle es pública y se recorre a pie sin entrada.",
+        "transport": "Desde la Plaza de la Santísima Trinidad, busca Callejón Angosto en Getsemaní y entra por la boca señalizada.",
+        "history": "El callejón pertenece a Getsemaní, cuya vida barrial se reconoce como patrimonio cultural inmaterial.",
+        "architecture": "Los nombres en cerámica y las fachadas enfrentadas dan la escala de este paso.",
+        "notice": "Pide permiso antes de apuntar la cámara hacia personas o interiores.",
+        "caption": "Rótulo cerámico de Callejón Angosto en Getsemaní.",
+        "route": [
+          "Empieza en la Plaza de la Trinidad.",
+          "Cruza el callejón por el centro dejando libres las puertas.",
+          "Vuelve a la plaza por las calles del barrio."
+        ],
+        "photo": [
+          "Fotografía el rótulo desde un lado que permita pasar.",
+          "Busca una vista longitudinal sin pararte frente a un portal."
+        ],
+        "stay": [
+          "En Getsemaní, una habitación en una calle lateral permite volver a pie."
+        ],
+        "advice": "Empieza en la Plaza de la Trinidad.",
+        "feature": "Los nombres en cerámica y las fachadas enfrentadas dan la escala de este paso.",
+        "about": "Entra despacio para ver los rótulos cerámicos y cómo las fachadas quedan enfrentadas a corta distancia.",
+        "culture": "El callejón pertenece a Getsemaní, cuya vida barrial se reconoce como patrimonio cultural inmaterial.",
+        "experience": "Cruza el callejón por el centro dejando libres las puertas.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve de día para ver los rótulos. El acceso puede cambiar durante celebraciones del barrio."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La calle es pública y se recorre a pie sin entrada."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde la Plaza de la Santísima Trinidad, busca Callejón Angosto en Getsemaní y entra por la boca señalizada."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Cruza el callejón por el centro dejando libres las puertas."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja de 10 a 15 minutos para atravesar el tramo y ver los detalles."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Callejón Angosto",
+        "subtitle": "A narrow residential lane in the middle of Getsemaní",
+        "scene": "Walk slowly enough to see the ceramic street signs and how close the facing façades are.",
+        "manager": "The District of Cartagena oversees the public street. The residents use the doorways and façades of their homes.",
+        "duration": "Allow 10 to 15 minutes to walk along the lane and see its details.",
+        "conditions": "This is a narrow street with little room for a group to stop.",
+        "hours": "Visit in daylight to see the street signs. Access can change during neighborhood events.",
+        "fees": "The public lane is free to walk through.",
+        "transport": "From Plaza de la Santísima Trinidad, look up Callejón Angosto in Getsemaní and enter at the signed opening.",
+        "history": "The lane belongs to Getsemaní, whose neighborhood life is recognized as intangible cultural heritage.",
+        "architecture": "Ceramic signs and facing façades show the scale of the passage.",
+        "notice": "Ask before pointing a camera toward people or interiors.",
+        "caption": "Ceramic street sign for Callejón Angosto in Getsemaní.",
+        "route": [
+          "Start at Plaza de la Trinidad.",
+          "Walk through the center of the lane and keep doorways clear.",
+          "Return to the square along neighboring streets."
+        ],
+        "photo": [
+          "Photograph the sign from a spot that leaves room to walk past.",
+          "Frame the length of the street without standing in a doorway."
+        ],
+        "stay": [
+          "A side-street room in Getsemaní is within walking distance."
+        ],
+        "advice": "Start at Plaza de la Trinidad.",
+        "feature": "Ceramic signs and facing façades show the scale of the passage.",
+        "about": "Walk slowly enough to see the ceramic street signs and how close the facing façades are.",
+        "culture": "The lane belongs to Getsemaní, whose neighborhood life is recognized as intangible cultural heritage.",
+        "experience": "Walk through the center of the lane and keep doorways clear.",
+        "faq": [
+          [
+            "When should I go?",
+            "Visit in daylight to see the street signs. Access can change during neighborhood events."
+          ],
+          [
+            "Is there an admission charge?",
+            "The public lane is free to walk through."
+          ],
+          [
+            "How do I get there?",
+            "From Plaza de la Santísima Trinidad, look up Callejón Angosto in Getsemaní and enter at the signed opening."
+          ],
+          [
+            "What should I look for?",
+            "Walk through the center of the lane and keep doorways clear."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 10 to 15 minutes to walk along the lane and see its details."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "赫塞马尼窄巷",
+        "subtitle": "赫塞马尼街区里仍有人居住的狭窄街巷",
+        "scene": "慢慢走，留意陶瓷街牌以及相距不远的两排住宅立面。",
+        "manager": "卡塔赫纳市政府负责公共街道，沿街门面和出入口仍供居民使用。",
+        "duration": "走完这一段并看街牌可留10至15分钟。",
+        "conditions": "巷道窄，团队成群停下会占用通道。",
+        "hours": "白天便于看街牌。遇社区节庆，按当日通行安排走。",
+        "fees": "这是公共街巷，步行免费。",
+        "transport": "从圣三一广场出发，搜索赫塞马尼的窄巷，从有街牌的一端进入。",
+        "history": "窄巷属于赫塞马尼社区，该社区的街区生活获非物质文化遗产认定。",
+        "architecture": "陶瓷街牌和相对的住宅立面衬出通道的尺度。",
+        "notice": "拍居民或住宅内部前先征得同意。",
+        "caption": "赫塞马尼窄巷的陶瓷街牌。",
+        "route": [
+          "从圣三一广场出发。",
+          "沿巷道中间穿过，给出入口留空。",
+          "经社区街道回到广场。"
+        ],
+        "photo": [
+          "在不妨碍行人的一侧拍街牌。",
+          "纵向取景时避开门口。"
+        ],
+        "stay": [
+          "住赫塞马尼侧街，可步行来回。"
+        ],
+        "advice": "从圣三一广场出发。",
+        "feature": "陶瓷街牌和相对的住宅立面衬出通道的尺度。",
+        "about": "慢慢走，留意陶瓷街牌以及相距不远的两排住宅立面。",
+        "culture": "窄巷属于赫塞马尼社区，该社区的街区生活获非物质文化遗产认定。",
+        "experience": "沿巷道中间穿过，给出入口留空。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天便于看街牌。遇社区节庆，按当日通行安排走。"
+          ],
+          [
+            "进去要付费吗？",
+            "这是公共街巷，步行免费。"
+          ],
+          [
+            "怎样前往？",
+            "从圣三一广场出发，搜索赫塞马尼的窄巷，从有街牌的一端进入。"
+          ],
+          [
+            "到了看什么？",
+            "沿巷道中间穿过，给出入口留空。"
+          ],
+          [
+            "预留多久？",
+            "走完这一段并看街牌可留10至15分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "palacio-de-la-proclamacion": {
+    "address": "Palacio de la Proclamación, Plaza de la Proclamación, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "palace",
+    "authority": "Gobernación de Bolívar",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Colombia%2C_Cartagena%2C_Palacio_de_la_Proclamaci%C3%B3n.jpg",
+    "image": "/port/palacio-de-la-proclamacion.webp",
+    "related": [
+      "catedral-santa-catalina",
+      "parque-bolivar",
+      "palacio-inquisicion"
+    ],
+    "sources": [
+      "https://cartagenacomisionfilmica.com/es/locaciones/palacio-de-la-proclamacion-plaza-de-la-proclamacion",
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.8,
+      "count": 586,
+      "url": "https://evendo.com/locations/colombia/cartagena/landmark/palacio-de-la-proclamacion",
+      "checked": "2026-12-11",
+      "provider": "Google · Evendo"
+    },
+    "copy": {
+      "es": {
+        "title": "Palacio de la Proclamación",
+        "subtitle": "Un edificio de gobierno frente a la Catedral",
+        "scene": "La fachada del palacio se ve desde la Plaza de la Proclamación, a pocos pasos del Parque de Bolívar.",
+        "manager": "La Gobernación de Bolívar conserva un despacho en el palacio y gestiona el acceso a los espacios que utiliza.",
+        "duration": "Dedica de 10 a 20 minutos a la fachada y al entorno de la plaza.",
+        "conditions": "La observación exterior se hace desde el espacio público, con pasos estrechos cerca de la Catedral.",
+        "hours": "Ve de día para ver la fachada. Para una actividad interior, confirma el acceso con la Gobernación.",
+        "fees": "La vista exterior es gratuita. Las visitas a actividades interiores siguen el anuncio correspondiente.",
+        "transport": "Desde Parque de Bolívar, cruza hacia la plaza frente a la Catedral y localiza el palacio.",
+        "history": "El nombre recuerda la proclamación de la independencia de Cartagena en 1811, vinculada a este lugar.",
+        "architecture": "Mira la relación entre la fachada institucional y el volumen de la Catedral al otro lado del espacio público.",
+        "notice": "No bloquees la entrada del edificio cuando haya actividad administrativa.",
+        "caption": "Fachada del Palacio de la Proclamación en Cartagena.",
+        "route": [
+          "Llega desde Parque de Bolívar.",
+          "Compara la fachada del palacio con la escala de la Catedral.",
+          "Sigue hacia el Museo del Oro Zenú por la carrera 4."
+        ],
+        "photo": [
+          "Desde la plaza, aléjate lo suficiente para captar la fachada completa.",
+          "Prueba un encuadre lateral con parte del pavimento."
+        ],
+        "stay": [
+          "El Centro Histórico queda a corta distancia de los museos de la carrera 4."
+        ],
+        "advice": "Llega desde Parque de Bolívar.",
+        "feature": "Mira la relación entre la fachada institucional y el volumen de la Catedral al otro lado del espacio público.",
+        "about": "La fachada del palacio se ve desde la Plaza de la Proclamación, a pocos pasos del Parque de Bolívar.",
+        "culture": "El nombre recuerda la proclamación de la independencia de Cartagena en 1811, vinculada a este lugar.",
+        "experience": "Compara la fachada del palacio con la escala de la Catedral.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve de día para ver la fachada. Para una actividad interior, confirma el acceso con la Gobernación."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La vista exterior es gratuita. Las visitas a actividades interiores siguen el anuncio correspondiente."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde Parque de Bolívar, cruza hacia la plaza frente a la Catedral y localiza el palacio."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Compara la fachada del palacio con la escala de la Catedral."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Dedica de 10 a 20 minutos a la fachada y al entorno de la plaza."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Palace of the Proclamation",
+        "subtitle": "A government building facing Cartagena Cathedral",
+        "scene": "See the palace façade from Plaza de la Proclamación, a few steps from Parque de Bolívar.",
+        "manager": "The Bolívar departmental government maintains an office in the palace and manages access to the areas it uses.",
+        "duration": "Allow 10 to 20 minutes for its exterior and the surrounding square.",
+        "conditions": "You view the façade from public space, with narrow passages near the cathedral.",
+        "hours": "Go in daylight for the façade. For an indoor event, confirm access with the departmental government.",
+        "fees": "The exterior view is free. For an indoor event, consult the event announcement.",
+        "transport": "From Parque de Bolívar, cross toward the square in front of the cathedral and find the palace.",
+        "history": "The name recalls Cartagena’s 1811 declaration of independence, which is associated with this place.",
+        "architecture": "Compare the government façade with the cathedral’s mass across the shared public space.",
+        "notice": "Keep the entrance clear during government business.",
+        "caption": "Façade of the Palace of the Proclamation in Cartagena.",
+        "route": [
+          "Approach from Parque de Bolívar.",
+          "Compare the scale of the palace façade and cathedral.",
+          "Continue toward the Zenú Gold Museum along Carrera 4."
+        ],
+        "photo": [
+          "Step back into the square for a full façade view.",
+          "Try a side view with part of the paving in the frame."
+        ],
+        "stay": [
+          "Stay in the historic center to walk to the Carrera 4 museums."
+        ],
+        "advice": "Approach from Parque de Bolívar.",
+        "feature": "Compare the government façade with the cathedral’s mass across the shared public space.",
+        "about": "See the palace façade from Plaza de la Proclamación, a few steps from Parque de Bolívar.",
+        "culture": "The name recalls Cartagena’s 1811 declaration of independence, which is associated with this place.",
+        "experience": "Compare the scale of the palace façade and cathedral.",
+        "faq": [
+          [
+            "When should I go?",
+            "Go in daylight for the façade. For an indoor event, confirm access with the departmental government."
+          ],
+          [
+            "Is there an admission charge?",
+            "The exterior view is free. For an indoor event, consult the event announcement."
+          ],
+          [
+            "How do I get there?",
+            "From Parque de Bolívar, cross toward the square in front of the cathedral and find the palace."
+          ],
+          [
+            "What should I look for?",
+            "Compare the scale of the palace façade and cathedral."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 10 to 20 minutes for its exterior and the surrounding square."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "独立宣言宫",
+        "subtitle": "面向卡塔赫纳主教座堂的行政建筑",
+        "scene": "从玻利瓦尔公园走几步到宣言广场，就能看见宫殿立面。",
+        "manager": "玻利瓦尔省政府在宫内保留办公场所，并管理使用区域的出入。",
+        "duration": "看外观与广场环境可留10至20分钟。",
+        "conditions": "从公共空间观看建筑外观，主教座堂附近有较窄的通道。",
+        "hours": "白天便于看建筑。参加室内活动前，向省政府核对入场安排。",
+        "fees": "从广场看外观免费。室内活动以当次活动公告为准。",
+        "transport": "从玻利瓦尔公园走向主教座堂前的广场，在广场边找宣言宫。",
+        "history": "名称来自与此地有关的1811年卡塔赫纳独立宣言。",
+        "architecture": "在公共广场上比较行政建筑立面与另一侧的主教座堂体量。",
+        "notice": "有行政办公活动时，给建筑入口留出通道。",
+        "caption": "卡塔赫纳独立宣言宫的建筑立面。",
+        "route": [
+          "从玻利瓦尔公园走来。",
+          "比较宫殿立面与主教座堂的大小。",
+          "沿第四大道步行去泽努黄金博物馆。"
+        ],
+        "photo": [
+          "向广场空地退开，拍完整立面。",
+          "从侧面拍一张带石铺地的画面。"
+        ],
+        "stay": [
+          "住老城便于步行去第四大道的博物馆。"
+        ],
+        "advice": "从玻利瓦尔公园走来。",
+        "feature": "在公共广场上比较行政建筑立面与另一侧的主教座堂体量。",
+        "about": "从玻利瓦尔公园走几步到宣言广场，就能看见宫殿立面。",
+        "culture": "名称来自与此地有关的1811年卡塔赫纳独立宣言。",
+        "experience": "比较宫殿立面与主教座堂的大小。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天便于看建筑。参加室内活动前，向省政府核对入场安排。"
+          ],
+          [
+            "进去要付费吗？",
+            "从广场看外观免费。室内活动以当次活动公告为准。"
+          ],
+          [
+            "怎样前往？",
+            "从玻利瓦尔公园走向主教座堂前的广场，在广场边找宣言宫。"
+          ],
+          [
+            "到了看什么？",
+            "比较宫殿立面与主教座堂的大小。"
+          ],
+          [
+            "预留多久？",
+            "看外观与广场环境可留10至20分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "ermita-del-cabrero": {
+    "address": "Ermita del Cabrero – Iglesia de Nuestra Señora de las Mercedes, Carrera 2, El Cabrero, Cartagena de Indias, Bolívar, Colombia",
+    "group": "church",
+    "authority": "Arquidiócesis de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_El_Cabrero.JPG",
+    "image": "/port/ermita-del-cabrero.webp",
+    "related": [
+      "casa-museo-rafael-nunez",
+      "parque-apolo"
+    ],
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf",
+      "https://arquicartagena.org/"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.5,
+      "count": 245,
+      "url": "https://wanderlog.com/place/details/141746/ermita-del-cabrero-iglesia-nuestra-se%C3%B1ora-de-las-mercedes",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Ermita del Cabrero",
+        "subtitle": "Una capilla histórica frente al Parque Apolo",
+        "scene": "Desde el parque se reconoce la pequeña iglesia de Nuestra Señora de las Mercedes por su fachada y sus pináculos.",
+        "manager": "La ermita forma parte de la vida religiosa de la Arquidiócesis de Cartagena. Consulta allí la apertura del templo.",
+        "duration": "Deja 15 a 25 minutos para el exterior y añade tiempo si puedes entrar.",
+        "conditions": "La entrada tiene escalones y la visita interior depende del horario de culto.",
+        "hours": "La fachada se ve de día desde el Parque Apolo. Consulta el horario interior con el templo.",
+        "fees": "La vista desde el parque es gratuita. Para acceder al interior, sigue las indicaciones de la iglesia.",
+        "transport": "Desde Las Bóvedas camina hacia El Cabrero y localiza el Parque Apolo frente a la casa museo.",
+        "history": "Construida en 1885 por iniciativa de Soledad Román, la capilla alberga sus restos y los de Rafael Núñez.",
+        "architecture": "Mira los pináculos de la fachada y su contraste con el volumen bajo de la casa museo vecina.",
+        "notice": "Mantén silencio durante los actos religiosos y pregunta antes de fotografiar dentro.",
+        "caption": "Fachada de la Ermita del Cabrero, iglesia de Nuestra Señora de las Mercedes.",
+        "route": [
+          "Entra al Parque Apolo por el lado de El Cabrero.",
+          "Mira la fachada frontal y consulta si el templo está abierto.",
+          "Cruza hacia la Casa Museo Rafael Núñez para continuar."
+        ],
+        "photo": [
+          "Desde el parque, encuadra los pináculos completos.",
+          "Desplázate a un costado para mostrar los escalones y el frente."
+        ],
+        "stay": [
+          "El Cabrero y San Diego quedan a pie de la ermita."
+        ],
+        "advice": "Entra al Parque Apolo por el lado de El Cabrero.",
+        "feature": "Mira los pináculos de la fachada y su contraste con el volumen bajo de la casa museo vecina.",
+        "about": "Desde el parque se reconoce la pequeña iglesia de Nuestra Señora de las Mercedes por su fachada y sus pináculos.",
+        "culture": "Construida en 1885 por iniciativa de Soledad Román, la capilla alberga sus restos y los de Rafael Núñez.",
+        "experience": "Mira la fachada frontal y consulta si el templo está abierto.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "La fachada se ve de día desde el Parque Apolo. Consulta el horario interior con el templo."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La vista desde el parque es gratuita. Para acceder al interior, sigue las indicaciones de la iglesia."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde Las Bóvedas camina hacia El Cabrero y localiza el Parque Apolo frente a la casa museo."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Mira la fachada frontal y consulta si el templo está abierto."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja 15 a 25 minutos para el exterior y añade tiempo si puedes entrar."
+          ]
+        ]
+      },
+      "en": {
+        "title": "El Cabrero Chapel",
+        "subtitle": "A historic church facing Parque Apolo",
+        "scene": "From the park, look for the façade and pinnacles of the small Church of Our Lady of Mercy.",
+        "manager": "The chapel belongs to the religious life of the Archdiocese of Cartagena. Contact the church about interior access.",
+        "duration": "Allow 15 to 25 minutes for the exterior and more if you can go inside.",
+        "conditions": "There are steps at the entrance and interior visits depend on the worship schedule.",
+        "hours": "See the façade from Parque Apolo in daylight. Ask the church about indoor hours.",
+        "fees": "The park view is free. For the interior, follow the church’s instructions.",
+        "transport": "Walk from Las Bóvedas toward El Cabrero and locate Parque Apolo opposite the house museum.",
+        "history": "Built in 1885 at the initiative of Soledad Román, the chapel holds her remains and those of Rafael Núñez.",
+        "architecture": "Compare the façade pinnacles with the lower mass of the neighboring house museum.",
+        "notice": "Keep quiet during services and ask before photographing indoors.",
+        "caption": "Façade of El Cabrero Chapel, the Church of Our Lady of Mercy.",
+        "route": [
+          "Enter Parque Apolo from El Cabrero.",
+          "Look at the façade straight on and ask whether the chapel is open.",
+          "Cross toward the Rafael Núñez House Museum."
+        ],
+        "photo": [
+          "Frame the pinnacles from the park.",
+          "Shift to one side to include the steps and front wall."
+        ],
+        "stay": [
+          "El Cabrero and San Diego are within walking distance of the chapel."
+        ],
+        "advice": "Enter Parque Apolo from El Cabrero.",
+        "feature": "Compare the façade pinnacles with the lower mass of the neighboring house museum.",
+        "about": "From the park, look for the façade and pinnacles of the small Church of Our Lady of Mercy.",
+        "culture": "Built in 1885 at the initiative of Soledad Román, the chapel holds her remains and those of Rafael Núñez.",
+        "experience": "Look at the façade straight on and ask whether the chapel is open.",
+        "faq": [
+          [
+            "When should I go?",
+            "See the façade from Parque Apolo in daylight. Ask the church about indoor hours."
+          ],
+          [
+            "Is there an admission charge?",
+            "The park view is free. For the interior, follow the church’s instructions."
+          ],
+          [
+            "How do I get there?",
+            "Walk from Las Bóvedas toward El Cabrero and locate Parque Apolo opposite the house museum."
+          ],
+          [
+            "What should I look for?",
+            "Look at the façade straight on and ask whether the chapel is open."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 15 to 25 minutes for the exterior and more if you can go inside."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "卡布雷罗小教堂",
+        "subtitle": "阿波罗公园对面的历史礼拜堂",
+        "scene": "从公园看立面上的小尖塔，可辨认慈悲圣母小教堂。",
+        "manager": "小教堂属于卡塔赫纳总教区的宗教活动场所，入内参观可向教堂查询。",
+        "duration": "看外观可留15至25分钟，若可入内再另留时间。",
+        "conditions": "入口有台阶，室内参观需配合礼拜安排。",
+        "hours": "白天从阿波罗公园可以看外观。室内时段向教堂查询。",
+        "fees": "从公园看外观免费，入内按教堂指引办理。",
+        "transport": "从地牢拱廊朝卡布雷罗街区走，在故居博物馆对面找阿波罗公园。",
+        "history": "教堂于1885年由索莱达·罗曼倡建，内安葬着她和拉斐尔·努涅斯。",
+        "architecture": "比较教堂立面上的小尖塔与旁边较低的故居建筑。",
+        "notice": "举行礼拜时保持安静，室内拍照前先询问。",
+        "caption": "卡布雷罗小教堂暨慈悲圣母教堂的立面。",
+        "route": [
+          "从卡布雷罗街区一侧进阿波罗公园。",
+          "正面看立面，问清教堂是否开放。",
+          "到拉斐尔·努涅斯故居继续参观。"
+        ],
+        "photo": [
+          "从公园拍全立面的小尖塔。",
+          "站一侧把台阶与正面收入画面。"
+        ],
+        "stay": [
+          "住卡布雷罗或圣迭戈都可步行来教堂。"
+        ],
+        "advice": "从卡布雷罗街区一侧进阿波罗公园。",
+        "feature": "比较教堂立面上的小尖塔与旁边较低的故居建筑。",
+        "about": "从公园看立面上的小尖塔，可辨认慈悲圣母小教堂。",
+        "culture": "教堂于1885年由索莱达·罗曼倡建，内安葬着她和拉斐尔·努涅斯。",
+        "experience": "正面看立面，问清教堂是否开放。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天从阿波罗公园可以看外观。室内时段向教堂查询。"
+          ],
+          [
+            "进去要付费吗？",
+            "从公园看外观免费，入内按教堂指引办理。"
+          ],
+          [
+            "怎样前往？",
+            "从地牢拱廊朝卡布雷罗街区走，在故居博物馆对面找阿波罗公园。"
+          ],
+          [
+            "到了看什么？",
+            "正面看立面，问清教堂是否开放。"
+          ],
+          [
+            "预留多久？",
+            "看外观可留15至25分钟，若可入内再另留时间。"
+          ]
+        ]
+      }
+    }
+  },
+  "playa-bocagrande": {
+    "address": "Playa de Bocagrande, Carrera 1, Bocagrande, Cartagena de Indias, Bolívar, Colombia",
+    "group": "beach",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Playa_de_Bocagrande%2C_Cartagena%2C_Colombia.jpg",
+    "image": "/port/playa-bocagrande.webp",
+    "related": [
+      "museo-esmeralda-bocagrande",
+      "playa-castillogrande"
+    ],
+    "sources": [
+      "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2024-12/DECRETO%201811%20DE%202015.pdf",
+      "https://colombia.travel/es/cartagena"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.3,
+      "count": 8693,
+      "url": "https://wanderlog.com/es/place/details/483979/playa-de-bocagrande",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Playa de Bocagrande",
+        "subtitle": "Arena urbana frente a las torres de la Carrera 1",
+        "scene": "Aquí se pasa de la avenida al litoral abierto con pocos metros de separación entre la ciudad y el mar.",
+        "manager": "El Distrito de Cartagena administra el uso público de sus playas. Distriseguridad participa en la señalización de los balnearios.",
+        "duration": "Deja de 45 a 90 minutos para la arena y el paseo frente al mar.",
+        "conditions": "La playa es expuesta y la arena dificulta el paso con ruedas lejos de las rampas.",
+        "hours": "Ve de día y sigue la señalización y el horario que se anuncie en el acceso elegido.",
+        "fees": "El acceso a la playa pública es gratuito. Sillas, sombra y comidas se pagan por separado.",
+        "transport": "Desde el Centro, toma un taxi hacia la Carrera 1 de Bocagrande y señala un acceso a la playa.",
+        "history": "El crecimiento hotelero de Bocagrande convirtió esta costa en el frente de playa urbano más reconocible de Cartagena.",
+        "architecture": "Mira el contraste entre los edificios altos, los espigones y las franjas de arena.",
+        "notice": "Respeta las banderas y pregunta el precio completo antes de usar cualquier servicio.",
+        "caption": "Playa de Bocagrande y sus edificios frente al mar al atardecer.",
+        "route": [
+          "Entra por un acceso señalizado en la Carrera 1.",
+          "Camina un tramo de arena para ver los espigones y el perfil urbano.",
+          "Vuelve a la avenida para continuar por Bocagrande."
+        ],
+        "photo": [
+          "Enmarca los edificios con el mar al lado.",
+          "Al atardecer, prueba una toma desde la arena seca hacia la línea de costa."
+        ],
+        "stay": [
+          "Bocagrande es práctico para ir a pie a la playa. Para embarcar en La Bodeguita, reserva tiempo de traslado al Centro."
+        ],
+        "advice": "Entra por un acceso señalizado en la Carrera 1.",
+        "feature": "Mira el contraste entre los edificios altos, los espigones y las franjas de arena.",
+        "about": "Aquí se pasa de la avenida al litoral abierto con pocos metros de separación entre la ciudad y el mar.",
+        "culture": "El crecimiento hotelero de Bocagrande convirtió esta costa en el frente de playa urbano más reconocible de Cartagena.",
+        "experience": "Camina un tramo de arena para ver los espigones y el perfil urbano.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve de día y sigue la señalización y el horario que se anuncie en el acceso elegido."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "El acceso a la playa pública es gratuito. Sillas, sombra y comidas se pagan por separado."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde el Centro, toma un taxi hacia la Carrera 1 de Bocagrande y señala un acceso a la playa."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Camina un tramo de arena para ver los espigones y el perfil urbano."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja de 45 a 90 minutos para la arena y el paseo frente al mar."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Bocagrande Beach",
+        "subtitle": "An urban beach below the towers of Carrera 1",
+        "scene": "A few steps take you from the avenue to the city’s open sea frontage.",
+        "manager": "The District of Cartagena administers public beach use. Distriseguridad helps provide beach signage.",
+        "duration": "Allow 45 to 90 minutes for the sand and waterfront stroll.",
+        "conditions": "The beach is exposed. Away from ramps, sand makes travel with wheels harder.",
+        "hours": "Go in daylight and follow the signs and hours posted at the entry you choose.",
+        "fees": "Public beach access is free. Chairs, shade and food cost extra.",
+        "transport": "From the historic center, take a taxi toward Carrera 1 in Bocagrande and specify a beach entrance.",
+        "history": "Hotel development in Bocagrande made this coastline Cartagena’s most recognizable urban beachfront.",
+        "architecture": "Compare the tall buildings, breakwaters and strips of sand.",
+        "notice": "Follow flag instructions and ask the full price before using any beach service.",
+        "caption": "Bocagrande Beach and its towers along the waterfront at dusk.",
+        "route": [
+          "Enter through a marked access off Carrera 1.",
+          "Walk along the sand to see the breakwaters and skyline.",
+          "Return to the avenue to continue through Bocagrande."
+        ],
+        "photo": [
+          "Frame the towers with the sea to one side.",
+          "At dusk, shoot from dry sand along the shoreline."
+        ],
+        "stay": [
+          "Bocagrande makes the beach walkable. Allow travel time to the historic center for a boat from La Bodeguita."
+        ],
+        "advice": "Enter through a marked access off Carrera 1.",
+        "feature": "Compare the tall buildings, breakwaters and strips of sand.",
+        "about": "A few steps take you from the avenue to the city’s open sea frontage.",
+        "culture": "Hotel development in Bocagrande made this coastline Cartagena’s most recognizable urban beachfront.",
+        "experience": "Walk along the sand to see the breakwaters and skyline.",
+        "faq": [
+          [
+            "When should I go?",
+            "Go in daylight and follow the signs and hours posted at the entry you choose."
+          ],
+          [
+            "Is there an admission charge?",
+            "Public beach access is free. Chairs, shade and food cost extra."
+          ],
+          [
+            "How do I get there?",
+            "From the historic center, take a taxi toward Carrera 1 in Bocagrande and specify a beach entrance."
+          ],
+          [
+            "What should I look for?",
+            "Walk along the sand to see the breakwaters and skyline."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 45 to 90 minutes for the sand and waterfront stroll."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "博卡格兰德海滩",
+        "subtitle": "第一大道高楼前的城市沙滩",
+        "scene": "从大道走几步就到开阔的海岸，城市和海面近在一处。",
+        "manager": "卡塔赫纳市政府管理公共海滩使用，市安全机构参与海滩标识设置。",
+        "duration": "玩沙和沿海走一段可留45至90分钟。",
+        "conditions": "沙滩无遮蔽，远离坡道的沙面不便推车。",
+        "hours": "白天前往，按所选入口的标识和开放时段活动。",
+        "fees": "公共沙滩免费，座椅、遮阳设施和餐饮另付。",
+        "transport": "从老城打车去博卡格兰德第一大道，告诉司机所选海滩入口。",
+        "history": "随着博卡格兰德酒店业发展，这里成为卡塔赫纳辨识度较高的城市海岸。",
+        "architecture": "对比高楼、防波堤和沙带的尺度。",
+        "notice": "遵守海滩旗帜指示，使用服务前问清总价。",
+        "caption": "傍晚的博卡格兰德沙滩和沿海高楼。",
+        "route": [
+          "从第一大道有标识的入口进入。",
+          "沿沙滩走一段，看防波堤和城市天际线。",
+          "回大道后继续游览博卡格兰德。"
+        ],
+        "photo": [
+          "把海面放在高楼画面的一侧。",
+          "傍晚从干沙面沿海岸线取景。"
+        ],
+        "stay": [
+          "住博卡格兰德可步行到海滩。从博德吉塔出海时另留去老城的车程。"
+        ],
+        "advice": "从第一大道有标识的入口进入。",
+        "feature": "对比高楼、防波堤和沙带的尺度。",
+        "about": "从大道走几步就到开阔的海岸，城市和海面近在一处。",
+        "culture": "随着博卡格兰德酒店业发展，这里成为卡塔赫纳辨识度较高的城市海岸。",
+        "experience": "沿沙滩走一段，看防波堤和城市天际线。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天前往，按所选入口的标识和开放时段活动。"
+          ],
+          [
+            "进去要付费吗？",
+            "公共沙滩免费，座椅、遮阳设施和餐饮另付。"
+          ],
+          [
+            "怎样前往？",
+            "从老城打车去博卡格兰德第一大道，告诉司机所选海滩入口。"
+          ],
+          [
+            "到了看什么？",
+            "沿沙滩走一段，看防波堤和城市天际线。"
+          ],
+          [
+            "预留多久？",
+            "玩沙和沿海走一段可留45至90分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "playa-castillogrande": {
+    "address": "Playas Castillo Grande, Barrio Castillogrande, Cartagena de Indias, Bolívar, Colombia",
+    "group": "beach",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:La_familia_reunida_en_una_hermosa_playa_en_Cartagena.JPG",
+    "image": "/port/playa-castillogrande.webp",
+    "related": [
+      "playa-bocagrande",
+      "museo-esmeralda-bocagrande"
+    ],
+    "sources": [
+      "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2024-12/DECRETO%201811%20DE%202015.pdf",
+      "https://colombia.travel/es/cartagena"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.5,
+      "count": 17,
+      "url": "https://wanderlog.com/place/details/7773833/playas-castillo-grande",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Playa de Castillogrande",
+        "subtitle": "Un tramo de arena en el extremo de la península urbana",
+        "scene": "Continúa más allá de Bocagrande hasta el barrio Castillogrande para un paseo distinto por la costa.",
+        "manager": "El Distrito de Cartagena regula el uso de esta playa urbana y coordina la señalización del litoral público.",
+        "duration": "Deja entre 40 y 75 minutos para caminar por la orilla.",
+        "conditions": "Hay arena suelta y poca sombra natural en parte del frente de playa.",
+        "hours": "Ve de día y usa el acceso y las zonas habilitadas que señale la autoridad de playa.",
+        "fees": "La playa pública es gratuita. Pide por separado el precio de alquileres y otros servicios.",
+        "transport": "En taxi, da el nombre del barrio Castillogrande y pide el acceso a Playas Castillo Grande, no la playa de Bocagrande.",
+        "history": "El litoral de Castillogrande forma parte del extremo residencial de la península al sur del Centro Histórico.",
+        "architecture": "El ritmo de las casas y edificios del barrio se aprecia desde la orilla y cambia respecto al frente de torres de Bocagrande.",
+        "notice": "Mantente en zonas de baño señalizadas y aléjate de las maniobras de embarcaciones.",
+        "caption": "Visitantes en la playa de Castillogrande, Cartagena.",
+        "route": [
+          "Llega por un acceso público de Castillogrande.",
+          "Camina por la arena seca para observar el perfil de la península.",
+          "Regresa al acceso de llegada para encontrarte con tu transporte."
+        ],
+        "photo": [
+          "Busca un plano amplio de la orilla desde arena firme.",
+          "Encuadra el mar evitando fotografiar a bañistas de frente."
+        ],
+        "stay": [
+          "Castillogrande o Bocagrande permiten regresar a pie si te alojas en la península."
+        ],
+        "advice": "Llega por un acceso público de Castillogrande.",
+        "feature": "El ritmo de las casas y edificios del barrio se aprecia desde la orilla y cambia respecto al frente de torres de Bocagrande.",
+        "about": "Continúa más allá de Bocagrande hasta el barrio Castillogrande para un paseo distinto por la costa.",
+        "culture": "El litoral de Castillogrande forma parte del extremo residencial de la península al sur del Centro Histórico.",
+        "experience": "Camina por la arena seca para observar el perfil de la península.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve de día y usa el acceso y las zonas habilitadas que señale la autoridad de playa."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La playa pública es gratuita. Pide por separado el precio de alquileres y otros servicios."
+          ],
+          [
+            "¿Cómo llego?",
+            "En taxi, da el nombre del barrio Castillogrande y pide el acceso a Playas Castillo Grande, no la playa de Bocagrande."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Camina por la arena seca para observar el perfil de la península."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja entre 40 y 75 minutos para caminar por la orilla."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Castillogrande Beach",
+        "subtitle": "A stretch of sand near the end of the urban peninsula",
+        "scene": "Continue beyond Bocagrande to the Castillogrande neighborhood for a different section of coast.",
+        "manager": "The District of Cartagena regulates use of this urban beach and coordinates signs on the public shoreline.",
+        "duration": "Allow 40 to 75 minutes for a shoreline walk.",
+        "conditions": "There is loose sand and part of the waterfront has little natural shade.",
+        "hours": "Visit in daylight and follow the beach authority’s signs for entrances and open areas.",
+        "fees": "Public beach access is free. Ask separately about rental and service prices.",
+        "transport": "In a taxi, specify the Castillogrande neighborhood and Playas Castillo Grande to reach the right beach.",
+        "history": "Castillogrande occupies the residential end of the peninsula south of the historic center.",
+        "architecture": "From the water’s edge, compare the neighborhood’s houses and buildings with the tower-lined Bocagrande waterfront.",
+        "notice": "Stay in marked swimming areas and clear of maneuvering boats.",
+        "caption": "Visitors on Castillogrande Beach in Cartagena.",
+        "route": [
+          "Arrive through a public access in Castillogrande.",
+          "Walk along dry sand to see the shape of the peninsula.",
+          "Return to your arrival point to meet your ride."
+        ],
+        "photo": [
+          "Take a wide shoreline photo from firm sand.",
+          "Frame the water without pointing your camera directly at beachgoers."
+        ],
+        "stay": [
+          "Stay in Castillogrande or Bocagrande to walk back within the peninsula."
+        ],
+        "advice": "Arrive through a public access in Castillogrande.",
+        "feature": "From the water’s edge, compare the neighborhood’s houses and buildings with the tower-lined Bocagrande waterfront.",
+        "about": "Continue beyond Bocagrande to the Castillogrande neighborhood for a different section of coast.",
+        "culture": "Castillogrande occupies the residential end of the peninsula south of the historic center.",
+        "experience": "Walk along dry sand to see the shape of the peninsula.",
+        "faq": [
+          [
+            "When should I go?",
+            "Visit in daylight and follow the beach authority’s signs for entrances and open areas."
+          ],
+          [
+            "Is there an admission charge?",
+            "Public beach access is free. Ask separately about rental and service prices."
+          ],
+          [
+            "How do I get there?",
+            "In a taxi, specify the Castillogrande neighborhood and Playas Castillo Grande to reach the right beach."
+          ],
+          [
+            "What should I look for?",
+            "Walk along dry sand to see the shape of the peninsula."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 40 to 75 minutes for a shoreline walk."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "卡斯蒂略格兰德海滩",
+        "subtitle": "城市半岛末端的一段沙岸",
+        "scene": "从博卡格兰德继续向半岛末端走，可在卡斯蒂略格兰德住宅区换一段海岸散步。",
+        "manager": "卡塔赫纳市政府管理这段城市海滩的公共使用，并协调海岸通行标识。",
+        "duration": "沿海岸散步可留40至75分钟。",
+        "conditions": "沙面松软，部分海岸缺少天然遮荫。",
+        "hours": "白天前往，按沙滩管理方标识走公共入口和开放区域。",
+        "fees": "公共沙滩免费，租用设备或使用其他服务时单独问价。",
+        "transport": "打车时说清楚去卡斯蒂略格兰德街区的海滩入口，与博卡格兰德海滩区分。",
+        "history": "卡斯蒂略格兰德位于老城以南的半岛住宅区末端。",
+        "architecture": "从岸边可比较这里的住宅和博卡格兰德沿海一排高楼的布局。",
+        "notice": "在有明确标识的区域游泳，远离船只活动区。",
+        "caption": "卡塔赫纳卡斯蒂略格兰德海滩上的游客。",
+        "route": [
+          "从街区公共入口抵达。",
+          "沿干沙带走，看看半岛海岸线的形状。",
+          "回到来时的入口与司机会合。"
+        ],
+        "photo": [
+          "从较实的沙面拍一张海岸全景。",
+          "拍海面时避开对着其他游客取景。"
+        ],
+        "stay": [
+          "住卡斯蒂略格兰德或博卡格兰德，便于在半岛内步行返回。"
+        ],
+        "advice": "从街区公共入口抵达。",
+        "feature": "从岸边可比较这里的住宅和博卡格兰德沿海一排高楼的布局。",
+        "about": "从博卡格兰德继续向半岛末端走，可在卡斯蒂略格兰德住宅区换一段海岸散步。",
+        "culture": "卡斯蒂略格兰德位于老城以南的半岛住宅区末端。",
+        "experience": "沿干沙带走，看看半岛海岸线的形状。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天前往，按沙滩管理方标识走公共入口和开放区域。"
+          ],
+          [
+            "进去要付费吗？",
+            "公共沙滩免费，租用设备或使用其他服务时单独问价。"
+          ],
+          [
+            "怎样前往？",
+            "打车时说清楚去卡斯蒂略格兰德街区的海滩入口，与博卡格兰德海滩区分。"
+          ],
+          [
+            "到了看什么？",
+            "沿干沙带走，看看半岛海岸线的形状。"
+          ],
+          [
+            "预留多久？",
+            "沿海岸散步可留40至75分钟。"
+          ]
+        ]
+      }
+    }
+  },
+  "playa-la-boquilla": {
+    "address": "Playas de La Boquilla, Corregimiento de La Boquilla, Cartagena de Indias, Bolívar, Colombia",
+    "group": "beach",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Playa_La_Boquilla%2C_Cartagena.jpg",
+    "image": "/port/playa-la-boquilla.webp",
+    "related": [
+      "playa-bocagrande",
+      "playa-castillogrande"
+    ],
+    "sources": [
+      "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2024-12/DECRETO%201811%20DE%202015.pdf",
+      "https://www.cartagena.gov.co/noticias/comunicado-a-opinion-publica-sobre-fiestas-realizadas-playas-boquilla-1242"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 3.0,
+      "count": 97,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g13115315-d10393374-Reviews-Playas_de_la_Boquilla-La_Boquilla_Cartagena_District_Bolivar_Department.html",
+      "checked": "2026-12-11",
+      "provider": "Tripadvisor"
+    },
+    "copy": {
+      "es": {
+        "title": "Playas de La Boquilla",
+        "subtitle": "Arena oscura y un pueblo costero al norte de Cartagena",
+        "scene": "El litoral se abre junto al corregimiento de La Boquilla, con entradas y sectores de playa diferenciados.",
+        "manager": "El Distrito administra las playas. Su organismo Distriseguridad gestiona el sector identificado como Playa Azul según la Alcaldía.",
+        "duration": "Deja una a dos horas para el paseo y añade tiempo si almuerzas en la zona.",
+        "conditions": "La arena está expuesta a brisa y sol. Algunas entradas pasan por calles del corregimiento.",
+        "hours": "Ve de día y revisa las reglas y la señalización del sector por el que vas a entrar.",
+        "fees": "El acceso a playa pública es gratuito. Consulta los precios de sombra, comida o excursiones por separado.",
+        "transport": "Pide un taxi hacia el corregimiento de La Boquilla y acuerda el punto de recogida en la misma entrada.",
+        "history": "La Boquilla es un poblado pesquero costero. El litoral urbano de Cartagena se prolonga hacia el norte hasta este entorno.",
+        "architecture": "Mira la diferencia entre el frente de arena abierta y los accesos de las calles del pueblo.",
+        "notice": "Sigue los avisos de oleaje y acuerda las tarifas antes de usar servicios.",
+        "caption": "Arena y frente costero de La Boquilla, Cartagena.",
+        "route": [
+          "Entra por un acceso público del corregimiento.",
+          "Camina junto al litoral manteniéndote en el sector habilitado.",
+          "Vuelve por el acceso acordado para encontrar el transporte."
+        ],
+        "photo": [
+          "Desde arena seca, encuadra la playa en dirección al poblado.",
+          "Usa una toma amplia para mostrar la transición entre arena y mar."
+        ],
+        "stay": [
+          "La zona norte facilita el acceso. Desde el Centro Histórico, acuerda el regreso antes de quedarte en la playa."
+        ],
+        "advice": "Entra por un acceso público del corregimiento.",
+        "feature": "Mira la diferencia entre el frente de arena abierta y los accesos de las calles del pueblo.",
+        "about": "El litoral se abre junto al corregimiento de La Boquilla, con entradas y sectores de playa diferenciados.",
+        "culture": "La Boquilla es un poblado pesquero costero. El litoral urbano de Cartagena se prolonga hacia el norte hasta este entorno.",
+        "experience": "Camina junto al litoral manteniéndote en el sector habilitado.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve de día y revisa las reglas y la señalización del sector por el que vas a entrar."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "El acceso a playa pública es gratuito. Consulta los precios de sombra, comida o excursiones por separado."
+          ],
+          [
+            "¿Cómo llego?",
+            "Pide un taxi hacia el corregimiento de La Boquilla y acuerda el punto de recogida en la misma entrada."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Camina junto al litoral manteniéndote en el sector habilitado."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja una a dos horas para el paseo y añade tiempo si almuerzas en la zona."
+          ]
+        ]
+      },
+      "en": {
+        "title": "La Boquilla Beaches",
+        "subtitle": "Dark sand beside a coastal village north of Cartagena",
+        "scene": "The coast opens alongside La Boquilla, with different entrances serving different beach sections.",
+        "manager": "The District administers the beaches. The city identifies Distriseguridad as the manager of the Playa Azul section.",
+        "duration": "Allow one to two hours for a beach walk, plus time if you eat locally.",
+        "conditions": "The beach is exposed to the breeze and sun. Some entrances are reached through village streets.",
+        "hours": "Go in daylight and check the rules and signs where you enter.",
+        "fees": "Public beach entry is free. Ask separate prices for shade, food or excursions.",
+        "transport": "Ask a driver for La Boquilla village and agree on pickup at the same entrance.",
+        "history": "La Boquilla is a coastal fishing settlement where Cartagena’s urban shoreline gives way to the northern villages.",
+        "architecture": "Compare the wide-open sand with the narrower entrances off the village streets.",
+        "notice": "Follow surf notices and agree on prices before using any service.",
+        "caption": "Sand and waterfront at La Boquilla, Cartagena.",
+        "route": [
+          "Enter from a public village access.",
+          "Walk along the coast within an open beach section.",
+          "Return at the agreed entrance to meet your ride."
+        ],
+        "photo": [
+          "Frame the beach toward the settlement from dry sand.",
+          "Use a wide view to show the meeting of sand and sea."
+        ],
+        "stay": [
+          "The northern district makes access easier. From the historic center, arrange your return before settling in at the beach."
+        ],
+        "advice": "Enter from a public village access.",
+        "feature": "Compare the wide-open sand with the narrower entrances off the village streets.",
+        "about": "The coast opens alongside La Boquilla, with different entrances serving different beach sections.",
+        "culture": "La Boquilla is a coastal fishing settlement where Cartagena’s urban shoreline gives way to the northern villages.",
+        "experience": "Walk along the coast within an open beach section.",
+        "faq": [
+          [
+            "When should I go?",
+            "Go in daylight and check the rules and signs where you enter."
+          ],
+          [
+            "Is there an admission charge?",
+            "Public beach entry is free. Ask separate prices for shade, food or excursions."
+          ],
+          [
+            "How do I get there?",
+            "Ask a driver for La Boquilla village and agree on pickup at the same entrance."
+          ],
+          [
+            "What should I look for?",
+            "Walk along the coast within an open beach section."
+          ],
+          [
+            "How long should I allow?",
+            "Allow one to two hours for a beach walk, plus time if you eat locally."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "拉博基亚海滩",
+        "subtitle": "卡塔赫纳北部渔村旁的深色沙岸",
+        "scene": "拉博基亚村旁有一段开阔海岸，不同入口通向不同沙滩区。",
+        "manager": "卡塔赫纳市政府负责公共海滩管理，其中蓝色海滩区据市府公告由市安全机构管理。",
+        "duration": "散步可留一至两小时，准备就餐可另加时间。",
+        "conditions": "海滩日晒和海风明显，部分入口要从村内街道走进去。",
+        "hours": "白天前往，查看所选入口的标志和该段海滩规定。",
+        "fees": "公共海滩免费，遮阳设施、餐饮和游览活动各自问价。",
+        "transport": "请司机开往拉博基亚村，并提前约好回程从同一入口接车。",
+        "history": "拉博基亚是沿海渔村，也处在卡塔赫纳城市岸线向北部村落延伸的位置。",
+        "architecture": "看开阔沙面与村内较窄的进出街道如何衔接。",
+        "notice": "留意海浪告示，使用服务前约定价格。",
+        "caption": "卡塔赫纳拉博基亚村旁的沙滩与海岸。",
+        "route": [
+          "从村内公共入口进入。",
+          "沿海岸在开放区域内走一段。",
+          "返回约好的入口上车。"
+        ],
+        "photo": [
+          "站干沙处朝村落方向拍海滩。",
+          "用宽画幅展现沙岸与海面的交界。"
+        ],
+        "stay": [
+          "住北部沿海区域较便于往返。从老城来时，可先约好返程再去海边停留。"
+        ],
+        "advice": "从村内公共入口进入。",
+        "feature": "看开阔沙面与村内较窄的进出街道如何衔接。",
+        "about": "拉博基亚村旁有一段开阔海岸，不同入口通向不同沙滩区。",
+        "culture": "拉博基亚是沿海渔村，也处在卡塔赫纳城市岸线向北部村落延伸的位置。",
+        "experience": "沿海岸在开放区域内走一段。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天前往，查看所选入口的标志和该段海滩规定。"
+          ],
+          [
+            "进去要付费吗？",
+            "公共海滩免费，遮阳设施、餐饮和游览活动各自问价。"
+          ],
+          [
+            "怎样前往？",
+            "请司机开往拉博基亚村，并提前约好回程从同一入口接车。"
+          ],
+          [
+            "到了看什么？",
+            "沿海岸在开放区域内走一段。"
+          ],
+          [
+            "预留多久？",
+            "散步可留一至两小时，准备就餐可另加时间。"
+          ]
+        ]
+      }
+    }
+  },
+  "convento-santa-clara": {
+    "address": "Antiguo Convento de Santa Clara – Sofitel Legend Santa Clara, Calle del Torno 39-29, San Diego, Cartagena de Indias, Bolívar, Colombia",
+    "group": "convent",
+    "authority": "Sofitel Legend Santa Clara Cartagena",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vista_diagonal_de_la_Iglesia_y_Convento_de_Santa_Clara._Cartagena_de_Indias.JPG",
+    "image": "/port/convento-santa-clara.webp",
+    "related": [
+      "plaza-san-diego",
+      "santa-clara",
+      "las-bovedas"
+    ],
+    "sources": [
+      "https://sofitel.accor.com/en/hotels/1871.html",
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.8,
+      "count": 4991,
+      "url": "https://www.google.com/travel/hotels/entity/ChcI0oWY6cnl4cMxGgsvZy8xdnh6YnBjehAB",
+      "checked": "2026-12-11",
+      "provider": "Google"
+    },
+    "copy": {
+      "es": {
+        "title": "Antiguo Convento de Santa Clara",
+        "subtitle": "Un convento transformado en hotel junto a la Plaza de San Diego",
+        "scene": "La vista desde la plaza permite reconocer el antiguo volumen conventual dentro del barrio amurallado.",
+        "manager": "Sofitel Legend Santa Clara Cartagena opera el hotel y gestiona el acceso a sus instalaciones.",
+        "duration": "Dedica 10 a 20 minutos al exterior; para entrar, organiza una reserva o consulta con el hotel.",
+        "conditions": "La fachada se ve desde calles públicas. El interior pertenece a un establecimiento hotelero en funcionamiento.",
+        "hours": "Ve de día para ver el exterior. Consulta las condiciones de acceso del hotel antes de planear una visita interior.",
+        "fees": "La vista exterior es gratuita. Alojamiento, restauración y actividades reservadas tienen precios propios.",
+        "transport": "Desde Las Bóvedas, anda hasta la Plaza de San Diego y busca el edificio de Santa Clara en la calle del Torno.",
+        "history": "El hotel ocupa un antiguo convento del siglo XVII adaptado a un uso hotelero contemporáneo.",
+        "architecture": "Compara el amplio volumen de los muros del convento con los balcones de las casas vecinas.",
+        "notice": "La puntuación de la ficha corresponde al hotel que ocupa el edificio. Respeta la privacidad de sus huéspedes.",
+        "caption": "Fachada de la iglesia y antiguo convento de Santa Clara desde la calle.",
+        "route": [
+          "Llega a la Plaza de San Diego.",
+          "Rodea la parte visible desde la calle para observar sus muros y fachadas.",
+          "Continúa hacia Las Bóvedas o entra si tienes una reserva."
+        ],
+        "photo": [
+          "Desde una esquina de la plaza, encuadra el volumen conventual.",
+          "Usa un ángulo lateral para distinguir la fachada y el muro."
+        ],
+        "stay": [
+          "El hotel ocupa el propio edificio. Hay más alojamientos en las calles cercanas de San Diego."
+        ],
+        "advice": "Llega a la Plaza de San Diego.",
+        "feature": "Compara el amplio volumen de los muros del convento con los balcones de las casas vecinas.",
+        "about": "La vista desde la plaza permite reconocer el antiguo volumen conventual dentro del barrio amurallado.",
+        "culture": "El hotel ocupa un antiguo convento del siglo XVII adaptado a un uso hotelero contemporáneo.",
+        "experience": "Rodea la parte visible desde la calle para observar sus muros y fachadas.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve de día para ver el exterior. Consulta las condiciones de acceso del hotel antes de planear una visita interior."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La vista exterior es gratuita. Alojamiento, restauración y actividades reservadas tienen precios propios."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde Las Bóvedas, anda hasta la Plaza de San Diego y busca el edificio de Santa Clara en la calle del Torno."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Rodea la parte visible desde la calle para observar sus muros y fachadas."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Dedica 10 a 20 minutos al exterior; para entrar, organiza una reserva o consulta con el hotel."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Former Santa Clara Convent",
+        "subtitle": "A converted convent beside Plaza de San Diego",
+        "scene": "From the square, you can recognize the footprint of the old convent in the walled neighborhood.",
+        "manager": "Sofitel Legend Santa Clara Cartagena operates the hotel and manages entry to its facilities.",
+        "duration": "Allow 10 to 20 minutes for the exterior. To enter, make a reservation or contact the hotel.",
+        "conditions": "The frontage is visible from public streets. The interior is a working hotel.",
+        "hours": "See the exterior in daylight. Ask the hotel about access before planning an interior visit.",
+        "fees": "The exterior view is free. Accommodation, dining and booked activities have their own prices.",
+        "transport": "From Las Bóvedas, walk to Plaza de San Diego and look for the Santa Clara building on Calle del Torno.",
+        "history": "The hotel occupies a former 17th-century convent adapted for contemporary hotel use.",
+        "architecture": "Compare the scale of the convent walls with the balconies of neighboring houses.",
+        "notice": "The rating refers to the hotel that occupies the building. Respect guests’ privacy.",
+        "caption": "Street view of the church and former convent of Santa Clara.",
+        "route": [
+          "Arrive in Plaza de San Diego.",
+          "Walk around the parts visible from the street and look at the walls and façades.",
+          "Continue toward Las Bóvedas or enter with your reservation."
+        ],
+        "photo": [
+          "Use a corner of the square to frame the former convent.",
+          "Try a side angle to distinguish the front from the long wall."
+        ],
+        "stay": [
+          "The hotel occupies the historic building itself. Other accommodation is also available in nearby San Diego streets."
+        ],
+        "advice": "Arrive in Plaza de San Diego.",
+        "feature": "Compare the scale of the convent walls with the balconies of neighboring houses.",
+        "about": "From the square, you can recognize the footprint of the old convent in the walled neighborhood.",
+        "culture": "The hotel occupies a former 17th-century convent adapted for contemporary hotel use.",
+        "experience": "Walk around the parts visible from the street and look at the walls and façades.",
+        "faq": [
+          [
+            "When should I go?",
+            "See the exterior in daylight. Ask the hotel about access before planning an interior visit."
+          ],
+          [
+            "Is there an admission charge?",
+            "The exterior view is free. Accommodation, dining and booked activities have their own prices."
+          ],
+          [
+            "How do I get there?",
+            "From Las Bóvedas, walk to Plaza de San Diego and look for the Santa Clara building on Calle del Torno."
+          ],
+          [
+            "What should I look for?",
+            "Walk around the parts visible from the street and look at the walls and façades."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 10 to 20 minutes for the exterior. To enter, make a reservation or contact the hotel."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "圣克拉拉旧修道院",
+        "subtitle": "圣迭戈广场旁改作酒店的历史建筑",
+        "scene": "从广场可以辨认城墙内这座旧修道院的轮廓。",
+        "manager": "索菲特传奇圣克拉拉酒店负责经营和管理内部设施的出入。",
+        "duration": "看外观可留10至20分钟。如想入内，先向酒店查询或预约。",
+        "conditions": "公共街道可看外观，室内是仍在经营的酒店。",
+        "hours": "白天可看建筑外观，计划入内前先查酒店的访问安排。",
+        "fees": "外观免费观赏，住宿、餐饮及预约活动分别收费。",
+        "transport": "从地牢拱廊步行至圣迭戈广场，在托尔诺街找圣克拉拉建筑。",
+        "history": "酒店使用一座17世纪的旧修道院，是历史建筑改作当代住宿的例子。",
+        "architecture": "比较修道院高而宽的墙体与附近民居小阳台的比例。",
+        "notice": "页面评分来自目前经营这栋建筑的酒店，参观时请尊重住客隐私。",
+        "caption": "从街上拍摄的圣克拉拉教堂与旧修道院。",
+        "route": [
+          "到达圣迭戈广场。",
+          "沿公共街道绕一段，看看正面和高墙。",
+          "继续走向地牢拱廊，已有预约可按酒店安排进入。"
+        ],
+        "photo": [
+          "从广场角落拍建筑整体。",
+          "侧拍区分入口立面和长墙。"
+        ],
+        "stay": [
+          "可入住建筑内的酒店，也可在圣迭戈邻街找住宿。"
+        ],
+        "advice": "到达圣迭戈广场。",
+        "feature": "比较修道院高而宽的墙体与附近民居小阳台的比例。",
+        "about": "从广场可以辨认城墙内这座旧修道院的轮廓。",
+        "culture": "酒店使用一座17世纪的旧修道院，是历史建筑改作当代住宿的例子。",
+        "experience": "沿公共街道绕一段，看看正面和高墙。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "白天可看建筑外观，计划入内前先查酒店的访问安排。"
+          ],
+          [
+            "进去要付费吗？",
+            "外观免费观赏，住宿、餐饮及预约活动分别收费。"
+          ],
+          [
+            "怎样前往？",
+            "从地牢拱廊步行至圣迭戈广场，在托尔诺街找圣克拉拉建筑。"
+          ],
+          [
+            "到了看什么？",
+            "沿公共街道绕一段，看看正面和高墙。"
+          ],
+          [
+            "预留多久？",
+            "看外观可留10至20分钟。如想入内，先向酒店查询或预约。"
+          ]
+        ]
+      }
+    }
+  },
+  "mercado-de-bazurto": {
+    "address": "Mercado de Bazurto, Avenida Pedro de Heredia, sector Bazurto, Cartagena de Indias, Bolívar, Colombia",
+    "group": "market",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mercado_de_Bazurto.jpg",
+    "image": "/port/mercado-de-bazurto.webp",
+    "related": [
+      "monumento-zapatos-viejos",
+      "castillo-san-felipe"
+    ],
+    "sources": [
+      "https://www.cartagena.gov.co/noticias/distrito-tendra-vigilancia-privada-24-horas-bazurto-instalara-puertas-acceso-0",
+      "https://www.cartagena.gov.co/noticias/traslado-mercado-bazurto-alcalde-dumek-turbay-anuncia-que-sera-recursos-distrito-que-proyecta-variante-mamonal-gambote"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 3.7,
+      "count": 12302,
+      "url": "https://wanderlog.com/es/place/details/835283/mercado-de-bazurto",
+      "checked": "2026-12-11",
+      "provider": "Google · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Mercado de Bazurto",
+        "subtitle": "La central de abastos de Cartagena junto a la avenida Pedro de Heredia",
+        "scene": "En los corredores se suceden ventas de frutas, alimentos y puestos de cocina de mercado.",
+        "manager": "El Distrito de Cartagena supervisa el acceso y el funcionamiento del mercado distrital de Bazurto.",
+        "duration": "Deja entre 45 y 75 minutos para un primer recorrido.",
+        "conditions": "Es un mercado activo, con pasillos angostos, superficies irregulares y zonas de descarga.",
+        "hours": "Ve por la mañana para ver el movimiento comercial. Comprueba el horario del sector que vas a visitar.",
+        "fees": "La visita al mercado no requiere entrada turística. Paga directamente lo que compres o consumas.",
+        "transport": "Desde el Centro toma un taxi al Mercado de Bazurto sobre la avenida Pedro de Heredia y acuerda el regreso fuera de la descarga.",
+        "history": "La Alcaldía mantiene un proyecto de traslado de la central de abastos. Esta guía corresponde al mercado actual sobre Pedro de Heredia.",
+        "architecture": "Observa cómo se separan los productos frescos, las cocinas y los corredores de carga.",
+        "notice": "Pregunta antes de fotografiar a vendedores y evita bloquear el paso de carritos.",
+        "caption": "Actividad comercial en el Mercado de Bazurto de Cartagena.",
+        "route": [
+          "Entra por un acceso público desde la avenida.",
+          "Recorre los puestos de productos frescos y pregunta qué preparan las cocinas ese día.",
+          "Regresa por el punto acordado y deja libre la zona de descarga."
+        ],
+        "photo": [
+          "Desde el borde de un pasillo, toma una vista general sin detener el tránsito.",
+          "Pide permiso antes de acercarte a fotografiar un puesto."
+        ],
+        "stay": [
+          "Puedes alojarte en el Centro o en Getsemaní y programar Bazurto como salida de mañana."
+        ],
+        "advice": "Entra por un acceso público desde la avenida.",
+        "feature": "Observa cómo se separan los productos frescos, las cocinas y los corredores de carga.",
+        "about": "En los corredores se suceden ventas de frutas, alimentos y puestos de cocina de mercado.",
+        "culture": "La Alcaldía mantiene un proyecto de traslado de la central de abastos. Esta guía corresponde al mercado actual sobre Pedro de Heredia.",
+        "experience": "Recorre los puestos de productos frescos y pregunta qué preparan las cocinas ese día.",
+        "faq": [
+          [
+            "¿Cuándo conviene ir?",
+            "Ve por la mañana para ver el movimiento comercial. Comprueba el horario del sector que vas a visitar."
+          ],
+          [
+            "¿Cuesta entrar?",
+            "La visita al mercado no requiere entrada turística. Paga directamente lo que compres o consumas."
+          ],
+          [
+            "¿Cómo llego?",
+            "Desde el Centro toma un taxi al Mercado de Bazurto sobre la avenida Pedro de Heredia y acuerda el regreso fuera de la descarga."
+          ],
+          [
+            "¿Qué debo observar?",
+            "Recorre los puestos de productos frescos y pregunta qué preparan las cocinas ese día."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "Deja entre 45 y 75 minutos para un primer recorrido."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Bazurto Market",
+        "subtitle": "Cartagena’s wholesale market off Avenida Pedro de Heredia",
+        "scene": "The aisles alternate among fruit, other foods and stalls serving market cooking.",
+        "manager": "The District of Cartagena oversees access and operation of the district’s Bazurto market.",
+        "duration": "Allow 45 to 75 minutes for a first visit.",
+        "conditions": "This is a working market, with narrow aisles, uneven surfaces and loading areas.",
+        "hours": "Go in the morning for trading activity. Check the schedule of the section you plan to visit.",
+        "fees": "There is no visitor admission fee. Pay vendors directly for purchases and meals.",
+        "transport": "From the historic center, take a taxi to Bazurto Market on Avenida Pedro de Heredia and arrange pickup outside the loading area.",
+        "history": "The city has a project to relocate the wholesale market. This guide refers to the existing Pedro de Heredia site.",
+        "architecture": "Notice where fresh produce, kitchens and loading corridors occupy different spaces.",
+        "notice": "Ask before photographing vendors and keep routes clear for carts.",
+        "caption": "Trading activity at Cartagena’s Bazurto Market.",
+        "route": [
+          "Enter through a public gate off the avenue.",
+          "Browse the produce and ask what the cooks are preparing that day.",
+          "Return to your agreed meeting point away from the loading area."
+        ],
+        "photo": [
+          "Take a wide view from the side of an aisle without blocking it.",
+          "Ask before photographing a stall at close range."
+        ],
+        "stay": [
+          "Stay in the historic center or Getsemaní and set aside a morning for Bazurto."
+        ],
+        "advice": "Enter through a public gate off the avenue.",
+        "feature": "Notice where fresh produce, kitchens and loading corridors occupy different spaces.",
+        "about": "The aisles alternate among fruit, other foods and stalls serving market cooking.",
+        "culture": "The city has a project to relocate the wholesale market. This guide refers to the existing Pedro de Heredia site.",
+        "experience": "Browse the produce and ask what the cooks are preparing that day.",
+        "faq": [
+          [
+            "When should I go?",
+            "Go in the morning for trading activity. Check the schedule of the section you plan to visit."
+          ],
+          [
+            "Is there an admission charge?",
+            "There is no visitor admission fee. Pay vendors directly for purchases and meals."
+          ],
+          [
+            "How do I get there?",
+            "From the historic center, take a taxi to Bazurto Market on Avenida Pedro de Heredia and arrange pickup outside the loading area."
+          ],
+          [
+            "What should I look for?",
+            "Browse the produce and ask what the cooks are preparing that day."
+          ],
+          [
+            "How long should I allow?",
+            "Allow 45 to 75 minutes for a first visit."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "巴苏尔托市场",
+        "subtitle": "佩德罗·德埃雷迪亚大道旁的卡塔赫纳批发市场",
+        "scene": "市场走道两侧分布着水果、生鲜和售卖现做食物的摊位。",
+        "manager": "卡塔赫纳市政府监管巴苏尔托市场的通行和日常运作。",
+        "duration": "首次走访可留45至75分钟。",
+        "conditions": "市场仍在交易，内部有狭窄通道、不平整路面和装卸区。",
+        "hours": "早上适合观察交易情况，出发前查想去的区块何时开放。",
+        "fees": "进市场无须买游客门票，购物和用餐直接向摊商付费。",
+        "transport": "从老城打车到佩德罗·德埃雷迪亚大道旁的巴苏尔托市场，把回程上车点约在装卸区之外。",
+        "history": "市政府有迁移批发市场的计划。这里的指南对应佩德罗·德埃雷迪亚大道旁的现有市场。",
+        "architecture": "留意生鲜区、现做食物区和装卸通道各自如何分布。",
+        "notice": "拍摊商前先询问，给运货推车留出通道。",
+        "caption": "卡塔赫纳巴苏尔托市场的交易场景。",
+        "route": [
+          "从大道旁公共入口进入。",
+          "看生鲜摊位，问熟食摊当天做了什么。",
+          "回到约好的会合点，避开装卸区。"
+        ],
+        "photo": [
+          "站走道边拍市场全景，保持行人通行。",
+          "征得同意后再近拍单个摊位。"
+        ],
+        "stay": [
+          "可以住老城或赫塞马尼，安排一个上午去市场。"
+        ],
+        "advice": "从大道旁公共入口进入。",
+        "feature": "留意生鲜区、现做食物区和装卸通道各自如何分布。",
+        "about": "市场走道两侧分布着水果、生鲜和售卖现做食物的摊位。",
+        "culture": "市政府有迁移批发市场的计划。这里的指南对应佩德罗·德埃雷迪亚大道旁的现有市场。",
+        "experience": "看生鲜摊位，问熟食摊当天做了什么。",
+        "faq": [
+          [
+            "什么时间去合适？",
+            "早上适合观察交易情况，出发前查想去的区块何时开放。"
+          ],
+          [
+            "进去要付费吗？",
+            "进市场无须买游客门票，购物和用餐直接向摊商付费。"
+          ],
+          [
+            "怎样前往？",
+            "从老城打车到佩德罗·德埃雷迪亚大道旁的巴苏尔托市场，把回程上车点约在装卸区之外。"
+          ],
+          [
+            "到了看什么？",
+            "看生鲜摊位，问熟食摊当天做了什么。"
+          ],
+          [
+            "预留多久？",
+            "首次走访可留45至75分钟。"
+          ]
+        ]
+      }
+    }
   }
 }

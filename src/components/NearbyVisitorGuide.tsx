@@ -82,7 +82,7 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
   const map = p.map;
   const url = 'https://www.oceanariumrosarioislands.com';
   const titleWith = (label: string) => label + (locale === 'zh' ? '' : ' ') + c.title;
-  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, pier: { en: 'Tourist pier', es: 'Muelle turístico', zh: '旅游码头' }[locale], cathedral: { en: 'Cathedral', es: 'Catedral', zh: '主教座堂' }[locale], park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], artMuseum: { en: 'Art museum', es: 'Museo de arte', zh: '艺术博物馆' }[locale], museum: { en: 'House museum', es: 'Casa museo', zh: '故居博物馆' }[locale], monument: { en: 'Public monument', es: 'Monumento público', zh: '公共纪念雕像' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
+  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, church: { en: 'Church', es: 'Iglesia', zh: '教堂' }[locale], promenade: { en: 'Pedestrian route', es: 'Paseo peatonal', zh: '步行通道' }[locale], palace: { en: 'Historic government building', es: 'Edificio histórico de gobierno', zh: '历史行政建筑' }[locale], market: { en: 'Public market', es: 'Mercado público', zh: '公共市场' }[locale], pier: { en: 'Tourist pier', es: 'Muelle turístico', zh: '旅游码头' }[locale], cathedral: { en: 'Cathedral', es: 'Catedral', zh: '主教座堂' }[locale], park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], artMuseum: { en: 'Art museum', es: 'Museo de arte', zh: '艺术博物馆' }[locale], museum: { en: 'House museum', es: 'Casa museo', zh: '故居博物馆' }[locale], monument: { en: 'Public monument', es: 'Monumento público', zh: '公共纪念雕像' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -126,11 +126,11 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
             </a>
           </div>
         </header>
+        <Section id="about" title={titleWith(w.about)}><p>{c.manager}</p><p>{c.about}</p></Section>
         <Section id="explore" title={titleWith(w.explore)}>{p.introductions.map(txt=><p key={txt}>{txt}</p>)}
           <div id="visit-advice"><h3 className="text-lg font-semibold mb-2">{w.advice}</h3>{p.advice.map(tip=><p key={tip} className="mb-2">{tip}</p>)}</div>
           <div id="features"><h3 className="text-lg font-semibold mb-2">{w.features}</h3>{p.features.map(txt=><p key={txt}>{txt}</p>)}</div>
         </Section>
-        <Section id="about" title={titleWith(w.about)}><p>{c.manager}</p><p>{c.about}</p></Section>
         <Section id="basics" title={w.basic}><dl className="divide-y" style={{ borderColor: 'var(--border-color)' }}>
           {facts.map(([label,value])=><div key={label} className="grid gap-1 py-3 sm:grid-cols-[12rem_1fr]"><dt className="font-semibold">{label}</dt><dd>{value}</dd></div>)}
         </dl></Section>
