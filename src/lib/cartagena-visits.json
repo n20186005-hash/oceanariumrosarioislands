@@ -360,5 +360,187 @@
       }
     },
     "source": "https://cartagenasocialclub.com/guia/convento-de-la-popa/"
+  },
+  "plaza-de-la-aduana": {
+    "address": "Plaza de la Aduana, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "plaza",
+    "source": "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf#page=161",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Aduana,_Cartagena_01.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Plaza_de_la_Aduana%2C_Cartagena_01.jpg/960px-Plaza_de_la_Aduana%2C_Cartagena_01.jpg",
+    "authority": "Distrito de Cartagena de Indias",
+    "related": [
+      "boca-del-puente",
+      "museo-naval",
+      "santuario-san-pedro-claver"
+    ],
+    "sources": [
+      "https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf#page=161",
+      "https://pemp.cartagena.gov.co/sites/default/files/2025-09/Listado.pdf#page=31",
+      "https://colombia.travel/es/cartagena"
+    ],
+    "copy": {
+      "en": {
+        "title": "Plaza de la Aduana",
+        "subtitle": "A public square beside Cartagena’s old customs buildings",
+        "scene": "Step into the open square and look back at the long façade beside it. The space gives you room to see the civic buildings together before continuing into the narrower streets.",
+        "advice": "Come early for architectural photos. Give yourself a short stop here on the walk from the Clock Tower to San Pedro Claver.",
+        "feature": "The broad paved space makes the scale of the old customs frontage easy to see.",
+        "about": "Plaza de la Aduana is a public square in Cartagena’s walled centre.",
+        "manager": "The District of Cartagena de Indias lists the square as public space in its historic-centre management plan.",
+        "duration": "Allow 15–25 minutes, plus the walk on either side.",
+        "conditions": "The square is exposed to the sun. Look out for uneven joints and curb changes around the edges.",
+        "hours": "Visit during daylight for a clear view of the façades. Public events can change pedestrian access.",
+        "fees": "Entry to the public square is free. Admission at nearby museums is separate.",
+        "transport": "From Torre del Reloj walk through Plaza de los Coches and continue to Plaza de la Aduana. If arriving by taxi, ask for a drop-off at the historic-centre edge and continue on foot.",
+        "history": "Older names for the square reflect its association with the city’s port and royal accounts. The old customs frontage is part of Cartagena’s civic heritage.",
+        "architecture": "Look at the rhythm of the arches and balconies along the long elevation rather than focusing on a single doorway.",
+        "culture": "The square still serves as an open civic space. Leave room for pedestrians crossing diagonally between streets.",
+        "experience": "Walk the perimeter once and look back from the San Pedro Claver side to see how the façades frame the square.",
+        "notice": "Bring water for the open crossing and follow temporary signs if a municipal event is setting up.",
+        "caption": "Plaza de la Aduana in Cartagena’s historic centre.",
+        "route": [
+          "Enter from the direction of Plaza de los Coches.",
+          "Cross to a position facing the former customs buildings and look back across the square.",
+          "Continue towards the Santuario de San Pedro Claver."
+        ],
+        "photo": [
+          "Frame the customs frontage from across the pavement.",
+          "Use an oblique angle near the edge for a view that includes the plaza and its façades."
+        ],
+        "stay": [
+          "A room inside the walled centre keeps the walk short. Getsemaní also works if you are combining the plaza with an evening in the neighborhood."
+        ],
+        "faq": [
+          [
+            "Do I need a ticket?",
+            "The open square is free."
+          ],
+          [
+            "Is this the same stop as the Clock Tower?",
+            "The tower and this square are separate stops connected by a short walk through Plaza de los Coches."
+          ],
+          [
+            "How long should I spend here?",
+            "Allow about 15–25 minutes for the square and photos."
+          ],
+          [
+            "Can I continue to the Naval Museum?",
+            "Yes. Walk via the San Pedro Claver area and use the museum’s own entrance."
+          ],
+          [
+            "Can I reach it after a boat trip?",
+            "Yes. Return to Cartagena first and walk from the harbour area to the old town."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Plaza de la Aduana",
+        "subtitle": "Una plaza pública junto a los antiguos edificios de aduana",
+        "scene": "Entra en la plaza y mira hacia la fachada longitudinal. El espacio abierto permite ver juntos los edificios cívicos antes de seguir hacia las calles más estrechas.",
+        "advice": "Ve temprano para fotografiar la arquitectura. Haz una parada breve entre la Torre del Reloj y San Pedro Claver.",
+        "feature": "La amplitud del pavimento permite apreciar la escala de la antigua fachada aduanera.",
+        "about": "La Plaza de la Aduana es una plaza pública del centro amurallado de Cartagena.",
+        "manager": "El Distrito de Cartagena de Indias registra la plaza como espacio público en el plan de manejo del Centro Histórico.",
+        "duration": "Reserva entre 15 y 25 minutos, además del paseo antes y después.",
+        "conditions": "La plaza está expuesta al sol. Fíjate en las juntas del pavimento y los bordillos del perímetro.",
+        "hours": "Visítala de día para ver bien las fachadas. Los eventos públicos pueden modificar el acceso peatonal.",
+        "fees": "Entrar a la plaza pública es gratuito. Los museos cercanos tienen entradas propias.",
+        "transport": "Desde la Torre del Reloj, cruza la Plaza de los Coches y sigue a la Plaza de la Aduana. Si llegas en taxi, baja en el borde del Centro Histórico y continúa a pie.",
+        "history": "Los nombres antiguos de la plaza recuerdan su vínculo con el puerto y la contaduría real. La antigua fachada aduanera forma parte del patrimonio cívico cartagenero.",
+        "architecture": "Fíjate en la sucesión de arcos y balcones a lo largo de la fachada.",
+        "culture": "La plaza sigue funcionando como espacio cívico abierto. Deja paso a quienes cruzan en diagonal entre las calles.",
+        "experience": "Rodea la plaza y mira hacia atrás desde el lado de San Pedro Claver para ver cómo las fachadas enmarcan el espacio.",
+        "notice": "Lleva agua para cruzar a pleno sol y sigue las indicaciones temporales cuando se prepare un evento municipal.",
+        "caption": "Plaza de la Aduana en el Centro Histórico de Cartagena.",
+        "route": [
+          "Entra desde la Plaza de los Coches.",
+          "Cruza hasta quedar frente a los edificios de la antigua aduana y mira la plaza desde allí.",
+          "Continúa hacia el Santuario de San Pedro Claver."
+        ],
+        "photo": [
+          "Encuadra la fachada aduanera desde el lado opuesto.",
+          "Desde un borde, usa un ángulo oblicuo para mostrar las fachadas y el espacio abierto."
+        ],
+        "stay": [
+          "Dormir en el Centro Histórico acorta el paseo. Getsemaní también sirve si quieres terminar el día en ese barrio."
+        ],
+        "faq": [
+          [
+            "¿Necesito entrada?",
+            "El acceso a la plaza es gratuito."
+          ],
+          [
+            "¿Es la misma parada que la Torre del Reloj?",
+            "Son dos paradas unidas por un paseo corto a través de la Plaza de los Coches."
+          ],
+          [
+            "¿Cuánto tiempo conviene dedicarle?",
+            "Reserva de 15 a 25 minutos para recorrerla y hacer fotos."
+          ],
+          [
+            "¿Puedo seguir hasta el Museo Naval?",
+            "Sí. Camina por el sector de San Pedro Claver y usa la entrada propia del museo."
+          ],
+          [
+            "¿Puedo llegar después de un viaje en lancha?",
+            "Sí. Regresa primero a Cartagena y camina desde la zona portuaria hacia el casco antiguo."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "海关广场",
+        "subtitle": "卡塔赫纳旧海关建筑旁的公共广场",
+        "scene": "走进开阔的广场，回头看一侧的长立面。在转入狭窄街巷前，可以从这里看清几座市政建筑的关系。",
+        "advice": "想拍建筑可以早点到。从钟楼走往圣佩德罗·克拉韦尔圣所时，可在这里短暂停留。",
+        "feature": "从开阔的铺装广场能看清旧海关立面的尺度。",
+        "about": "海关广场是卡塔赫纳城墙内历史中心的一处公共广场。",
+        "manager": "卡塔赫纳市辖区在历史中心管理规划中将广场列为公共空间。",
+        "duration": "建议留十五至二十五分钟，前后的步行时间另计。",
+        "conditions": "广场无遮蔽。经过边缘时留意路面接缝和路缘高差。",
+        "hours": "想看清建筑立面，选白天到访。举办公共活动时，步行通行以现场安排为准。",
+        "fees": "进入公共广场免费。周边博物馆的门票另计。",
+        "transport": "从钟楼穿过马车广场，继续步行到海关广场。乘出租车可在历史中心边缘下车，再步行进入。",
+        "history": "广场的旧称体现了它与港口及旧时王家财务机构的联系。旧海关立面属于卡塔赫纳的市政建筑遗产。",
+        "architecture": "沿着长立面看拱廊和阳台如何依次排列。",
+        "culture": "广场至今仍是开放的公共活动空间。给斜穿广场去往不同街口的行人留出通道。",
+        "experience": "沿边缘走一圈，在圣佩德罗·克拉韦尔一侧回望，看建筑怎样围合广场。",
+        "notice": "广场日晒直接，可以带水。遇到市政活动布场，按临时标识通行。",
+        "caption": "卡塔赫纳历史中心的海关广场。",
+        "route": [
+          "从马车广场方向走进海关广场。",
+          "走到旧海关建筑对面，回看整座广场。",
+          "从通往圣佩德罗·克拉韦尔圣所的一侧离开。"
+        ],
+        "photo": [
+          "从广场对侧拍摄旧海关长立面。",
+          "沿广场边缘斜拍，把建筑和开阔的铺装地面一起纳入画面。"
+        ],
+        "stay": [
+          "住在城墙内可缩短步行距离。若计划傍晚逛赫特马尼，住那一带也方便。"
+        ],
+        "faq": [
+          [
+            "要买票吗？",
+            "户外公共广场免费。"
+          ],
+          [
+            "这里和钟楼是同一站吗？",
+            "是两个地点，经马车广场步行即可到达。"
+          ],
+          [
+            "应该留多久？",
+            "广场和拍照建议留十五至二十五分钟。"
+          ],
+          [
+            "可以继续走到海军博物馆吗？",
+            "可以。经圣佩德罗·克拉韦尔一带步行，到博物馆自己的入口。"
+          ],
+          [
+            "坐船回来后能去吗？",
+            "可以。先返回卡塔赫纳，再从码头一带步行进入老城。"
+          ]
+        ]
+      }
+    }
   }
 }
