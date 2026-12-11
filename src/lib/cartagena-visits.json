@@ -1641,5 +1641,193 @@
         "caption": "拉斐尔·努涅斯故居博物馆"
       }
     }
+  },
+  "muelle-la-bodeguita": {
+    "address": "Muelle Turístico La Bodeguita, Avenida Blas de Lezo, Cartagena de Indias, Bolívar, Colombia",
+    "group": "pier",
+    "authority": "Corporación Turismo Cartagena de Indias (Corpoturismo)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Muelle_De_La_Bodeguita_Cartagena.jpg",
+    "image": "/port/muelle-la-bodeguita.webp",
+    "related": [
+      "plaza-de-la-aduana",
+      "plaza-de-los-coches",
+      "boca-del-puente"
+    ],
+    "sources": [
+      "https://www.cartagena.gov.co/noticias/nuevo-convenio-otorgado-5-anos-alcaldia-cartagena-corporacion-turismo-aunan-esfuerzos-para-administracion-operacion-muelle-bodeguita",
+      "https://cartagenadeindias.travel/wp-content/uploads/2025/06/PREGUNTAS-FRECUENTES.pdf"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.2,
+      "count": 31,
+      "url": "https://wanderlog.com/place/details/1898763",
+      "checked": "2026-12-11",
+      "provider": "Google Maps · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Muelle de La Bodeguita",
+        "subtitle": "El punto de embarque en el Centro Histórico para excursiones insulares",
+        "scene": "En la avenida Blas de Lezo, busca el acceso indicado en tu reserva, frente a la bahía de las Ánimas.",
+        "advice": "Lleva la confirmación a mano y revisa el nombre del muelle antes de salir del alojamiento.",
+        "feature": "Las puertas numeradas permiten localizar el punto de encuentro indicado por cada operador.",
+        "about": "Este muelle turístico conecta el centro de Cartagena con excursiones insulares que incluyen destinos como las Islas del Rosario.",
+        "manager": "Corpoturismo administra y opera el muelle por convenio con la Alcaldía de Cartagena a partir de enero de 2023.",
+        "duration": "Usa la hora de presentación del operador y deja margen para localizar la puerta y hacer el registro.",
+        "conditions": "En el embarque hay pasarelas y cambios de nivel. Consulta si la lancha puede recibir a pasajeros con movilidad reducida.",
+        "hours": "La hora de presentación viene indicada en la reserva. Consulta con Corpoturismo la apertura de puertas y con la tripulación la salida.",
+        "fees": "Pregunta qué incluye tu tarifa, qué se paga en el muelle y si la visita al Oceanario lleva entrada aparte.",
+        "transport": "Desde la Torre del Reloj, camina hacia el frente marítimo por el sector de la Plaza de la Aduana. En taxi, indica el muelle turístico de la avenida Blas de Lezo.",
+        "history": "La Alcaldía renovó en 2022 el convenio de administración del muelle con Corpoturismo por cinco años desde enero de 2023.",
+        "architecture": "Desde la acera se distinguen el acceso terrestre y la línea de atraque sobre la bahía.",
+        "culture": "Usa las puertas señalizadas y espera en el punto que señale la tripulación.",
+        "experience": "Antes de embarcar, identifica dónde será el regreso y guarda ese punto en tu teléfono.",
+        "notice": "Lleva la reserva y el contacto del operador fuera de línea. Mantén libre la pasarela al subir.",
+        "caption": "Embarcación atracada de noche en el muelle de La Bodeguita.",
+        "route": [
+          "Llega a la avenida Blas de Lezo y localiza tu puerta.",
+          "Presenta la reserva y consulta los cargos del embarque.",
+          "Ubica el punto de vuelta antes de subir a la lancha."
+        ],
+        "photo": [
+          "Toma la fachada desde la acera pública.",
+          "Encuadra la bahía desde un punto de paso permitido, sin detenerte en la pasarela."
+        ],
+        "stay": [
+          "Si sales temprano, el Centro Histórico permite ir a pie. Desde Getsemaní, calcula el trayecto hasta la puerta que figure en tu reserva."
+        ],
+        "faq": [
+          [
+            "¿Salen todos los barcos de aquí?",
+            "Comprueba el muelle en tu confirmación. Cartagena tiene varios puntos de salida."
+          ],
+          [
+            "¿Con cuánta antelación llego?",
+            "Sigue la hora de presentación del operador y deja margen para ubicar la puerta."
+          ],
+          [
+            "¿El barco incluye entrada al Oceanario?",
+            "Revisa lo que dice tu reserva y pregunta antes de pagar."
+          ],
+          [
+            "¿Hay gastos en el muelle?",
+            "Consulta con el operador qué conceptos ya están incluidos y qué se paga por separado."
+          ],
+          [
+            "¿Dónde me recoge el coche a la vuelta?",
+            "Confirma primero el punto de desembarque y acuerda la recogida fuera de la zona de embarque."
+          ]
+        ]
+      },
+      "en": {
+        "title": "La Bodeguita Pier",
+        "subtitle": "The historic center’s departure pier for island excursions",
+        "scene": "On Avenida Blas de Lezo, find the entrance on your booking confirmation along the Bahía de las Ánimas waterfront.",
+        "advice": "Keep your booking handy and check the pier name before leaving your accommodation.",
+        "feature": "Numbered entrances help you find the meeting point specified by your boat operator.",
+        "about": "This tourist pier connects central Cartagena with island excursions to destinations including the Rosario Islands.",
+        "manager": "Corpoturismo manages and operates the pier under an agreement with Cartagena’s city government effective January 2023.",
+        "duration": "Use your operator’s check-in time and leave a margin for finding the gate and checking in.",
+        "conditions": "Boarding involves ramps and changes of level. Ask the operator whether the boat can accommodate passengers with limited mobility.",
+        "hours": "Your reservation gives your check-in time. Ask Corpoturismo about gate opening and the operator about departures.",
+        "fees": "Ask what your fare covers, what is payable at the pier and whether Oceanarium admission is a separate charge.",
+        "transport": "From the Clock Tower, walk toward the waterfront past Plaza de la Aduana. In a taxi, specify the tourist pier on Avenida Blas de Lezo.",
+        "history": "In 2022 the city renewed Corpoturismo’s pier management agreement for five years starting in January 2023.",
+        "architecture": "From the pavement, you can distinguish the street entrance from the berths along the bay.",
+        "culture": "Use the marked gates and wait at the meeting point indicated by the crew.",
+        "experience": "Before boarding, locate the return point and save it on your phone.",
+        "notice": "Save your booking and the operator’s contact details offline. Keep the boarding ramp clear.",
+        "caption": "A boat docked at La Bodeguita Pier at night.",
+        "route": [
+          "Arrive at Avenida Blas de Lezo and find your gate.",
+          "Show your booking and ask about boarding charges.",
+          "Locate the return point before boarding."
+        ],
+        "photo": [
+          "Frame the frontage from the public sidewalk.",
+          "Photograph the bay from an area open to pedestrians without blocking the ramp."
+        ],
+        "stay": [
+          "The historic center is within walking distance for early departures. From Getsemaní, plan your walk to the gate listed on your booking."
+        ],
+        "faq": [
+          [
+            "Do all boats leave here?",
+            "Check the departure point on your confirmation. Cartagena has several piers."
+          ],
+          [
+            "How early should I arrive?",
+            "Follow the operator’s check-in time and leave time to find the gate."
+          ],
+          [
+            "Does the boat include Oceanarium admission?",
+            "Check what your booking includes and ask before paying."
+          ],
+          [
+            "Are there charges at the pier?",
+            "Ask the operator which fees are included and which are payable separately."
+          ],
+          [
+            "Where should my driver meet me on the return?",
+            "Confirm the landing point first and agree on pickup outside the boarding area."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "博德吉塔码头",
+        "subtitle": "从卡塔赫纳老城登船前往海岛",
+        "scene": "到布拉斯·德莱索大道后，沿海湾一侧找订位确认单上写明的码头入口。",
+        "advice": "出门前翻看预订信息，确认码头名称，并把确认单存到手机。",
+        "feature": "入口设有编号，按船方通知找到集合点。",
+        "about": "这座旅游码头连接卡塔赫纳老城和罗萨里奥群岛等海岛游览目的地。",
+        "manager": "根据与卡塔赫纳市政府的协议，自2023年1月起由卡塔赫纳旅游机构 Corpoturismo 管理及运营。",
+        "duration": "按船方通知报到，并留出找入口和办理登船手续的时间。",
+        "conditions": "登船会经过坡道和高差。行动不便的游客可事先向船方询问如何上船。",
+        "hours": "报到时间以预订信息为准。入口开放时间向码头管理方查询，开船时间向运营商确认。",
+        "fees": "问清船票已包含哪些项目、哪些需到码头另付，以及海洋馆门票是否另购。",
+        "transport": "从钟楼经海关广场一带走向海边。打车时说明是布拉斯·德莱索大道的旅游码头。",
+        "history": "市政府于2022年续签了码头管理协议，新一期自2023年1月起为期五年。",
+        "architecture": "从人行道能分辨临街入口与海湾边的靠泊线。",
+        "culture": "由标有编号的门进入，在船员指定地点候船。",
+        "experience": "登船前记下返程下船点，可以先把位置存进手机。",
+        "notice": "把预约单和船方联系方式存到手机离线备用，上船时留出坡道通行空间。",
+        "caption": "夜间停靠在博德吉塔码头的船只。",
+        "route": [
+          "走到布拉斯·德莱索大道，找到预订所列入口。",
+          "出示预订信息，问清登船相关费用。",
+          "确认回程下船点，然后登船。"
+        ],
+        "photo": [
+          "从公共人行道拍码头正面。",
+          "在可步行停留的位置拍海湾，给坡道留出通道。"
+        ],
+        "stay": [
+          "赶早班船可住老城，步行去码头。从赫塞马尼出发时，把路线定到预订所列入口。"
+        ],
+        "faq": [
+          [
+            "所有船都从这里出发吗？",
+            "查看预订信息，卡塔赫纳有多个出发点。"
+          ],
+          [
+            "要提前多久到？",
+            "按船方通知报到，另留时间找入口。"
+          ],
+          [
+            "船票含海洋馆门票吗？",
+            "查预订包含项目，付款前向船方确认。"
+          ],
+          [
+            "码头还要交费吗？",
+            "向运营商问清哪些已经包含、哪些要另付。"
+          ],
+          [
+            "回程在哪里上车？",
+            "先确认下船点，再约在登船区之外乘车。"
+          ]
+        ]
+      }
+    }
   }
 }

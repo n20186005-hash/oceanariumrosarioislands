@@ -1,3 +1,4 @@
+import { itineraries, itineraryLabels, itinerarySlugs } from '@/lib/itineraries';
 import { portPlaces } from '@/lib/portPlaces';
 import { nearbyPlaces, type NearbyLocale } from '@/lib/nearby';
 import { useTranslations } from 'next-intl';
@@ -13,6 +14,14 @@ export default function NearbyLinks({ locale }: { locale: string }) {
     <div className="max-w-5xl mx-auto">
       <h2 className="font-display text-3xl sm:text-4xl font-semibold mb-2">{t('title')}</h2>
       <p className="mb-8 text-sm" style={{ color: 'var(--text-muted)' }}>{t('desc')}</p>
+      <nav aria-label={itineraryLabels[loc].heading} className="mb-8 space-y-3">
+        <h3 className="font-display text-xl font-semibold">{itineraryLabels[loc].heading}</h3>
+        <ul className="flex flex-wrap gap-x-6 gap-y-3">
+          {itinerarySlugs.map(slug => (
+            <li key={slug}><a className="underline" href={`/${locale}/itineraries/${slug}`}>{itineraries[slug].copy[loc].title}</a></li>
+          ))}
+        </ul>
+      </nav>
       <div className="grid sm:grid-cols-2 gap-5">
         {cards.map(({key,image,title,summary}) => {
           return <a href={`/${locale}/nearby/${key}`} key={key} className="rounded-2xl overflow-hidden transition-shadow hover:shadow-md" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>

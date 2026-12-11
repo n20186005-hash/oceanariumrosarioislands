@@ -1,3 +1,4 @@
+import { itineraries, itinerarySlugs } from '@/lib/itineraries';
 import type { ReactNode } from 'react';
 import Header from './Header';
 import Footer from './Footer';
@@ -69,6 +70,7 @@ function Detail({ title, children }: { title: string; children: ReactNode }) {
 export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; locale: NearbyLocale }) {
   const p = visitorGuide(slug,locale);
   const c = p.c;
+  const routes = itinerarySlugs.filter(key => itineraries[key].stops.some(stop => stop === slug));
   const w = labels[locale];
   const rating = p.rating ?? ratings[slug];
   const numberLocale = { en: 'en', es: 'es-CO', zh: 'zh-CN' }[locale];
@@ -80,7 +82,7 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
   const map = p.map;
   const url = 'https://www.oceanariumrosarioislands.com';
   const titleWith = (label: string) => label + (locale === 'zh' ? '' : ' ') + c.title;
-  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, cathedral: { en: 'Cathedral', es: 'Catedral', zh: '主教座堂' }[locale], park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], museum: { en: 'House museum', es: 'Casa museo', zh: '故居博物馆' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
+  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, pier: { en: 'Tourist pier', es: 'Muelle turístico', zh: '旅游码头' }[locale], cathedral: { en: 'Cathedral', es: 'Catedral', zh: '主教座堂' }[locale], park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], museum: { en: 'House museum', es: 'Casa museo', zh: '故居博物馆' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -149,7 +151,9 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
           <a href={map} className={link}>{w.openReviews} · {c.title} ↗</a></Section>
         <Section id="directions" title={w.directions}><address className="not-italic">{p.address}</address>{p.entrance !== p.address && <p>{p.entrance}</p>}<a href={map} className={link}>{w.map} · {p.localName} ↗</a></Section>
         <Section id="faq" title={w.faq}><dl className="space-y-4">{c.faq.map(([q,a])=><div key={q}><dt className="font-semibold">{q}</dt><dd className="mt-1">{a}</dd></div>)}</dl></Section>
-        <Section id="related" title={w.related}><nav className="flex flex-wrap gap-x-6 gap-y-2"><a className={link} href={'/'+locale+'#nearby'}>{w.home}</a>{p.related.map(item=><a className={'inline-flex items-center gap-2 '+link} key={item.slug} href={'/'+locale+'/nearby/'+item.slug}>{item.image && <img src={item.image} alt="" loading="lazy" className="w-20 h-14 object-cover rounded-lg"/>}{item.title}</a>)}</nav></Section>
+        <Section id="related" title={w.related}><nav className="flex flex-wrap gap-x-6 gap-y-2"><a className={link} href={'/'+locale+'#nearby'}>{w.home}</a>
+          {routes.map(key => <a className={link} key={key} href={`/${locale}/itineraries/${key}`}>{itineraries[key].copy[locale].title}</a>)}
+          {p.related.map(item=><a className={'inline-flex items-center gap-2 '+link} key={item.slug} href={'/'+locale+'/nearby/'+item.slug}>{item.image && <img src={item.image} alt="" loading="lazy" className="w-20 h-14 object-cover rounded-lg"/>}{item.title}</a>)}</nav></Section>
         <Section id="sources" title={w.sources}><time dateTime={sourceDate}>{sourceDate}</time><ul className="space-y-2">{p.sources.map(s=><li key={s}><a href={s} className={link}>{sourceLabel(s)} · {new URL(s).hostname} ↗</a></li>)}</ul></Section>
       </article>
     </main>
