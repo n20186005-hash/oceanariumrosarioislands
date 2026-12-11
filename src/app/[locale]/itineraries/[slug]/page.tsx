@@ -77,6 +77,7 @@ export default async function ItineraryPage({ params }: Props) {
                     <h3 className="font-display text-xl font-semibold underline">{place.c.title}</h3>
                   </a>
                   <p>{copy.steps[index]}</p>
+                  <a href={place.map} className="inline-block underline">{labels.map} · {place.c.title} ↗</a>
                 </li>
               );
             })}

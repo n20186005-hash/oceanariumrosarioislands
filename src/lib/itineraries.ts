@@ -46,6 +46,52 @@ export const itineraries = {
       },
     },
   },
+  'san-diego-architecture-walk': {
+    stops: ['plaza-fernandez-madrid', 'plaza-san-diego', 'convento-santa-clara', 'la-serrezuela', 'las-bovedas'],
+    sources: [
+      { name: 'PEMP Cartagena', url: 'https://pemp.cartagena.gov.co/sites/default/files/2026-08/Aprobado.pdf' },
+      { name: 'Sofitel Legend Santa Clara', url: 'https://sofitel.accor.com/en/hotels/1871.html' },
+      { name: 'La Serrezuela', url: 'https://laserrezuela.co/historia' },
+    ],
+    copy: {
+      es: {
+        title: 'Ruta de arquitectura a pie por San Diego, Cartagena',
+        summary: 'De la Plaza Fernández de Madrid a Las Bóvedas, pasando por Santa Clara y La Serrezuela.',
+        planning: 'Reserva una o dos horas. El paseo exterior no requiere reserva. Consulta al hotel si quieres entrar al antiguo convento y revisa el horario de La Serrezuela.',
+        steps: [
+          'Empieza en la Plaza Fernández de Madrid y compara la escala del monumento con los balcones de las casas.',
+          'Sigue a la Plaza de San Diego. Desde una esquina, observa cómo el espacio abierto enmarca el antiguo convento.',
+          'Bordea Santa Clara por la calle del Torno para ver sus muros y su fachada desde el espacio público.',
+          'Ve a la carrera 11 y entra a La Serrezuela en horario de apertura. Compara las galerías de madera desde la planta baja y un nivel superior abierto.',
+          'Termina en Las Bóvedas. Recorre la fachada para ver cómo se repiten los arcos junto a la muralla.',
+        ],
+      },
+      en: {
+        title: 'San Diego architecture walking route in Cartagena',
+        summary: 'Walk from Plaza Fernández de Madrid to Las Bóvedas via Santa Clara and La Serrezuela.',
+        planning: 'Allow one to two hours. The outdoor walk requires no booking. Ask the hotel about entering the former convent and check La Serrezuela’s opening hours.',
+        steps: [
+          'Start in Plaza Fernández de Madrid and compare the scale of the monument with the surrounding houses and balconies.',
+          'Continue to Plaza de San Diego. From a corner, see how the open square frames the former convent.',
+          'Follow Calle del Torno past Santa Clara to see the walls and façade from public space.',
+          'Go to Carrera 11 and enter La Serrezuela during opening hours. Compare the wooden galleries from the ground floor and an open upper level.',
+          'Finish at Las Bóvedas. Walk along the frontage to see the repeated arches beside the wall.',
+        ],
+      },
+      zh: {
+        title: '卡塔赫纳圣迭戈建筑步行路线',
+        summary: '从费尔南德斯·德马德里广场出发，经圣克拉拉旧修道院和拉塞雷苏埃拉，走到地牢拱廊。',
+        planning: '预留一至两小时。步行看外观无需预约。若要进入旧修道院，先向酒店查询，并查看拉塞雷苏埃拉的开放时间。',
+        steps: [
+          '从费尔南德斯·德马德里广场出发，比较纪念像与四周民居和阳台的尺度。',
+          '走到圣迭戈广场，从角落看开阔的广场怎样衬出旧修道院的轮廓。',
+          '沿托尔诺街绕过圣克拉拉，在公共空间看外墙和建筑立面。',
+          '走向第11大道，在开放时段进入拉塞雷苏埃拉，从底层和开放的上层对照观察木质环廊。',
+          '最后到地牢拱廊，沿立面走一段，看连续拱门与城墙的衔接。',
+        ],
+      },
+    },
+  },
   'baru-by-road': {
     stops: ['aviario-nacional-baru', 'playa-blanca-baru', 'playa-tranquila'],
     sources: [
@@ -130,7 +176,7 @@ export type ItinerarySlug = keyof typeof itineraries;
 export const itinerarySlugs = Object.keys(itineraries) as ItinerarySlug[];
 
 export const itineraryLabels = {
-  es: { heading: 'Itinerarios desde Cartagena', home: 'Destinos cercanos', plan: 'Antes de salir', stops: 'Paradas del itinerario', sources: 'Fuentes' },
-  en: { heading: 'Itineraries from Cartagena', home: 'Nearby places', plan: 'Before you leave', stops: 'Itinerary stops', sources: 'Sources' },
-  zh: { heading: '从卡塔赫纳出发的游览路线', home: '周边景点', plan: '出发前', stops: '游览顺序', sources: '参考资料' },
+  es: { heading: 'Itinerarios desde Cartagena', home: 'Destinos cercanos', plan: 'Antes de salir', stops: 'Paradas del itinerario', sources: 'Fuentes', map: 'Abrir mapa de esta parada' },
+  en: { heading: 'Itineraries from Cartagena', home: 'Nearby places', plan: 'Before you leave', stops: 'Itinerary stops', sources: 'Sources', map: 'Open map for this stop' },
+  zh: { heading: '从卡塔赫纳出发的游览路线', home: '周边景点', plan: '出发前', stops: '游览顺序', sources: '参考资料', map: '打开此站地图' },
 };
