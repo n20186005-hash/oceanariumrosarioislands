@@ -1,0 +1,364 @@
+{
+  "plaza-santisima-trinidad": {
+    "address": "Plaza de la Santísima Trinidad, Getsemaní, Cartagena de Indias, Bolívar, Colombia",
+    "group": "plaza",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Sant%C3%ADsima_Trinidad,_Cartagena.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Plaza_de_la_Sant%C3%ADsima_Trinidad%2C_Cartagena.jpg/960px-Plaza_de_la_Sant%C3%ADsima_Trinidad%2C_Cartagena.jpg",
+    "related": [
+      "boca-del-puente",
+      "san-ignacio",
+      "convento-la-popa"
+    ],
+    "authority": "Distrito de Cartagena de Indias",
+    "sources": [
+      "https://cartagena.gov.co/noticias/vida-barrio-getsemani-declarada-patrimonio-cultural-inmaterial-nacion",
+      "https://www.uff.travel/informacion-local/cartagena/atractivos-turisticos"
+    ],
+    "copy": {
+      "en": {
+        "title": "Plaza de la Santísima Trinidad",
+        "subtitle": "A neighborhood square at the heart of Getsemaní",
+        "scene": "The yellow church façade anchors the plaza where several Getsemaní streets meet. Stop at the edge of the square to watch how people cross between the church, food stalls and the streets around it.",
+        "advice": "Go earlier for photographs of the façade and later for street food and neighborhood activity. Leave time for both if you are staying in Getsemaní.",
+        "feature": "The plaza opens directly onto residential streets, so the view changes quickly as you move from the open square into narrower lanes.",
+        "about": "This is a public square in Cartagena’s Getsemaní neighborhood. The plaza, the church interior and adjacent businesses have separate access arrangements.",
+        "manager": "The District of Cartagena de Indias oversees public space in Getsemaní.",
+        "duration": "Allow 20–40 minutes for the square and a short walk along the adjoining streets.",
+        "conditions": "The square is outdoors. Cobbles and curbs can interrupt an otherwise short walk.",
+        "hours": "Visit the outdoor square during the day or evening, subject to event restrictions. Church access follows its own schedule.",
+        "fees": "The plaza is free to enter. Food and drinks are separate purchases.",
+        "transport": "Walk from the Clock Tower via Parque del Centenario into Getsemaní. For a taxi, specify the plaza in Getsemaní.",
+        "history": "Getsemaní’s neighborhood life is recognized as intangible cultural heritage in Colombia. The plaza provides a public setting for everyday gatherings.",
+        "architecture": "From opposite the church, look for the contrast between its tall façade and the low buildings along the square.",
+        "culture": "Leave doorways and pedestrian routes clear, especially when a crowd gathers around a performance.",
+        "experience": "Spend a few minutes at two different corners and compare the views back towards the church.",
+        "notice": "Keep a clear path across the square and check the pickup location if traveling back by car.",
+        "caption": "The Plaza de la Santísima Trinidad in Getsemaní, Cartagena.",
+        "route": [
+          "Enter the plaza from the Getsemaní streets and find the church façade.",
+          "Cross to the opposite edge and take in the full width of the square.",
+          "Continue along one neighboring lane and return to the agreed meeting point."
+        ],
+        "photo": [
+          "Use the opposite side of the square for a full view of the church façade.",
+          "Look diagonally across a corner for a frame that includes both the plaza and its adjoining street."
+        ],
+        "stay": [
+          "Stay in Getsemaní for a short walk back. Compare rooms on the plaza with rooms on side streets if you prefer less evening noise."
+        ],
+        "faq": [
+          [
+            "Do I need a ticket?",
+            "The outdoor plaza is free."
+          ],
+          [
+            "Can I enter the church?",
+            "Church access follows its own schedule. Follow the signage at the entrance."
+          ],
+          [
+            "When is it best for photos?",
+            "Visit earlier for a view of the façade with fewer people in the foreground."
+          ],
+          [
+            "Can I visit after an island excursion?",
+            "Yes. Visit after returning to the city and allow time for the walk from the waterfront."
+          ],
+          [
+            "Is the approach level?",
+            "The walk is short, with cobbles and curb changes along the way."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Plaza de la Santísima Trinidad",
+        "subtitle": "Una plaza de barrio en el corazón de Getsemaní",
+        "scene": "La fachada amarilla de la iglesia marca el punto donde confluyen varias calles de Getsemaní. Detente en un borde para ver el paso entre la iglesia, los puestos de comida y las calles vecinas.",
+        "advice": "Ve temprano para fotografiar la fachada y más tarde para encontrar comida callejera y movimiento de barrio. Si te alojas en Getsemaní, puedes dedicar un rato a cada visita.",
+        "feature": "La plaza desemboca en calles residenciales. La perspectiva cambia al pasar del espacio abierto a los callejones.",
+        "about": "Es una plaza pública del barrio Getsemaní, en Cartagena. El interior de la iglesia y los negocios vecinos tienen sus propios accesos.",
+        "manager": "El Distrito de Cartagena de Indias tiene a su cargo el espacio público de Getsemaní.",
+        "duration": "Reserva entre 20 y 40 minutos para la plaza y un paseo por las calles inmediatas.",
+        "conditions": "La plaza está al aire libre. El adoquinado y los bordillos interrumpen algunos tramos del paseo.",
+        "hours": "Se puede pasar por la plaza de día o al atardecer, sujeto a restricciones por eventos. La iglesia tiene su propio horario.",
+        "fees": "El acceso a la plaza es gratuito. La comida y las bebidas se pagan aparte.",
+        "transport": "Camina desde la Torre del Reloj por el Parque del Centenario hasta Getsemaní. Si vas en taxi, indica que la plaza queda en ese barrio.",
+        "history": "La vida de barrio de Getsemaní está reconocida como patrimonio cultural inmaterial de Colombia. La plaza es un punto público de encuentro cotidiano.",
+        "architecture": "Desde el lado opuesto a la iglesia se aprecia el contraste entre su fachada alta y los edificios bajos de la plaza.",
+        "culture": "Deja libres los portales y los pasos peatonales, sobre todo cuando se forme un corro en torno a una presentación.",
+        "experience": "Pasa unos minutos en dos esquinas y compara las vistas hacia la iglesia.",
+        "notice": "Deja libre el paso por la plaza y acuerda un punto de recogida si regresas en coche.",
+        "caption": "La Plaza de la Santísima Trinidad en Getsemaní, Cartagena.",
+        "route": [
+          "Entra desde las calles de Getsemaní y localiza la fachada de la iglesia.",
+          "Cruza al lado opuesto para abarcar la plaza de extremo a extremo.",
+          "Recorre una calle vecina y regresa al punto de encuentro acordado."
+        ],
+        "photo": [
+          "Fotografía la fachada completa desde el lado opuesto de la plaza.",
+          "Desde una esquina, encuadra en diagonal la plaza y una de las calles que desembocan en ella."
+        ],
+        "stay": [
+          "Alójate en Getsemaní para regresar a pie. Si prefieres menos ruido por la noche, compara las habitaciones frente a la plaza con las de las calles laterales."
+        ],
+        "faq": [
+          [
+            "¿Necesito entrada?",
+            "La plaza al aire libre es gratuita."
+          ],
+          [
+            "¿Se puede entrar a la iglesia?",
+            "La iglesia tiene su propio horario. Consulta la señalización de la puerta."
+          ],
+          [
+            "¿A qué hora conviene hacer fotos?",
+            "Ve temprano si quieres fotografiar la fachada con menos gente delante."
+          ],
+          [
+            "¿Puedo ir después de un paseo a las islas?",
+            "Sí. Visítala al volver a la ciudad y calcula el paseo desde el embarcadero."
+          ],
+          [
+            "¿El camino es llano?",
+            "El paseo es corto y tiene tramos adoquinados y cambios de bordillo."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "圣三一广场",
+        "subtitle": "走进赫特马尼街区的公共广场",
+        "scene": "黄色教堂立面标出赫特马尼几条小街交汇的位置。沿广场边缘停一停，可以看到人们在教堂、街边小吃摊和居民街巷之间来往。",
+        "advice": "想拍立面可以早一点到，想看街头小吃和街区活动可以晚一点来。若住在赫特马尼，可以分两次看。",
+        "feature": "广场直接通往居民街道。从空旷的广场走进窄巷，几步就能换一个看街区的角度。",
+        "about": "这里是卡塔赫纳赫特马尼街区的公共广场。教堂内部和周边商铺各有自己的入口和开放安排。",
+        "manager": "赫特马尼的公共空间由卡塔赫纳市辖区管理。",
+        "duration": "广场和相邻街道合计建议留二十至四十分钟。",
+        "conditions": "广场在户外，步行途中有石块路面和高低不同的路缘。",
+        "hours": "白天和傍晚可以到广场，活动期间以现场通行为准。教堂另有开放时间。",
+        "fees": "广场免费。小吃和饮品按摊位价格另付。",
+        "transport": "从钟楼沿百年公园方向步行进入赫特马尼。乘出租车时说明要去赫特马尼的圣三一广场。",
+        "history": "赫特马尼的社区生活获列为哥伦比亚非物质文化遗产。广场是居民日常见面的公共空间。",
+        "architecture": "站在教堂对面，可以同时看见高耸的教堂立面和广场四周较低的建筑。",
+        "culture": "遇到表演聚集时，给门口和行人留出通道。",
+        "experience": "在两处街角各停一会儿，比较望向教堂的视线和前景。",
+        "notice": "经过广场时留出行走通道。若乘车返回，提前约好上车点。",
+        "caption": "卡塔赫纳赫特马尼街区的圣三一广场。",
+        "route": [
+          "从赫特马尼街巷走进广场，先找到黄色教堂。",
+          "走到教堂对面，从广场另一侧看完整立面。",
+          "沿相邻小街走一段，再回到约定的集合点。"
+        ],
+        "photo": [
+          "站在教堂对侧拍完整立面。",
+          "从街角斜拍，把广场和通往广场的小巷一起纳入画面。"
+        ],
+        "stay": [
+          "住在赫特马尼可以步行回去。偏好夜间安静时，可比较广场沿线和侧街的客房。"
+        ],
+        "faq": [
+          [
+            "广场需要门票吗？",
+            "户外广场免费。"
+          ],
+          [
+            "可以走进教堂吗？",
+            "教堂另有开放时间，按门口告示进入。"
+          ],
+          [
+            "几点拍照合适？",
+            "想让教堂立面少被行人挡住，可以早一点来。"
+          ],
+          [
+            "海岛一日游回来还能去吗？",
+            "可以。回到卡塔赫纳市区后，从码头预留步行时间。"
+          ],
+          [
+            "沿途好走吗？",
+            "步行距离不长，途中有石块路面和路缘高差。"
+          ]
+        ]
+      }
+    },
+    "source": "https://cartagena.gov.co/noticias/vida-barrio-getsemani-declarada-patrimonio-cultural-inmaterial-nacion"
+  },
+  "convento-la-popa": {
+    "address": "Convento de Santa Cruz de la Popa, Cerro de La Popa, Cartagena de Indias, Bolívar, Colombia",
+    "group": "convent",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Convento_de_La_Popa.JPG/960px-Convento_de_La_Popa.JPG",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Convento_de_La_Popa.JPG",
+    "authority": "Agustinos Recoletos",
+    "related": [
+      "castillo-san-felipe",
+      "plaza-santisima-trinidad",
+      "museo-naval"
+    ],
+    "sources": [
+      "https://cartagenasocialclub.com/guia/convento-de-la-popa/",
+      "https://www.brhotels.com.co/lugares/convento-de-la-popa/"
+    ],
+    "copy": {
+      "en": {
+        "title": "Convent of Santa Cruz de La Popa",
+        "subtitle": "A hilltop cloister and a panorama over Cartagena",
+        "scene": "At the top of La Popa, pause outside to read the shape of the city below. Inside the convent, turn from the open skyline to the enclosed courtyard and chapel.",
+        "advice": "Arrange the return ride before driving up. Give the convent its own stop if you plan to continue to Castillo San Felipe.",
+        "feature": "The hilltop viewpoint and sheltered cloister offer two very different views from the same visit.",
+        "about": "The convent stands at the summit of Cerro de La Popa. Its sanctuary is dedicated to Our Lady of Candelaria.",
+        "manager": "The Augustinian Recollects administer the convent and sanctuary.",
+        "duration": "Set aside 30–60 minutes at the site, plus the trip up and down.",
+        "conditions": "The approach climbs to the hilltop. Check step-free entry with the convent before arranging a visit that requires it.",
+        "hours": "Plan a daytime visit and confirm the current visitor schedule at the convent entrance.",
+        "fees": "Confirm the convent’s current admission arrangements at the entrance. Agree on the fare for the return ride separately.",
+        "transport": "From central Cartagena, arrange a taxi or city tour to the convent at the summit. Ask the driver to wait or agree on a pickup.",
+        "history": "The first chapel dates to the early seventeenth century. The Recollect community built the convent that followed.",
+        "architecture": "Look from the covered cloister towards the courtyard well, then compare the enclosed space with the open view from the terrace.",
+        "culture": "The sanctuary draws devotees of Our Lady of Candelaria, especially for the February feast.",
+        "experience": "From the viewpoint, identify the bay and the built-up shoreline before turning back into the cloister.",
+        "notice": "Keep the chapel quiet during worship and follow restrictions on interior photography.",
+        "caption": "The convent on the summit of Cerro de La Popa in Cartagena.",
+        "route": [
+          "Start at the convent arrival area and identify the return pickup point.",
+          "Follow the visitor route through the cloister and enter the chapel if open.",
+          "Finish at the viewpoint and return to the agreed pickup."
+        ],
+        "photo": [
+          "Frame the courtyard from a permitted cloister opening.",
+          "Use the bay as a backdrop from the visitor viewpoint."
+        ],
+        "stay": [
+          "Stay in the historic centre or Getsemaní and take a separate car trip to the hilltop."
+        ],
+        "faq": [
+          [
+            "Can I reach it from the Oceanario on foot?",
+            "The convent is on the mainland in Cartagena. Return to the city by boat before arranging a road transfer."
+          ],
+          [
+            "Where should the taxi drop me?",
+            "Ask for the convent entrance at the summit of La Popa."
+          ],
+          [
+            "Can I combine it with the castle?",
+            "Yes. Schedule two stops and separate time for the castle grounds."
+          ],
+          [
+            "What can I see from the viewpoint?",
+            "Look for the bay, the shoreline and the neighborhoods spread below the hill."
+          ],
+          [
+            "Is the chapel still used for worship?",
+            "Yes. Give services priority and follow posted visitor directions."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Convento de Santa Cruz de La Popa",
+        "subtitle": "Claustro en la cima y vistas sobre Cartagena",
+        "scene": "En la cima de La Popa, detente afuera para reconocer el contorno de la ciudad. Dentro del convento, cambia el horizonte abierto por el patio recogido y la capilla.",
+        "advice": "Acuerda el regreso antes de subir. Si después vas al Castillo San Felipe, reserva una parada propia para el convento.",
+        "feature": "El mirador de la cima y el claustro cubierto ofrecen dos perspectivas muy distintas en una misma visita.",
+        "about": "El convento ocupa la cima del Cerro de La Popa. Su santuario está dedicado a Nuestra Señora de la Candelaria.",
+        "manager": "Los agustinos recoletos administran el convento y el santuario.",
+        "duration": "Reserva entre 30 y 60 minutos en el lugar, más la subida y la bajada.",
+        "conditions": "La vía de acceso sube hasta la cima. Consulta al convento si necesitas un recorrido sin escalones.",
+        "hours": "Planea una visita de día y consulta el horario vigente en la entrada del convento.",
+        "fees": "Consulta en la entrada las condiciones vigentes de acceso. Acuerda aparte la tarifa de regreso.",
+        "transport": "Desde el centro de Cartagena, toma un taxi o una visita guiada hasta el convento en la cima. Acuerda la espera del conductor o un punto de recogida.",
+        "history": "La primera capilla data de comienzos del siglo XVII. La comunidad recoleta construyó el convento que la siguió.",
+        "architecture": "Mira desde el corredor cubierto hacia el pozo del patio y compara el recinto con la vista abierta de la terraza.",
+        "culture": "El santuario recibe a devotos de Nuestra Señora de la Candelaria, especialmente durante la fiesta de febrero.",
+        "experience": "Desde el mirador, ubica la bahía y la costa urbanizada antes de volver al claustro.",
+        "notice": "Guarda silencio durante el culto y respeta las indicaciones sobre fotografía en interiores.",
+        "caption": "El convento en la cima del Cerro de La Popa, en Cartagena.",
+        "route": [
+          "Empieza en la zona de llegada y localiza el punto de recogida.",
+          "Sigue el recorrido del claustro y entra a la capilla si está abierta.",
+          "Termina en el mirador y vuelve al punto de recogida acordado."
+        ],
+        "photo": [
+          "Encuadra el patio desde un vano abierto al público.",
+          "Usa la bahía como fondo desde el mirador."
+        ],
+        "stay": [
+          "Alójate en el Centro Histórico o en Getsemaní y organiza por separado el traslado en coche a la cima."
+        ],
+        "faq": [
+          [
+            "¿Puedo ir a pie desde el Oceanario?",
+            "El convento queda en tierra firme. Regresa en barco a Cartagena antes de organizar el traslado por carretera."
+          ],
+          [
+            "¿Dónde me deja el taxi?",
+            "Pide la entrada del convento, en la cima de La Popa."
+          ],
+          [
+            "¿Puedo combinarlo con el castillo?",
+            "Sí. Prevé dos paradas y tiempo adicional para recorrer el castillo."
+          ],
+          [
+            "¿Qué se ve desde el mirador?",
+            "La bahía, la línea costera y los barrios que se extienden bajo el cerro."
+          ],
+          [
+            "¿La capilla sigue en uso religioso?",
+            "Sí. Da prioridad al culto y sigue las indicaciones para visitantes."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "拉波帕圣十字修道院",
+        "subtitle": "山顶回廊与卡塔赫纳全景",
+        "scene": "到拉波帕山顶，先在室外辨认山下的城市轮廓。走进修道院，视线从开阔天际线转到围合的庭院和礼拜堂。",
+        "advice": "上山前约好回程车辆。若接着去圣费利佩城堡，给修道院单独留一段时间。",
+        "feature": "山顶观景点视野开阔，回廊则有遮蔽，两处在同一次参观中都能看到。",
+        "about": "修道院坐落于拉波帕山顶，圣所供奉圣烛节圣母。",
+        "manager": "修道院和圣所由奥斯定重整会管理。",
+        "duration": "现场建议留三十至六十分钟，另计上下山车程。",
+        "conditions": "进山道路一路上坡。需要无台阶通行时，预约车辆前先向修道院询问。",
+        "hours": "安排在白天前往，参观时间以修道院入口公告为准。",
+        "fees": "按入口公告办理入场。返程车费与司机另行约定。",
+        "transport": "从卡塔赫纳市中心搭出租车或参加市区游，到山顶修道院入口下车。请司机等候，或约好返程上车点。",
+        "history": "早期礼拜堂可追溯至十七世纪初，修道院由奥斯定重整会随后兴建。",
+        "architecture": "从有顶回廊望向庭院水井，再比较庭院的围合感与露台的开放视野。",
+        "culture": "圣所吸引圣烛节圣母的信众，二月庆典期间尤其如此。",
+        "experience": "在观景处找出海湾和沿岸建筑带，再转回回廊。",
+        "notice": "礼拜期间保持安静，室内拍照按现场提示执行。",
+        "caption": "卡塔赫纳拉波帕山顶的修道院。",
+        "route": [
+          "在修道院下车处先认好回程上车点。",
+          "按访客路线走过回廊，礼拜堂开放时再进去参观。",
+          "最后到观景处看海湾，沿原路回到上车点。"
+        ],
+        "photo": [
+          "从对游客开放的回廊开口取景拍庭院。",
+          "在观景处以海湾作背景拍城市轮廓。"
+        ],
+        "stay": [
+          "可住历史中心或赫特马尼，再单独安排一趟上山车程。"
+        ],
+        "faq": [
+          [
+            "从水族馆可以步行到这里吗？",
+            "修道院在卡塔赫纳大陆一侧。先乘船回市区，再安排车辆。"
+          ],
+          [
+            "出租车应该在哪里下车？",
+            "请司机开到拉波帕山顶的修道院入口。"
+          ],
+          [
+            "可以和城堡排在同一趟吗？",
+            "可以。分别安排两个停靠点，并为城堡另留参观时间。"
+          ],
+          [
+            "观景处能看见什么？",
+            "能看到海湾、沿岸线和山脚下展开的街区。"
+          ],
+          [
+            "礼拜堂还在举行宗教活动吗？",
+            "是的。礼拜优先，参观请按现场指引。"
+          ]
+        ]
+      }
+    },
+    "source": "https://cartagenasocialclub.com/guia/convento-de-la-popa/"
+  }
+}
