@@ -20,7 +20,8 @@
     "ratingNote": "Google · verificado octubre 2026",
     "hours": "Acuario / Centro de Investigación Marina / Eco-turismo",
     "openMaps": "Ver Ubicación",
-    "nearby": "Explorar 11 lugares cercanos"
+    "nearby": "Explorar 11 lugares cercanos",
+    "nearbyCount": "Explorar {count, plural, one {# lugar cercano} other {# lugares cercanos}}"
   },
   "intro": {
     "title": "Explora el Oceanario Islas del Rosario",
