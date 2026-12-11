@@ -119,7 +119,7 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
               {rating && <p><a className={link} href="#reviews">{score}/5 ({count} {reviewCountLabel})</a></p>}
               <a className={link} href={map}>{w.openReviews} ↗</a>
               <p><strong>{w.hours}</strong> · {c.hours.split(/(?<=[.!?。])\s*/u)[0]}</p>
-              <p>{p.entrance}</p><a href={map} className={link}>{w.map} ↗</a>
+              <p>{p.entrance}</p><a href={map} className={link}>{w.map} · {c.title} ↗</a>
             </div>
             <a href="#photograph" className="block self-stretch">
               <img src={p.image} alt={c.caption} fetchPriority="high" className="w-full h-52 md:h-full md:max-h-[440px] object-cover"/>

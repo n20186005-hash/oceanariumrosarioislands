@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 76850)
+Total output lines: 5575
+
 {
   "plaza-santisima-trinidad": {
     "address": "Plaza de la Santísima Trinidad, Getsemaní, Cartagena de Indias, Bolívar, Colombia",
@@ -1525,10 +1528,10 @@
             "Yes. Walk back toward the city walls."
           ]
         ],
-        "duration": "Allow 35–60 minutes to see the rooms. Ask staff about step-free access if needed.",
-        "conditions": "Allow 35–60 minutes to see the rooms. Ask staff about step-free access if needed.",
-        "history": "Rafael Núñez lived here with Soledad Román. The house was declared a national monument in 1950.",
-        "architecture": "Look at the shaded wooden gallery from across the street before entering.",
+        "duration": "Allow 35–60 minutes for the galleries.",
+        "conditions": "Ask the museum about step-free access to the upper floor before visiting.",
+        "history": "Núñez served as president and wrote the words of Colombia’s national anthem. The house preserves the domestic setting in which he and Soledad Román lived.",
+        "architecture": "The timber gallery shades the upper level. From across Carrera 2, look for the contrast between the open veranda and the rooms behind it.",
         "culture": "Rocking chairs, a piano and writing furniture show how the house was used.",
         "experience": "Enter from Carrera 2 and follow the open rooms.",
         "notice": "Frame the wooden frontage from the opposite pavement. Ask staff before taking indoor photos.",
@@ -1578,10 +1581,10 @@
             "Sí. Camina de regreso hacia la muralla."
           ]
         ],
-        "duration": "Reserva de 35 a 60 minutos para ver las salas. Consulta al personal si necesitas acceso sin escalones.",
-        "conditions": "Reserva de 35 a 60 minutos para ver las salas. Consulta al personal si necesitas acceso sin escalones.",
-        "history": "Aquí vivieron Rafael Núñez y Soledad Román. La casa fue declarada monumento nacional en 1950.",
-        "architecture": "Mira la galería sombreada de madera desde la acera opuesta antes de entrar.",
+        "duration": "Reserva de 35 a 60 minutos para las salas.",
+        "conditions": "Consulta al museo si necesitas acceder a la planta alta sin escalones.",
+        "history": "Núñez fue presidente y escribió la letra del himno nacional colombiano. La casa conserva el entorno doméstico que compartió con Soledad Román.",
+        "architecture": "La galería de madera da sombra al piso alto. Desde la acera opuesta de la carrera 2, observa el contraste entre la galería abierta y las habitaciones del fondo.",
         "culture": "Las mecedoras, el piano y el escritorio revelan cómo se usaba la casa.",
         "experience": "Entra por la carrera 2 y recorre las salas abiertas.",
         "notice": "Encuadra la fachada de madera desde la acera opuesta. Pregunta antes de fotografiar interiores.",
@@ -1631,10 +1634,10 @@
             "可以，沿街往老城城墙方向走。"
           ]
         ],
-        "duration": "建议留三十五至六十分钟看展。需要无台阶通行时，可向馆员询问。",
-        "conditions": "建议留三十五至六十分钟看展。需要无台阶通行时，可向馆员询问。",
-        "history": "拉斐尔·努涅斯与索莱达·罗曼曾住在这里。故居于一九五〇年列为国家纪念建筑。",
-        "architecture": "进馆前先在街道对侧看看遮阳的木廊。",
+        "duration": "参观展室建议留三十五至六十分钟。",
+        "conditions": "如果需要无台阶通行，出发前可向博物馆询问二楼的到达方式。",
+        "history": "努涅斯曾任哥伦比亚总统，也是国歌的词作者。故居保留了他与索莱达·罗曼共同生活的家庭空间。",
+        "architecture": "木廊为二楼遮阳。站在第二大道对面，可比较开放式走廊和后方室内房间的布局。",
         "culture": "摇椅、钢琴和书桌能看出故居不同房间的用途。",
         "experience": "由第二大道入口进馆，依次看开放的展室。",
         "notice": "在街对面的人行道上拍摄木立面。室内拍照前请先询问馆员。",
@@ -1859,10 +1862,10 @@
         "fees": "Free admission to the public park.",
         "transport": "Walk north from Las Bóvedas to El Cabrero and enter opposite the house museum.",
         "history": "Built in 1994 to mark a century since Rafael Núñez’s death, the park is in El Cabrero.",
-        "architecture": "Plantings, commemorative busts and the chapel set the park apart from the nearby house museum.",
-        "culture": "Look at the chapel and the busts from the park paths. Read the names at the monuments to place them in Cartagena’s history.",
-        "experience": "Look at the chapel and the busts from the park paths. Read the names at the monuments to place them in Cartagena’s history.",
-        "notice": "The park is outdoors. Follow signs at the entrances for opening times.",
+        "architecture": "The plaza paths open views toward the chapel, then narrow between planted areas and freestanding busts.",
+        "culture": "Use the busts and their inscriptions to trace whom the park commemorates.",
+        "experience": "Look back across the park from the chapel side to see how it opens onto the neighborhood.",
+        "notice": "Cross toward the museum only after returning to the Carrera 2 sidewalk.",
         "caption": "Apolo Park",
         "duration": "Allow 20–30 minutes for the paths and monuments.",
         "conditions": "Cross into the park from Carrera 2 and follow the paths away from the road.",
@@ -1912,10 +1915,10 @@
         "fees": "El acceso al parque público es gratuito.",
         "transport": "Camina al norte desde Las Bóvedas hasta El Cabrero y entra frente a la casa museo.",
         "history": "El parque se construyó en 1994 en El Cabrero para conmemorar el centenario de la muerte de Rafael Núñez.",
-        "architecture": "La vegetación, los bustos y la ermita distinguen el parque de la casa museo cercana.",
-        "culture": "Observa la ermita y los bustos desde los senderos. Lee los nombres junto a los monumentos para situarlos en la historia de Cartagena.",
-        "experience": "Observa la ermita y los bustos desde los senderos. Lee los nombres junto a los monumentos para situarlos en la historia de Cartagena.",
-        "notice": "El parque está al aire libre. Consulta el horario señalado en los accesos.",
+        "architecture": "Desde los senderos se abre la vista hacia la ermita. El recorrido luego se estrecha entre zonas verdes y bustos.",
+        "culture": "Lee los nombres de los bustos para reconocer a las personas conmemoradas en el parque.",
+        "experience": "Desde el lado de la ermita, mira cómo el parque se abre hacia el barrio.",
+        "notice": "Vuelve a la acera de la carrera 2 antes de cruzar hacia el museo.",
         "caption": "Parque Apolo",
         "duration": "Reserva de 20 a 30 minutos para los senderos y monumentos.",
         "conditions": "Entra desde la carrera 2 y sigue los senderos que se alejan de la vía.",
@@ -1965,10 +1968,10 @@
         "fees": "公共公园免费进入。",
         "transport": "从拱顶长廊向北步行到埃尔卡夫雷罗，从故居博物馆对面进入。",
         "history": "公园位于埃尔卡夫雷罗街区，一九九四年建成，纪念拉斐尔·努涅斯逝世一百周年。",
-        "architecture": "绿化、人物胸像和小教堂是这处公园的看点。",
-        "culture": "沿步道看小教堂和胸像，可读铭牌了解纪念人物与卡塔赫纳的联系。",
-        "experience": "沿步道看小教堂和胸像，可读铭牌了解纪念人物与卡塔赫纳的联系。",
-        "notice": "公园在户外，开放时间以入口公告为准。",
+        "architecture": "步道先朝小教堂打开视线，再从绿地与独立摆放的胸像之间穿过。",
+        "culture": "读一读胸像旁的铭牌，看看公园纪念了哪些人物。",
+        "experience": "走到小教堂一侧回望，能看出公园怎样与周边街区相接。",
+        "notice": "要去对面的故居，先回到第二大道的人行道再过街。",
         "caption": "阿波罗公园",
         "duration": "建议留二十至三十分钟看步道和纪念设施。",
         "conditions": "从第二大道进入，沿步道走离街道。",
@@ -2046,12 +2049,12 @@
         "feature": "Look from the footpath at how the bronze silhouette changes as you pass the pedestal.",
         "about": "Eladio Gil’s bronze at Puerto Duro",
         "manager": "Cartagena’s heritage institute lists the sculpture in its public-art inventory.",
-        "hours": "The outdoor monument is free to visit. Daylight gives a clear view of the figure and pedestal.",
-        "fees": "The outdoor monument is free to visit. Daylight gives a clear view of the figure and pedestal.",
+        "hours": "Visit in daylight for a clear view of the figure and pedestal.",
+        "fees": "There is no admission charge for the outdoor monument.",
         "transport": "Walk to the Puerto Duro sector on Avenida Venezuela, La Matuna.",
         "history": "Catalina served as an interpreter during the Spanish conquest. Eladio Gil’s sculpture was unveiled in 1974 and moved to Puerto Duro in 2011.",
-        "architecture": "Look from the footpath at how the bronze silhouette changes as you pass the pedestal.",
-        "culture": "Catalina served as an interpreter during the Spanish conquest. Eladio Gil’s sculpture was unveiled in 1974 and moved to Puerto Duro in 2011.",
+        "architecture": "The figure stands above a compact pedestal. A low viewing angle emphasizes the outline of the bronze.",
+        "culture": "The monument commemorates an Indigenous interpreter whose story is tied to the conquest of Cartagena.",
         "experience": "Look from the footpath at how the bronze silhouette changes as you pass the pedestal.",
         "notice": "Use marked pedestrian crossings along Avenida Venezuela.",
         "caption": "India Catalina Monument",
@@ -2099,12 +2102,12 @@
         "feature": "Desde el paso peatonal, observa cómo cambia la silueta de bronce al rodear el pedestal.",
         "about": "El bronce de Eladio Gil en Puerto Duro",
         "manager": "El Instituto de Patrimonio y Cultura de Cartagena incluye la escultura en su inventario de arte público.",
-        "hours": "El monumento exterior es de acceso gratuito. La luz del día permite ver bien la figura y el pedestal.",
-        "fees": "El monumento exterior es de acceso gratuito. La luz del día permite ver bien la figura y el pedestal.",
+        "hours": "Visítalo de día para distinguir bien la figura y el pedestal.",
+        "fees": "El monumento exterior es de acceso gratuito.",
         "transport": "Camina hasta Puerto Duro, sobre la avenida Venezuela en La Matuna.",
         "history": "Catalina fue intérprete durante la conquista española. La obra de Eladio Gil fue inaugurada en 1974 y trasladada a Puerto Duro en 2011.",
-        "architecture": "Desde el paso peatonal, observa cómo cambia la silueta de bronce al rodear el pedestal.",
-        "culture": "Catalina fue intérprete durante la conquista española. La obra de Eladio Gil fue inaugurada en 1974 y trasladada a Puerto Duro en 2011.",
+        "architecture": "La figura se levanta sobre un pedestal compacto. Desde un punto bajo se distingue mejor el contorno del bronce.",
+        "culture": "El monumento recuerda a una intérprete indígena cuya historia está ligada a la conquista de Cartagena.",
         "experience": "Desde el paso peatonal, observa cómo cambia la silueta de bronce al rodear el pedestal.",
         "notice": "Usa los cruces señalizados de la avenida Venezuela.",
         "caption": "Monumento a la India Catalina",
@@ -2152,12 +2155,12 @@
         "feature": "沿广场人行区域换个角度，观察铜像轮廓和基座的关系。",
         "about": "杜罗港广场上的埃拉迪奥·希尔铜雕",
         "manager": "卡塔赫纳遗产与文化研究所将雕像列入公共艺术遗产名录。",
-        "hours": "纪念像位于户外，可免费参观。白天更容易看清人物和基座。",
-        "fees": "纪念像位于户外，可免费参观。白天更容易看清人物和基座。",
+        "hours": "建议白天到访，看清铜像和基座。",
+        "fees": "户外纪念像免费参观。",
         "transport": "沿拉马图纳的委内瑞拉大道步行到杜罗港广场。",
         "history": "卡塔利娜曾在西班牙征服时期担任译员。埃拉迪奥·希尔创作的铜像于一九七四年揭幕，并于二〇一一年迁到杜罗港广场。",
-        "architecture": "沿广场人行区域换个角度，观察铜像轮廓和基座的关系。",
-        "culture": "卡塔利娜曾在西班牙征服时期担任译员。埃拉迪奥·希尔创作的铜像于一九七四年揭幕，并于二〇一一年迁到杜罗港广场。",
+        "architecture": "铜像立在紧凑的基座上，从较低的角度仰看，人物的轮廓更清楚。",
+        "culture": "纪念像纪念一位原住民译员，她的经历与卡塔赫纳的征服史相连。",
         "experience": "沿广场人行区域换个角度，观察铜像轮廓和基座的关系。",
         "notice": "横过委内瑞拉大道时走标示的人行横道。",
         "caption": "卡塔利娜纪念像",
@@ -2611,140 +2614,7 @@
         "conditions": "Las sendas son exteriores y hay bordillos en los cruces con la calle.",
         "hours": "Visítalo de día para ver la estatua y las fachadas. Cada museo del entorno tiene su propio horario.",
         "fees": "El parque es de acceso gratuito. Las entradas a recintos cercanos se consultan por separado.",
-        "transport": "Desde la Catedral baja hacia la carrera 4 y entra por el lado del Museo del Oro Zenú.",
-        "history": "La antigua plaza mayor es hoy un jardín público presidido por la estatua ecuestre de Simón Bolívar.",
-        "architecture": "Los árboles enmarcan el pedestal y dejan entrever los balcones del perímetro.",
-        "notice": "Deja libre el paso frente al Museo del Oro cuando haya grupos.",
-        "caption": "La estatua ecuestre de Bolívar entre los árboles del parque.",
-        "route": [
-          "Entra por el lado de la Catedral.",
-          "Rodea la estatua y compara los perfiles del caballo.",
-          "Sal hacia el Museo del Oro o el Palacio de la Inquisición."
-        ],
-        "photo": [
-          "Usa los árboles como marco para el monumento.",
-          "Toma una vista lateral cuando la luz deje ver el relieve del pedestal."
-        ],
-        "stay": [
-          "Alójate en el Centro Histórico si vas a combinar varios museos a pie."
-        ],
-        "advice": "Entra por el lado de la Catedral.",
-        "feature": "Los árboles enmarcan el pedestal y dejan entrever los balcones del perímetro.",
-        "about": "El parque arbolado ocupa una manzana del centro histórico y ofrece perspectivas distintas de los edificios que lo rodean.",
-        "culture": "La antigua plaza mayor es hoy un jardín público presidido por la estatua ecuestre de Simón Bolívar.",
-        "experience": "Rodea la estatua y compara los perfiles del caballo.",
-        "faq": [
-          [
-            "¿Cuándo conviene ir?",
-            "Visítalo de día para ver la estatua y las fachadas. Cada museo del entorno tiene su propio horario."
-          ],
-          [
-            "¿Cuesta entrar?",
-            "El parque es de acceso gratuito. Las entradas a recintos cercanos se consultan por separado."
-          ],
-          [
-            "¿Cómo llego?",
-            "Desde la Catedral baja hacia la carrera 4 y entra por el lado del Museo del Oro Zenú."
-          ],
-          [
-            "¿Qué debo observar?",
-            "Rodea la estatua y compara los perfiles del caballo."
-          ],
-          [
-            "¿Cuánto tiempo reservo?",
-            "Deja entre 15 y 25 minutos para bordear el jardín y ver la estatua."
-          ]
-        ]
-      },
-      "en": {
-        "title": "Parque de Bolívar",
-        "subtitle": "A shaded break between the cathedral and the Zenú Gold Museum",
-        "scene": "This leafy park occupies a block of the historic center and gives different views of the buildings around it.",
-        "manager": "The District of Cartagena de Indias oversees the park’s public space.",
-        "duration": "Allow 15 to 25 minutes to walk around the garden and see the statue.",
-        "conditions": "The paths are outdoors and the street crossings have curbs.",
-        "hours": "Go in daylight to see the statue and façades. The nearby museums set their own hours.",
-        "fees": "Entry to the park is free. Check admission for neighboring sites separately.",
-        "transport": "From the cathedral, head toward Carrera 4 and enter on the Zenú Gold Museum side.",
-        "history": "The former main square is now a public garden centered on the equestrian statue of Simón Bolívar.",
-        "architecture": "Trees frame the pedestal and offer glimpses of the balconies on the perimeter.",
-        "notice": "When groups gather outside the Gold Museum, keep the pedestrian route clear.",
-        "caption": "Bolívar’s equestrian statue among the park’s trees.",
-        "route": [
-          "Enter from the cathedral side.",
-          "Circle the statue and compare the profiles of the horse.",
-          "Leave toward the Gold Museum or Palace of the Inquisition."
-        ],
-        "photo": [
-          "Use the trees to frame the monument.",
-          "Try a side view when light reveals the relief on the pedestal."
-        ],
-        "stay": [
-          "Stay in the historic center if you plan to visit several museums on foot."
-        ],
-        "advice": "Enter from the cathedral side.",
-        "feature": "Trees frame the pedestal and offer glimpses of the balconies on the perimeter.",
-        "about": "This leafy park occupies a block of the historic center and gives different views of the buildings around it.",
-        "culture": "The former main square is now a public garden centered on the equestrian statue of Simón Bolívar.",
-        "experience": "Circle the statue and compare the profiles of the horse.",
-        "faq": [
-          [
-            "When should I go?",
-            "Go in daylight to see the statue and façades. The nearby museums set their own hours."
-          ],
-          [
-            "Is there an admission charge?",
-            "Entry to the park is free. Check admission for neighboring sites separately."
-          ],
-          [
-            "How do I get there?",
-            "From the cathedral, head toward Carrera 4 and enter on the Zenú Gold Museum side."
-          ],
-          [
-            "What should I look for?",
-            "Circle the statue and compare the profiles of the horse."
-          ],
-          [
-            "How long should I allow?",
-            "Allow 15 to 25 minutes to walk around the garden and see the statue."
-          ]
-        ]
-      },
-      "zh": {
-        "title": "玻利瓦尔公园",
-        "subtitle": "在主教座堂和泽努黄金博物馆之间找一处树荫",
-        "scene": "公园占据老城的一个街块，绕行时可以从不同角度看周边建筑。",
-        "manager": "卡塔赫纳市政府负责这处公园的公共空间。",
-        "duration": "绕花园看雕像可留15至25分钟。",
-        "conditions": "步道在室外，与街道相接处有路缘。",
-        "hours": "白天适合看雕像和周边立面。附近各博物馆有自己的开放时间。",
-        "fees": "公园免费，周边场馆的门票另行查询。",
-        "transport": "从主教座堂朝第四大道走，从泽努黄金博物馆一侧进入。",
-        "history": "昔日的主广场如今是公共花园，中央立着西蒙·玻利瓦尔骑马像。",
-        "architecture": "树木环绕雕像底座，从树隙可以看见广场周边的阳台。",
-        "notice": "黄金博物馆门前有团队集合时，给步行的人留出通道。",
-        "caption": "玻利瓦尔公园树木间的骑马像。",
-        "route": [
-          "从主教座堂一侧走进公园。",
-          "绕雕像比较马匹的侧面轮廓。",
-          "从黄金博物馆或宗教裁判所宫一侧离开。"
-        ],
-        "photo": [
-          "用树木框住雕像。",
-          "底座浮雕有侧光时拍一张侧面照。"
-        ],
-        "stay": [
-          "打算步行连逛几间博物馆，可住在老城。"
-        ],
-        "advice": "从主教座堂一侧走进公园。",
-        "feature": "树木环绕雕像底座，从树隙可以看见广场周边的阳台。",
-        "about": "公园占据老城的一个街块，绕行时可以从不同角度看周边建筑。",
-        "culture": "昔日的主广场如今是公共花园，中央立着西蒙·玻利瓦尔骑马像。",
-        "experience": "绕雕像比较马匹的侧面轮廓。",
-        "faq": [
-          [
-            "什么时间去合适？",
-            "白天适合看雕像和周边立面。附近各博物馆有自己的开放时间。"
+        "transport"…1850 tokens truncated…边立面。附近各博物馆有自己的开放时间。"
           ],
           [
             "进去要付费吗？",
