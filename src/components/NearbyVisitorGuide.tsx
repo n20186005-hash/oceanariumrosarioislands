@@ -5,6 +5,9 @@ import type { NearbyLocale } from '@/lib/nearby';
 import { visitorGuide, type GuideSlug } from '@/lib/visitorGuide';
 
 const ratings: Partial<Record<GuideSlug, {score: number; count: number; url: string; checked: string; provider?: string}>> = {
+  'parque-del-centenario': { score: 4.4, count: 4791, url: 'https://www.google.com/maps/search/?api=1&query=Parque+del+Centenario%2C+Getseman%C3%AD%2C+Cartagena+de+Indias%2C+Bol%C3%ADvar%2C+Colombia&query_place_id=ChIJESaXJZ4v9o4RcMpl1r0H14E', checked: '2026-12-11', provider: 'Google Maps' },
+  'plaza-santo-domingo': { score: 4.6, count: 10871, url: 'https://www.google.com/maps/search/?api=1&query=Plaza+de+Santo+Domingo%2C+Centro+Hist%C3%B3rico%2C+Cartagena+de+Indias%2C+Bol%C3%ADvar%2C+Colombia&query_place_id=ChIJK5gNOqAv9o4ROBqrL_clHwU', checked: '2026-12-11', provider: 'Google Maps' },
+  'teatro-adolfo-mejia': { score: 4.4, count: 79, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d7212413-Reviews-Teatro_Adolfo_Mejia_Teatro_Heredia-Cartagena_Cartagena_District_Bolivar_Departmen.html', checked: '2026-12-11', provider: 'Tripadvisor' },
   'plaza-de-la-aduana': { score: 4.6, count: 3280, url: 'https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Aduana+Cartagena&query_place_id=ChIJsfwXWHUv9o4R-yrFJEjioNs', checked: '2026-12-11', provider: 'Google Maps' },
   'castillo-san-felipe': { score: 4.4, count: 13284, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
   'boca-del-puente': { score: 4.2, count: 2730, url: 'https://www.tripadvisor.com/Attraction_Review-g297476-d555214-Reviews-Walled_City_of_Cartagena-Cartagena_Cartagena_District_Bolivar_Department.html', checked: '2026-12-11' },
@@ -72,12 +75,12 @@ export default function NearbyVisitorGuide({ slug, locale }: { slug: GuideSlug; 
   const score = rating?.score.toLocaleString(numberLocale, { minimumFractionDigits: 1 });
   const count = rating?.count.toLocaleString(numberLocale);
   const reviewCountLabel = { en: 'reviews', es: 'opiniones', zh: '条评价' }[locale];
-  const sourceDate = slug === 'plaza-santisima-trinidad' || slug === 'convento-la-popa' || slug === 'plaza-de-la-aduana'
+  const sourceDate = slug === 'plaza-santisima-trinidad' || slug === 'convento-la-popa' || slug === 'plaza-de-la-aduana' || slug === 'parque-del-centenario' || slug === 'plaza-santo-domingo' || slug === 'teatro-adolfo-mejia'
     ? '2026-12-11' : '2026-11-24';
   const map = p.map;
   const url = 'https://www.oceanariumrosarioislands.com';
   const titleWith = (label: string) => label + (locale === 'zh' ? '' : ' ') + c.title;
-  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
+  const types: Record<string, string> = { boat: w.boat, castle: w.castle, wall: w.wallType, naval: w.naval, history: w.historyType, claver: w.claver, zenu: w.zenu, aviary: w.aviary, island: { en:'Inhabited island or island retreat', es:'Isla habitada o isla de estancia', zh:'居民岛或海岛游览区' }[locale], bay: { en:'Lagoon and anchorage',es:'Ciénaga y fondeadero',zh:'潟湖与停泊区' }[locale], beach: { en:'Coastal beach sector',es:'Sector de playa',zh:'沿岸沙滩区' }[locale], heritage:w.wallType, park: { en: 'Public park', es: 'Parque público', zh: '公共公园' }[locale], theatre: { en: 'Theatre', es: 'Teatro', zh: '剧院' }[locale], plaza: { en: 'Public square', es: 'Plaza pública', zh: '公共广场' }[locale], convent: { en: 'Convent and sanctuary', es: 'Convento y santuario', zh: '修道院和圣所' }[locale] };
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [

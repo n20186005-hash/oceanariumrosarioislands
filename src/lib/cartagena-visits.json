@@ -542,5 +542,542 @@
         ]
       }
     }
+  },
+  "parque-del-centenario": {
+    "address": "Parque del Centenario, Getsemaní, Cartagena de Indias, Bolívar, Colombia",
+    "group": "park",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Parque_del_Centenario%2C_Cartagena_01.jpg",
+    "authority": "Distrito de Cartagena de Indias",
+    "source": "https://www.cartagena.gov.co/noticias/cartagena-fortalece-atencion-visitante-inauguracion-nuevo-centro-atencion-turista-cat-parque-centenario-0",
+    "related": [
+      "plaza-santisima-trinidad",
+      "boca-del-puente"
+    ],
+    "copy": {
+      "es": {
+        "title": "Parque del Centenario",
+        "subtitle": "Un paseo sombreado entre Getsemaní y la ciudad amurallada",
+        "scene": "Cruza el arco de entrada y cambia el ruido de la avenida por los senderos bajo los árboles.",
+        "advice": "Haz la parada antes de entrar a Getsemaní y reserva unos minutos para el centro de atención al turista si está abierto.",
+        "feature": "Los senderos arbolados y las entradas monumentales definen el recorrido.",
+        "about": "El parque ocupa un punto de paso entre el casco amurallado y Getsemaní.",
+        "manager": "El Distrito de Cartagena de Indias gestiona este espacio público.",
+        "duration": "Reserva de 20 a 35 minutos.",
+        "conditions": "Hay senderos pavimentados y cambios de nivel junto a algunas entradas.",
+        "hours": "Visítalo de día y sigue el horario indicado en las puertas.",
+        "fees": "El paseo por el parque es gratuito.",
+        "transport": "Desde la Torre del Reloj cruza hacia Getsemaní por el paso peatonal señalizado y busca la entrada del parque.",
+        "history": "El nombre conmemora el centenario de la independencia de Cartagena.",
+        "architecture": "Mira cómo el arco enmarca el sendero central al acercarte desde la acera.",
+        "culture": "El centro de atención al turista del parque orienta a quienes siguen hacia el casco histórico.",
+        "experience": "Recorre el sendero central primero y vuelve por otro camino bajo los árboles.",
+        "notice": "Observa a los animales a distancia y no les des comida.",
+        "caption": "Entrada y sendero del Parque del Centenario, Cartagena.",
+        "route": [
+          "Entra por el arco desde el lado de la Torre del Reloj.",
+          "Recorre el sendero central y detente en una zona sombreada.",
+          "Sal hacia Getsemaní y continúa a la Plaza de la Trinidad."
+        ],
+        "photo": [
+          "Encuadra el arco desde el sendero interior.",
+          "En un camino lateral, busca una línea de árboles que muestre la profundidad del parque."
+        ],
+        "stay": [
+          "Desde Getsemaní puedes llegar al parque caminando y seguir al centro amurallado."
+        ],
+        "faq": [
+          [
+            "¿Se paga entrada?",
+            "El acceso al parque es gratuito."
+          ],
+          [
+            "¿Dónde puedo pedir orientación?",
+            "Busca el centro de atención al turista dentro del parque."
+          ],
+          [
+            "¿Cómo lo combino con Getsemaní?",
+            "Sal hacia el barrio y continúa a la Plaza de la Trinidad."
+          ],
+          [
+            "¿Cuánto tiempo le dedico?",
+            "De 20 a 35 minutos permiten recorrer más de un sendero."
+          ],
+          [
+            "¿Puedo alimentar a los animales?",
+            "Obsérvalos a distancia y dales espacio."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Centenario Park",
+        "subtitle": "A shaded walk between Getsemaní and the walled city",
+        "scene": "Pass through the entry arch and leave the avenue behind for paths under the trees.",
+        "advice": "Stop before entering Getsemaní and allow a few minutes for the tourist information centre if it is open.",
+        "feature": "Tree-lined paths and monumental entrances shape the walk.",
+        "about": "The park sits between the walled centre and Getsemaní.",
+        "manager": "The District of Cartagena de Indias manages this public space.",
+        "duration": "Allow 20 to 35 minutes.",
+        "conditions": "Paved paths have changes of level near some entrances.",
+        "hours": "Visit during daylight and follow the hours posted on the gates.",
+        "fees": "The park is free to enter.",
+        "transport": "From the Clock Tower, take the marked pedestrian crossing toward Getsemaní and look for the park entrance.",
+        "history": "The name commemorates the centenary of Cartagena’s independence.",
+        "architecture": "From the pavement, notice how the entry arch frames the central path.",
+        "culture": "The tourist information centre in the park helps visitors continuing to the historic centre.",
+        "experience": "Follow the central path first, then return along a different path under the trees.",
+        "notice": "Watch animals from a distance and leave them to feed on their own.",
+        "caption": "Entrance and path at Centenario Park, Cartagena.",
+        "route": [
+          "Enter through the arch from the Clock Tower side.",
+          "Walk along the central path and pause in the shade.",
+          "Exit toward Getsemaní and continue to Trinidad Square."
+        ],
+        "photo": [
+          "Frame the arch from the path inside the park.",
+          "From a side path, use a line of trees to show the depth of the park."
+        ],
+        "stay": [
+          "Getsemaní is within walking distance of the park and has foot access onward to the walled centre."
+        ],
+        "faq": [
+          [
+            "Is there an admission charge?",
+            "The park is free to enter."
+          ],
+          [
+            "Where can I ask for directions?",
+            "Look for the tourist information centre inside the park."
+          ],
+          [
+            "How do I combine it with Getsemaní?",
+            "Use the exit toward the neighborhood and continue to Trinidad Square."
+          ],
+          [
+            "How much time should I allow?",
+            "Twenty to thirty-five minutes is enough for more than one path."
+          ],
+          [
+            "Can I feed the animals?",
+            "Watch from a distance and give them room."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "百年纪念公园",
+        "subtitle": "连接赫特马尼与古城的林荫步道",
+        "scene": "穿过入口拱门，从车道旁走进树荫下的步道。",
+        "advice": "进赫特马尼前可在此停留，游客服务中心开放时可以顺路进去。",
+        "feature": "林荫步道和纪念性入口构成了公园的游览轴线。",
+        "about": "公园位于古城与赫特马尼之间。",
+        "manager": "这处公共空间由卡塔赫纳市辖区管理。",
+        "duration": "建议留二十至三十五分钟。",
+        "conditions": "园内有铺装步道，部分入口有高差。",
+        "hours": "选白天到访，通行时间以入口公告为准。",
+        "fees": "公园免费进入。",
+        "transport": "从钟楼沿标示的人行横道往赫特马尼方向走，找公园入口。",
+        "history": "公园名称纪念卡塔赫纳独立一百周年。",
+        "architecture": "从路边看，入口拱门把主步道框在中间。",
+        "culture": "园内的游客服务中心为继续游览古城的旅客提供指引。",
+        "experience": "先走主步道，再从另一条林荫小路折回。",
+        "notice": "与动物保持距离，避免投喂。",
+        "caption": "卡塔赫纳百年纪念公园的入口和步道。",
+        "route": [
+          "从钟楼一侧的拱门进入。",
+          "沿主步道前行，在树荫下稍作停留。",
+          "从赫特马尼方向离开，继续去圣三一广场。"
+        ],
+        "photo": [
+          "从园内步道拍入口拱门。",
+          "在侧道沿树列取景，拍出公园纵深。"
+        ],
+        "stay": [
+          "住在赫特马尼可以步行到公园，并从这里继续去城墙内的古城。"
+        ],
+        "faq": [
+          [
+            "要买票吗？",
+            "公园免费进入。"
+          ],
+          [
+            "在哪里问路？",
+            "可以找园内的游客服务中心。"
+          ],
+          [
+            "怎么与赫特马尼一起游览？",
+            "从面向赫特马尼的出口离园，继续走到圣三一广场。"
+          ],
+          [
+            "应该留多久？",
+            "二十至三十五分钟足够走一两条步道。"
+          ],
+          [
+            "可以喂动物吗？",
+            "请在远处观察，留出活动空间。"
+          ]
+        ]
+      }
+    },
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_del_Centenario,_Cartagena_01.jpg",
+    "sources": [
+      "https://www.cartagena.gov.co/noticias/cartagena-fortalece-atencion-visitante-inauguracion-nuevo-centro-atencion-turista-cat-parque-centenario-0"
+    ]
+  },
+  "plaza-santo-domingo": {
+    "address": "Plaza de Santo Domingo, Centro Histórico, Cartagena de Indias, Bolívar, Colombia",
+    "group": "plaza",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Plaza_Santo_Domingo%2C_Cartagena.jpg",
+    "authority": "Distrito de Cartagena de Indias",
+    "source": "https://colombia.travel/es/cartagena-de-indias/la-plaza-de-santo-domingo",
+    "related": [
+      "plaza-de-la-aduana",
+      "museo-oro-zenu"
+    ],
+    "copy": {
+      "es": {
+        "title": "Plaza de Santo Domingo",
+        "subtitle": "La escultura de Botero y una plaza del casco antiguo",
+        "scene": "Al salir de la calle estrecha, la plaza abre una vista de la iglesia y de la figura reclinada de Botero.",
+        "advice": "Ve temprano para ver la escultura con más espacio alrededor o al final del día para sentarte en una terraza.",
+        "feature": "La escultura de bronce y las fachadas de la plaza destacan desde ángulos distintos.",
+        "about": "La plaza es un espacio público del Centro Histórico y está junto a la iglesia de Santo Domingo.",
+        "manager": "El Distrito de Cartagena de Indias regula el uso del espacio público en la plaza.",
+        "duration": "Reserva 15 a 30 minutos para ver la plaza y la escultura.",
+        "conditions": "El suelo es de piedra y algunos pasos se estrechan junto a las terrazas.",
+        "hours": "La plaza se visita al aire libre. La iglesia y las terrazas tienen horarios propios.",
+        "fees": "El acceso público a la plaza es gratuito. El consumo en las terrazas se paga aparte.",
+        "transport": "Camina desde el Parque de Bolívar por las calles del Centro Histórico hacia la iglesia de Santo Domingo.",
+        "history": "El lugar toma su nombre del conjunto religioso vecino. La presencia de la obra de Botero añade una pieza de arte contemporáneo al entorno histórico.",
+        "architecture": "Desde el borde opuesto a la iglesia, mira la relación entre la fachada, la escultura y el espacio peatonal.",
+        "culture": "La figura reclinada de Fernando Botero se conoce como Gertrudis.",
+        "experience": "Mira la escultura primero de frente y después desde un lateral para observar su volumen.",
+        "notice": "Deja paso entre las mesas y mantén libre la entrada de la iglesia.",
+        "caption": "La Plaza de Santo Domingo, en Cartagena de Indias.",
+        "route": [
+          "Entra desde las calles que llegan del Parque de Bolívar.",
+          "Rodea la escultura de Gertrudis y mira la fachada de la iglesia.",
+          "Sal por una calle lateral para seguir hacia el centro amurallado."
+        ],
+        "photo": [
+          "Desde un borde, incluye a Gertrudis y la fachada en el encuadre.",
+          "Para una toma de la escultura, acércate desde un lado sin bloquear el paso."
+        ],
+        "stay": [
+          "Alojarte en el Centro Histórico permite regresar a pie después de cenar en la zona."
+        ],
+        "faq": [
+          [
+            "¿Se paga entrada?",
+            "El espacio público es gratuito."
+          ],
+          [
+            "¿Qué obra se ve aquí?",
+            "La figura reclinada de Botero conocida como Gertrudis."
+          ],
+          [
+            "¿Es el mismo acceso que el de la iglesia?",
+            "La plaza es exterior y la iglesia tiene entrada y horario propios."
+          ],
+          [
+            "¿Cuándo conviene hacer fotos?",
+            "Ve temprano si quieres más espacio alrededor de la escultura."
+          ],
+          [
+            "¿Cuánto dura la parada?",
+            "De 15 a 30 minutos para recorrer la plaza; añade tiempo si comes allí."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Santo Domingo Square",
+        "subtitle": "Botero’s sculpture in a square in the old city",
+        "scene": "The narrow street gives way to a square with views of the church and Botero’s reclining figure.",
+        "advice": "Come early for more room around the sculpture, or later to sit at an outdoor table.",
+        "feature": "The bronze figure and the square’s façades stand out from different angles.",
+        "about": "This public square in the historic centre adjoins the Church of Santo Domingo.",
+        "manager": "The District of Cartagena de Indias regulates public space in the square.",
+        "duration": "Allow 15 to 30 minutes for the square and sculpture.",
+        "conditions": "The paving is stone and passages can narrow near outdoor tables.",
+        "hours": "The square is outdoors. The church and restaurants keep their own hours.",
+        "fees": "The public square is free. Food and drinks at the terraces cost extra.",
+        "transport": "Walk from Bolívar Park through the historic-centre streets toward the Church of Santo Domingo.",
+        "history": "The square takes its name from the adjoining religious complex. Botero’s sculpture adds a contemporary work to the historic setting.",
+        "architecture": "From the edge opposite the church, look at how the façade, sculpture and pedestrian space fit together.",
+        "culture": "Fernando Botero’s reclining figure is known as Gertrudis.",
+        "experience": "See the figure from the front and then from the side to appreciate its volume.",
+        "notice": "Leave room between tables and keep the church entrance clear.",
+        "caption": "Santo Domingo Square in Cartagena de Indias.",
+        "route": [
+          "Enter from the streets leading from Bolívar Park.",
+          "Walk around Gertrudis and face the church façade.",
+          "Take a side street to continue through the walled centre."
+        ],
+        "photo": [
+          "From one edge, frame Gertrudis with the church façade.",
+          "Approach the sculpture from the side for a close view while leaving room to pass."
+        ],
+        "stay": [
+          "Staying in the historic centre makes it easy to walk back after dinner near the square."
+        ],
+        "faq": [
+          [
+            "Is there admission?",
+            "The public square is free."
+          ],
+          [
+            "What artwork stands here?",
+            "Botero’s reclining figure, known as Gertrudis."
+          ],
+          [
+            "Does the church use the same access?",
+            "The square is outside. The church has its own entrance and hours."
+          ],
+          [
+            "When should I take photos?",
+            "Come early for more space around the sculpture."
+          ],
+          [
+            "How long should I stop?",
+            "Allow 15 to 30 minutes for the square, plus time if you plan to eat."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "圣多明各广场",
+        "subtitle": "老城广场上的博特罗雕塑",
+        "scene": "从窄街走出来，广场上就能看到教堂和博特罗创作的躺卧人物。",
+        "advice": "想在雕塑周围有更多取景空间，可以早些来。想坐露台，可把广场排在傍晚。",
+        "feature": "铜雕和四周的立面可以从不同角度欣赏。",
+        "about": "广场位于历史中心，紧邻圣多明各教堂。",
+        "manager": "卡塔赫纳市辖区负责广场公共空间的使用管理。",
+        "duration": "看广场和雕塑建议留十五至三十分钟。",
+        "conditions": "地面为石铺，室外餐桌附近部分通道较窄。",
+        "hours": "广场在户外。教堂和餐饮露台各有开放安排。",
+        "fees": "公共广场免费进入。露台用餐另付。",
+        "transport": "从玻利瓦尔公园沿历史中心街道步行，朝圣多明各教堂方向走。",
+        "history": "广场因旁边的宗教建筑群得名。博特罗的雕塑在历史街区中加入了一件当代作品。",
+        "architecture": "站在教堂对面的广场边缘，可以一起观察立面、雕塑和步行空间。",
+        "culture": "费尔南多·博特罗创作的躺卧人物通常称为赫特鲁迪斯。",
+        "experience": "先正面看雕塑，再转到侧面观察人物体量。",
+        "notice": "桌椅之间给他人留出通道，避免挡住教堂入口。",
+        "caption": "卡塔赫纳的圣多明各广场。",
+        "route": [
+          "从玻利瓦尔公园方向的街巷进入。",
+          "绕着赫特鲁迪斯铜雕走半圈，再看教堂立面。",
+          "从一侧小街出去，继续游览城墙内的老城。"
+        ],
+        "photo": [
+          "在广场边缘把雕塑和教堂立面放进同一画面。",
+          "从侧面靠近雕塑取近景，给行人留出空间。"
+        ],
+        "stay": [
+          "住在历史中心可以在广场附近用餐后步行回去。"
+        ],
+        "faq": [
+          [
+            "要买票吗？",
+            "公共广场免费。"
+          ],
+          [
+            "这里有哪件艺术品？",
+            "博特罗的躺卧人物雕塑赫特鲁迪斯。"
+          ],
+          [
+            "广场和教堂从同一个入口进吗？",
+            "广场在户外，教堂另有入口和开放时间。"
+          ],
+          [
+            "几点拍照合适？",
+            "想在雕塑周围留出更多取景空间，可以早点去。"
+          ],
+          [
+            "应该停留多久？",
+            "看广场约十五至三十分钟，用餐另留时间。"
+          ]
+        ]
+      }
+    },
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_Santo_Domingo,_Cartagena.jpg",
+    "sources": [
+      "https://colombia.travel/es/cartagena-de-indias/la-plaza-de-santo-domingo"
+    ]
+  },
+  "teatro-adolfo-mejia": {
+    "address": "Teatro Adolfo Mejía, Plaza de la Merced, Cartagena de Indias, Bolívar, Colombia",
+    "group": "theatre",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Teatro_Heredia_Cartagena-20240820.jpg",
+    "authority": "Instituto de Patrimonio y Cultura de Cartagena (IPCC)",
+    "source": "https://convocatorias.ipcc.gov.co/TemporadaTam2026",
+    "related": [
+      "plaza-santo-domingo",
+      "plaza-de-la-aduana"
+    ],
+    "copy": {
+      "en": {
+        "title": "Adolfo Mejía Theatre",
+        "subtitle": "Historic theatre on Plaza de la Merced",
+        "scene": "The façade faces the open plaza, where you can step back to see the entrance and upper windows together.",
+        "advice": "Choose a performance first if you want to see the auditorium. Leave the square as a stop on your old-town walk if the doors are closed.",
+        "feature": "Inside, the tiers of boxes direct attention to the stage and the painted ceiling.",
+        "about": "The Teatro Adolfo Mejía, formerly Teatro Heredia, is a performance venue in Cartagena’s historic centre.",
+        "manager": "Cartagena’s Institute of Heritage and Culture coordinates the theatre’s cultural season with the venue.",
+        "duration": "Allow 15 minutes for the exterior and the advertised duration for a performance.",
+        "conditions": "The public approach is paved. Ask the venue about seating and step-free entry before booking.",
+        "hours": "Admission to the auditorium follows the advertised event or guided-visit schedule.",
+        "fees": "Check the listing for the specific event; booking and prices are set for each programme.",
+        "transport": "Walk to Plaza de la Merced from the old town’s central streets and look for the theatre entrance facing the square.",
+        "history": "The former Teatro Heredia remains a working performance venue under its current name, honouring the Colombian composer Adolfo Mejía.",
+        "architecture": "Outside, compare the central entrance with the symmetrical bays of the façade.",
+        "culture": "The cultural season includes locally programmed stage works.",
+        "experience": "If your ticket includes auditorium access, look up at the ceiling before the performance begins.",
+        "notice": "Follow staff directions on photography and arrival time.",
+        "caption": "The façade of the Adolfo Mejía Theatre in Cartagena.",
+        "route": [
+          "Approach across Plaza de la Merced.",
+          "Pause opposite the main doors for a full view of the façade.",
+          "Follow the venue’s entry signs if attending an event, or continue through the nearby old-town streets."
+        ],
+        "photo": [
+          "Frame the main entrance from the opposite edge of the square.",
+          "Use a diagonal view to show the front and side of the building together."
+        ],
+        "stay": [
+          "A room in the walled centre makes the return walk short after a performance."
+        ],
+        "faq": [
+          [
+            "Does my ticket cover a guided tour?",
+            "Check the exact event listing. A show ticket covers that performance."
+          ],
+          [
+            "Do I need a ticket for the exterior?",
+            "You can view the façade from the public square."
+          ],
+          [
+            "Which name should I search for?",
+            "Use Teatro Adolfo Mejía in Cartagena. The older name is Teatro Heredia."
+          ],
+          [
+            "How early should I arrive?",
+            "Allow time for check-in and follow the doors-open time on the ticket."
+          ],
+          [
+            "Can I photograph the auditorium?",
+            "Follow the event’s photography instructions and ask staff before taking photos."
+          ]
+        ]
+      },
+      "es": {
+        "title": "Teatro Adolfo Mejía",
+        "subtitle": "Un teatro histórico frente a la Plaza de la Merced",
+        "scene": "La fachada da a la plaza abierta, desde donde se ven juntas la entrada y las ventanas altas.",
+        "advice": "Si quieres ver la sala, elige primero una función. Si las puertas están cerradas, conserva la plaza como parada en el paseo por el centro.",
+        "feature": "Los palcos de la sala dirigen la mirada hacia el escenario y el techo pintado.",
+        "about": "El Teatro Adolfo Mejía, antes Teatro Heredia, es una sala de espectáculos del Centro Histórico de Cartagena.",
+        "manager": "El Instituto de Patrimonio y Cultura de Cartagena coordina la temporada cultural con el teatro.",
+        "duration": "Calcula 15 minutos para el exterior y la duración anunciada si vas a una función.",
+        "conditions": "El acceso por la plaza está pavimentado. Consulta al teatro por los asientos y el ingreso sin escalones antes de reservar.",
+        "hours": "El acceso a la sala sigue la agenda publicada de funciones o visitas guiadas.",
+        "fees": "Consulta la ficha del evento. Las entradas y sus precios se fijan por programa.",
+        "transport": "Camina hasta la Plaza de la Merced desde las calles del centro y busca la entrada del teatro frente a la plaza.",
+        "history": "El antiguo Teatro Heredia sigue en funcionamiento con el nombre del compositor colombiano Adolfo Mejía.",
+        "architecture": "En el exterior, compara la entrada central con la simetría de los tramos laterales.",
+        "culture": "La temporada cultural incluye montajes escénicos de programación local.",
+        "experience": "Si tu entrada permite acceder a la sala, mira el techo antes de que empiece la función.",
+        "notice": "Sigue las indicaciones del personal sobre fotografía y hora de ingreso.",
+        "caption": "Fachada del Teatro Adolfo Mejía en Cartagena.",
+        "route": [
+          "Cruza la Plaza de la Merced hacia el teatro.",
+          "Detente frente a las puertas principales para ver la fachada completa.",
+          "Sigue las indicaciones de entrada si asistes a un evento, o continúa por las calles cercanas."
+        ],
+        "photo": [
+          "Encuadra la entrada principal desde el borde opuesto de la plaza.",
+          "Busca un ángulo en diagonal que muestre el frente y un costado."
+        ],
+        "stay": [
+          "Dormir en el centro amurallado facilita el regreso a pie después de la función."
+        ],
+        "faq": [
+          [
+            "¿La entrada incluye una visita guiada?",
+            "Consulta la ficha del evento. La entrada a una función cubre ese espectáculo."
+          ],
+          [
+            "¿Necesito entrada para ver el exterior?",
+            "La fachada se puede ver desde la plaza pública."
+          ],
+          [
+            "¿Qué nombre busco en el mapa?",
+            "Busca Teatro Adolfo Mejía en Cartagena. Su nombre anterior es Teatro Heredia."
+          ],
+          [
+            "¿Con cuánta antelación llego?",
+            "Deja tiempo para el control de entrada y sigue la hora de apertura indicada en el billete."
+          ],
+          [
+            "¿Puedo fotografiar la sala?",
+            "Sigue las normas del evento y consulta al personal antes de hacer fotos."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "阿道弗·梅希亚剧院",
+        "subtitle": "梅尔塞德广场上的历史剧院",
+        "scene": "剧院立面正对开阔广场。稍往后站，可以一起看清入口和上方的窗户。",
+        "advice": "想看剧场内部，可以先选一场演出。如果剧院关门，也可以在老城散步时顺路看广场和立面。",
+        "feature": "室内层层包厢把视线引向舞台和绘有图案的天花板。",
+        "about": "阿道弗·梅希亚剧院旧称埃雷迪亚剧院，是卡塔赫纳历史中心的演出场所。",
+        "manager": "卡塔赫纳遗产与文化研究所与剧院共同协调演出季。",
+        "duration": "看外观约需十五分钟。入场观演另按节目时长安排。",
+        "conditions": "广场通道已铺装。需要无台阶入场或指定座位时，订票前向剧院咨询。",
+        "hours": "剧场入场按公布的演出或导览时间安排。",
+        "fees": "各场演出独立安排售票及价格，购票前查看该场公告。",
+        "transport": "沿老城中心街道走到梅尔塞德广场，剧院入口就在面向广场的一侧。",
+        "history": "原埃雷迪亚剧院至今仍举行演出，现名纪念哥伦比亚作曲家阿道弗·梅希亚。",
+        "architecture": "看外观时，留意中央入口和左右对称的立面。",
+        "culture": "剧院的演出季也为本地舞台作品安排场次。",
+        "experience": "如果已购票入场，可以在开演前抬头看天花板。",
+        "notice": "拍照和入场时间按现场人员指引。",
+        "caption": "卡塔赫纳阿道弗·梅希亚剧院的外立面。",
+        "route": [
+          "穿过梅尔塞德广场走向剧院。",
+          "在正门对面停留，看完整立面。",
+          "有演出就按现场标识入场，否则沿附近街道继续游览。"
+        ],
+        "photo": [
+          "从广场对面拍主入口。",
+          "找一个斜角，把正立面和一侧墙面同时拍进去。"
+        ],
+        "stay": [
+          "住在城墙内，散场后可以步行返回。"
+        ],
+        "faq": [
+          [
+            "演出票包含导览吗？",
+            "请看该活动的说明。演出票对应所购场次。"
+          ],
+          [
+            "看外观要买票吗？",
+            "从公共广场就能看到剧院立面。"
+          ],
+          [
+            "地图上应该搜哪个名字？",
+            "搜索卡塔赫纳阿道弗·梅希亚剧院。埃雷迪亚剧院是旧称。"
+          ],
+          [
+            "要提前多久到？",
+            "按票面开门时间到场，并预留验票时间。"
+          ],
+          [
+            "剧场里面能拍照吗？",
+            "按当场规定执行，拍照前可询问工作人员。"
+          ]
+        ]
+      }
+    },
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Teatro_Heredia_Cartagena-20240820.jpg",
+    "sources": [
+      "https://convocatorias.ipcc.gov.co/TemporadaTam2026"
+    ]
   }
 }
