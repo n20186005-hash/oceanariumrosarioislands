@@ -2199,5 +2199,195 @@
       }
     },
     "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/India_Catalina_Statue%2C_Cartagena%2C_Colombia_%2824609798295%29.jpg"
+  },
+  "monumento-zapatos-viejos": {
+    "address": "Monumento a los Zapatos Viejos, Carrera 30, Pie de la Popa, Cartagena de Indias, Bolívar, Colombia",
+    "group": "monument",
+    "authority": "Distrito de Cartagena de Indias",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:BotasViejas30-09-14.jpg",
+    "image": "/port/monumento-zapatos-viejos.webp",
+    "related": [
+      "castillo-san-felipe",
+      "plaza-santisima-trinidad",
+      "monumento-india-catalina"
+    ],
+    "sources": [
+      "https://commons.wikimedia.org/wiki/Category:Los_Zapatos_Viejos,_Cartagena",
+      "https://wanderlog.com/es/place/details/21263/monumento-los-zapatos-viejos",
+      "https://seguimientopot.cartagena.gov.co/sites/default/files/2023-12/PEMPCH%20Cartagena%20DTS%20Formulaci%C3%B3n%20Versi%C3%B3n%202.pdf",
+      "https://www.cartagena.gov.co/noticias/historico-festival-frito-cartagenero-2025-rompe-record-ventas-1800-millones"
+    ],
+    "sourceDate": "2026-12-11",
+    "rating": {
+      "score": 4.4,
+      "count": 16040,
+      "url": "https://wanderlog.com/es/place/details/21263/monumento-los-zapatos-viejos",
+      "checked": "2026-12-11",
+      "provider": "Google Maps · Wanderlog"
+    },
+    "copy": {
+      "es": {
+        "title": "Monumento a los Zapatos Viejos",
+        "subtitle": "Dos botas de bronce al pie del Castillo de San Felipe",
+        "scene": "Sobre la carrera 30, dos botas sobredimensionadas convierten un rincón del Pie de la Popa en una parada literaria al aire libre.",
+        "advice": "Combina la escultura con el Castillo de San Felipe. Reserva tiempo aparte para recorrer los desniveles y túneles del castillo.",
+        "feature": "Desde un costado puedes encuadrar las botas junto con la fortificación que se eleva detrás.",
+        "about": "El conjunto es una escultura pública dedicada al poeta cartagenero Luis Carlos López.",
+        "manager": "El Distrito de Cartagena gestiona el espacio público. El Instituto de Patrimonio y Cultura de Cartagena organiza actividades culturales en este entorno.",
+        "duration": "Deja 10 a 20 minutos para observar el monumento y tomar fotografías.",
+        "conditions": "El monumento está al aire libre, junto a una vía. Usa los cruces señalizados para aproximarte.",
+        "hours": "Visítalo de día para ver los detalles del bronce. Consulta avisos del Distrito si coincide con un festival.",
+        "fees": "El monumento se ve desde el espacio público sin entrada. El Castillo de San Felipe tiene su propio boleto.",
+        "transport": "Desde Getsemaní, dirígete al Castillo de San Felipe y sigue hacia la carrera 30. En taxi indica Monumento a los Zapatos Viejos, en el Pie de la Popa.",
+        "history": "La imagen de los zapatos remite al poema A mi ciudad nativa, en el que Luis Carlos López expresa su apego por Cartagena.",
+        "architecture": "Recorre el frente y uno de los costados para distinguir los pliegues, los cordones y la diferencia de escala entre las botas y sus visitantes.",
+        "culture": "El entorno ha acogido el Festival del Frito Cartagenero. Si coincide con tu visita, consulta la programación del Instituto de Patrimonio y Cultura.",
+        "experience": "Mira primero las botas de cerca y luego retrocede hasta una zona peatonal para ver la relación con el castillo.",
+        "notice": "Deja el paso libre para quienes esperan una foto y evita retroceder hacia la calzada.",
+        "caption": "Escultura de los Zapatos Viejos, en el Pie de la Popa, Cartagena.",
+        "route": [
+          "Llega por la acera de la carrera 30.",
+          "Rodea la escultura por el lado peatonal y observa los cordones de bronce.",
+          "Continúa al acceso del Castillo de San Felipe si quieres recorrer la fortificación."
+        ],
+        "photo": [
+          "Toma una foto de perfil para mostrar la forma de las dos botas.",
+          "Desde el espacio peatonal, busca un ángulo con la silueta del castillo al fondo."
+        ],
+        "stay": [
+          "Getsemaní permite combinar esta parada con una caminata desde el Centro Histórico. Para evitar el calor a pie, organiza la vuelta en taxi."
+        ],
+        "faq": [
+          [
+            "¿Necesito boleto del castillo?",
+            "La escultura queda en el espacio público y se ve sin ese boleto."
+          ],
+          [
+            "¿A quién recuerda?",
+            "Al poeta cartagenero Luis Carlos López y su poema A mi ciudad nativa."
+          ],
+          [
+            "¿Dónde me deja un taxi?",
+            "Pide los Zapatos Viejos, carrera 30, Pie de la Popa."
+          ],
+          [
+            "¿Cuánto tiempo reservo?",
+            "De 10 a 20 minutos para el monumento, más el tiempo que dediques al castillo."
+          ],
+          [
+            "¿Qué cambia durante el Festival del Frito?",
+            "Puede haber cierres y accesos señalizados. Revisa el programa del Distrito antes de salir."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Old Shoes Monument",
+        "subtitle": "Two bronze boots below San Felipe Castle",
+        "scene": "On Carrera 30, a pair of oversized boots turns a corner of Pie de la Popa into an outdoor literary stop.",
+        "advice": "Pair the sculpture with San Felipe Castle. Allow separate time for the castle’s slopes and tunnels.",
+        "feature": "From the side, frame the boots with the fortification rising behind them.",
+        "about": "The public sculpture pays tribute to Cartagena poet Luis Carlos López.",
+        "manager": "The District of Cartagena oversees public space. The Cartagena Institute of Heritage and Culture organizes cultural events around the monument.",
+        "duration": "Set aside 10 to 20 minutes for the monument and photos.",
+        "conditions": "The sculpture is outdoors next to a road. Use the marked crossings as you approach.",
+        "hours": "Go in daylight to see the bronze details. Check city notices if your visit coincides with a festival.",
+        "fees": "The monument is free to see from public space. San Felipe Castle has its own admission.",
+        "transport": "From Getsemaní, head toward San Felipe Castle and continue to Carrera 30. In a taxi, specify the Old Shoes Monument in Pie de la Popa.",
+        "history": "The image of the old shoes comes from A mi ciudad nativa, a poem in which Luis Carlos López expresses his affection for Cartagena.",
+        "architecture": "Walk around the front and one side to see the folds, laces and difference in scale between the boots and the people beside them.",
+        "culture": "The surrounding space has hosted Cartagena’s Festival del Frito. If it falls during your trip, check the cultural institute’s program.",
+        "experience": "See the boots close up first, then step back into a pedestrian area to look at their position below the castle.",
+        "notice": "Keep space clear for people waiting for a photo and avoid stepping back into the road.",
+        "caption": "The Old Shoes sculpture in Cartagena’s Pie de la Popa neighborhood.",
+        "route": [
+          "Approach on the Carrera 30 sidewalk.",
+          "Walk along the pedestrian side and look at the bronze laces.",
+          "Continue to the San Felipe Castle entrance if you want to tour the fortification."
+        ],
+        "photo": [
+          "Take a side view to capture the shape of both boots.",
+          "Find an angle in the pedestrian area that shows the castle silhouette behind the boots."
+        ],
+        "stay": [
+          "Stay in Getsemaní to combine the stop with a walk from the historic center. To avoid a hot return walk, arrange a taxi."
+        ],
+        "faq": [
+          [
+            "Do I need a castle ticket?",
+            "The sculpture is in public space and can be seen without a castle ticket."
+          ],
+          [
+            "Who does it commemorate?",
+            "Cartagena poet Luis Carlos López and his poem A mi ciudad nativa."
+          ],
+          [
+            "What should I tell a taxi driver?",
+            "Ask for Los Zapatos Viejos on Carrera 30 in Pie de la Popa."
+          ],
+          [
+            "How long should I allow?",
+            "Ten to twenty minutes for the monument, plus any time at the castle."
+          ],
+          [
+            "What changes during the Festival del Frito?",
+            "There may be closures and designated entrances. Check the city program before leaving."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "旧鞋纪念碑",
+        "subtitle": "圣费利佩城堡脚下的两只青铜靴",
+        "scene": "在第30大道旁，一对放大的青铜靴让拉波帕山脚多了一个与本地诗歌有关的露天停留点。",
+        "advice": "把雕塑与圣费利佩城堡安排在同一趟。城堡有坡道和隧道，另留时间参观。",
+        "feature": "从侧边取景，可以把青铜靴和后方抬高的堡垒收入同一画面。",
+        "about": "这座公共雕塑纪念卡塔赫纳诗人路易斯·卡洛斯·洛佩斯。",
+        "manager": "卡塔赫纳市政府负责公共空间事务，卡塔赫纳遗产与文化研究所曾在纪念碑周边组织文化活动。",
+        "duration": "看雕塑和拍照可留10至20分钟。",
+        "conditions": "雕塑在道路旁的露天空间，靠近时走有标线的过街通道。",
+        "hours": "白天更容易看清青铜细节。遇节庆活动时，查看市政府的通行公告。",
+        "fees": "可以从公共空间免费看雕塑。参观圣费利佩城堡需另购票。",
+        "transport": "从赫塞马尼走向圣费利佩城堡，再前往第30大道。乘出租车时说明去拉波帕山脚的旧鞋纪念碑。",
+        "history": "靴子的形象取自洛佩斯的诗《致我的故乡》，诗人用旧鞋写出自己对卡塔赫纳的感情。",
+        "architecture": "从正面走到侧边，可以依次看鞋面的褶皱、鞋带，以及巨靴和游客的比例。",
+        "culture": "纪念碑周边曾举办卡塔赫纳炸食节。若恰逢活动，先查当地文化机构公布的日程。",
+        "experience": "先走近看靴子，再退到行人区，观察它们和后面城堡的高低关系。",
+        "notice": "拍照排队时留出通道，往后退取景前先看身后有无车道。",
+        "caption": "卡塔赫纳拉波帕山脚的旧鞋纪念碑雕塑。",
+        "route": [
+          "沿第30大道的人行道抵达。",
+          "沿雕塑的行人一侧走，看青铜鞋带。",
+          "若要参观堡垒，继续走到圣费利佩城堡入口。"
+        ],
+        "photo": [
+          "从侧边拍两只靴子的轮廓。",
+          "在人行区域内找能把城堡轮廓收入背景的位置。"
+        ],
+        "stay": [
+          "住赫塞马尼可把纪念碑接进老城步行路线。若想避开炎热时段的回程步行，可提前约车。"
+        ],
+        "faq": [
+          [
+            "需要买城堡票吗？",
+            "雕塑位于公共空间，步行参观免费。"
+          ],
+          [
+            "它纪念谁？",
+            "卡塔赫纳诗人路易斯·卡洛斯·洛佩斯及其诗作《致我的故乡》。"
+          ],
+          [
+            "打车怎样报地点？",
+            "说明是拉波帕山脚第30大道的旧鞋纪念碑。"
+          ],
+          [
+            "留多久比较合适？",
+            "看雕塑留10至20分钟，游城堡另计。"
+          ],
+          [
+            "遇到炸食节怎么走？",
+            "活动期间可能设指定出入口或临时封路，出发前看市政府日程。"
+          ]
+        ]
+      }
+    }
   }
 }
